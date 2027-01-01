@@ -1,12 +1,18 @@
 {
-  "scraped_at": "2026-12-02T02:02:08",
-  "count": 622,
+  "scraped_at": "2027-01-01T15:08:25",
+  "count": 684,
   "restaurants": [
     {
       "name": "Pivovar a restaurace U Fleků",
       "district": "praha-1",
       "address": "Křemencova, 11, 11000, Praha 1",
       "openingHours": "Dnes: 10:00 - 23:00 Pondělí: 10:00 - 23:00 Úterý: 10:00 - 23:00 Středa: 10:00 - 23:00 Čtvrtek: 10:00 - 23:00 Pátek: 10:00 - 23:00 Sobota: 10:00 - 23:00 Neděle: 10:00 - 23:00"
+    },
+    {
+      "name": "Casa España",
+      "district": "praha-1",
+      "address": "Dlouhá, 741/13, 110 00, Praha 1",
+      "openingHours": "Dnes: 11:00-23:00 Pondělí: 11:00-23:00 Úterý: 11:00-23:00 Středa: 11:00-23:00 Čtvrtek: 11:00-23:00 Pátek: 11:00-23:00 Sobota: 11:00-23:00 Neděle: 11:00-22:00"
     },
     {
       "name": "Ferdinanda Novoměstská",
@@ -21,12 +27,6 @@
       "openingHours": "Dnes: 10:00 – 22:00 Pondělí: 10:00 – 22:00 Úterý: 10:00 – 22:00 Středa: 10:00 – 22:00 Čtvrtek: 10:00 – 22:00 Pátek: 10:00 – 22:00 Sobota: 10:00 – 22:00 Neděle: 10:00 – 22:00"
     },
     {
-      "name": "Pizzerie Como",
-      "district": "praha-1",
-      "address": "Augustina Lukeše, 2713, 250 01, Brandýs nad Labem",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
-    },
-    {
       "name": "Pastva",
       "district": "praha-1",
       "address": "Nádražní, 54/102, 150 00, Praha 5",
@@ -37,30 +37,6 @@
       "district": "praha-1",
       "address": "Korunní , 972/75, 130 00, Praha 3",
       "openingHours": "Dnes: 10:00 - 23:00 Pondělí: 10:00 - 23:00 Úterý: 10:00 - 23:00 Středa: 10:00 - 23:00 Čtvrtek: 10:00 - 23:00 Pátek: 10:00 - 23:00 Sobota: 10:00 - 23:00 Neděle: 10:00 - 23:00"
-    },
-    {
-      "name": "Bernard Pub U Bílého Lva",
-      "district": "praha-1",
-      "address": "Bělohorská, 241/79, 169 00, Praha 6",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
-    },
-    {
-      "name": "Záložna",
-      "district": "praha-1",
-      "address": "Ivana Olbrachta, 36/1, 250 01, Brandýs nad Labem",
-      "openingHours": "Dnes: 10.00 - 22.00 Pondělí: 10.00 - 22.00 Úterý: 10.00 - 22.00 Středa: 10.00 - 22.00 Čtvrtek: 10.00 - 22.00 Pátek: 10.00 - 23.00 Sobota: 10.00 - 23.00 Neděle: 11:00 - 22:00"
-    },
-    {
-      "name": "Restaurace Na Markétě",
-      "district": "praha-1",
-      "address": "Radimova, 2322/40, 160 00, Praha 6",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
-    },
-    {
-      "name": "Restaurace Sladovna Praha",
-      "district": "praha-1",
-      "address": "Vodičkova, 12/5, 120 00, Praha 2",
-      "openingHours": "Dnes: 11.00 - 23.00 Pondělí: 11.00 - 23.00 Úterý: 11.00 - 23.00 Středa: 11.00 - 23.00 Čtvrtek: 11.00 - 23.00 Pátek: 11.00 - 24.00 Sobota: 11.30-23.00 Neděle: 11.30-22.00"
     },
     {
       "name": "Kavárna Adria",
@@ -102,7 +78,7 @@
       "name": "Bílá Vrána",
       "district": "praha-1",
       "address": "Ve Smečkách, 604/5, 110 00, Praha 1",
-      "openingHours": "Dnes: 9:00 - 18:00 Pondělí: 9:00 - 18:00 Úterý: 9:00 - 18:00 Středa: 9:00 - 18:00 Čtvrtek: 9:00 - 18:00 Pátek: Zavřeno Sobota: Zavřeno Neděle: Zavřeno"
+      "openingHours": "Dnes: Zavřeno Pondělí: 9:00 - 18:00 Úterý: 9:00 - 18:00 Středa: 9:00 - 18:00 Čtvrtek: 9:00 - 18:00 Pátek: Zavřeno Sobota: Zavřeno Neděle: Zavřeno"
     },
     {
       "name": "Bistro&Café Grandior",
@@ -132,7 +108,7 @@
       "name": "Bistro Nekázanka 11",
       "district": "praha-1",
       "address": "Nekázanka , 880/11, 110 00, Praha 1",
-      "openingHours": "Dnes: 08:00 - 16:00 Pondělí: 08:00 - 16:00 Úterý: 08:00 - 16:00 Středa: 08:00 - 16:00 Čtvrtek: 08:00 - 16:00 Pátek: 08:00 - 15:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
+      "openingHours": "Dnes: 08:00 - 15:00 Pondělí: 08:00 - 16:00 Úterý: 08:00 - 16:00 Středa: 08:00 - 16:00 Čtvrtek: 08:00 - 16:00 Pátek: 08:00 - 15:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
     },
     {
       "name": "Bistro Stranou",
@@ -210,7 +186,7 @@
       "name": "Country Life Melantrichova",
       "district": "praha-1",
       "address": "Melantrichova, 15, 110 00, Praha 1",
-      "openingHours": "Dnes: 10.30-18.00 Pondělí: 10.30-18.00 Úterý: 10.30-18.00 Středa: 10.30-18.00 Čtvrtek: 10.30-18.00 Pátek: 10.30-17.00 Sobota: ---------- Neděle: 11.30-15.30"
+      "openingHours": "Dnes: 10.30-17.00 Pondělí: 10.30-18.00 Úterý: 10.30-18.00 Středa: 10.30-18.00 Čtvrtek: 10.30-18.00 Pátek: 10.30-17.00 Sobota: ---------- Neděle: 11.30-15.30"
     },
     {
       "name": "Dantes bistro",
@@ -234,7 +210,7 @@
       "name": "Dutch Pub",
       "district": "praha-1",
       "address": "Vladislavova , 1390/17, 11000, Praha 1",
-      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 00:00 Úterý: 11:00 - 00:00 Středa: 11:00 - 00:00 Čtvrtek: 11:00 - 00:00 Pátek: 11:00 - 01:00 Sobota: 12:00 - 01:00 Neděle: 12:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 00:00 Úterý: 11:00 - 00:00 Středa: 11:00 - 00:00 Čtvrtek: 11:00 - 00:00 Pátek: 11:00 - 01:00 Sobota: 12:00 - 01:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "Dvě Kachny",
@@ -282,7 +258,13 @@
       "name": "Góvinda",
       "district": "praha-1",
       "address": "Soukenická , 27, 110 00, Praha 1",
-      "openingHours": "Dnes: 11:00 – 16:00 Pondělí: 11:00 – 16:00 Úterý: 11:00 – 16:00 Středa: 11:00 – 16:00 Čtvrtek: 11:00 – 16:00 Pátek: 11:00 - 18:00 Sobota: 12:00 - 16:00 Neděle: zavřeno"
+      "openingHours": "Dnes: 11:00 - 18:00 Pondělí: 11:00 – 16:00 Úterý: 11:00 – 16:00 Středa: 11:00 – 16:00 Čtvrtek: 11:00 – 16:00 Pátek: 11:00 - 18:00 Sobota: 12:00 - 16:00 Neděle: zavřeno"
+    },
+    {
+      "name": "Greenery 1060",
+      "district": "praha-1",
+      "address": "Na Poříčí , 1060/39, 110 00, Praha 1",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Himalaya Restaurant",
@@ -309,16 +291,28 @@
       "openingHours": "Dnes: 11:30 - 23:00 Pondělí: 11:30 - 23:00 Úterý: 11:30 - 23:00 Středa: 11:30 - 23:00 Čtvrtek: 11:30 - 23:00 Pátek: 11:30 - 23:00 Sobota: 11:30 - 23:00 Neděle: 11:30 - 23:00"
     },
     {
+      "name": "Isaac's BBQ",
+      "district": "praha-1",
+      "address": "Jungmannova, 10, 11000, Praha 1",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle:"
+    },
+    {
       "name": "J.J. Murphy´s Irish Pub",
       "district": "praha-1",
       "address": "Tržiště, 4, 118 00, Praha 1",
-      "openingHours": "Dnes: 12:00 - 24:00 Pondělí: 12:00 - 24:00 Úterý: 12:00 - 24:00 Středa: 12:00 - 24:00 Čtvrtek: 12:00 - 24:00 Pátek: 12:00 - 01:00 Sobota: 12:00 - 01:00 Neděle: 12:00 - 24:00"
+      "openingHours": "Dnes: 12:00 - 01:00 Pondělí: 12:00 - 24:00 Úterý: 12:00 - 24:00 Středa: 12:00 - 24:00 Čtvrtek: 12:00 - 24:00 Pátek: 12:00 - 01:00 Sobota: 12:00 - 01:00 Neděle: 12:00 - 24:00"
     },
     {
       "name": "Jacob Little Italy",
       "district": "praha-1",
       "address": "Vítězná, 558/2, 11000, Praha 1",
       "openingHours": "Dnes: 12:00-23:00 Pondělí: Úterý: 12:00-23:00 Středa: 12:00-23:00 Čtvrtek: 12:00-23:00 Pátek: 12:00-23:00 Sobota: 12:00-23:00 Neděle: 12:00-23:00"
+    },
+    {
+      "name": "The James Joyce Irish Pub",
+      "district": "praha-1",
+      "address": "U obecního dvora - Josefov, 4, 110 00, Praha 1",
+      "openingHours": "Dnes: 11:00 - 02:00 Pondělí: 11:00 - 00:30 Úterý: 11:00 - 00:30 Středa: 11:00 - 00:30 Čtvrtek: 11:00 - 00:30 Pátek: 11:00 - 02:00 Sobota: 11:00 - 02:00 Neděle: 11:00 - 00:30"
     },
     {
       "name": "Jídelna SVĚTOZOR",
@@ -339,16 +333,28 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 12:00 - 23:00 Neděle: 12:00 - 23:00"
     },
     {
+      "name": "Kmotra",
+      "district": "praha-1",
+      "address": "V Jirchářích, 12, 110 00, Praha 1",
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 24:00"
+    },
+    {
       "name": "Kozlovna Apropos",
       "district": "praha-1",
       "address": "Křížovnická, 4, 110 00, Praha 1",
-      "openingHours": "Dnes: 11:00 – 23:30 Pondělí: 11:00 – 23:30 Úterý: 11:00 – 23:30 Středa: 11:00 – 23:30 Čtvrtek: 11:00 – 23:30 Pátek: 11:00 – 00:30 Sobota: 11:00 – 00:30 Neděle: 11:00 – 23:30"
+      "openingHours": "Dnes: 11:00 – 00:30 Pondělí: 11:00 – 23:30 Úterý: 11:00 – 23:30 Středa: 11:00 – 23:30 Čtvrtek: 11:00 – 23:30 Pátek: 11:00 – 00:30 Sobota: 11:00 – 00:30 Neděle: 11:00 – 23:30"
     },
     {
       "name": "Krčma",
       "district": "praha-1",
       "address": "Kostečná, 4, 110 00, Praha 1",
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+    },
+    {
+      "name": "Krusta",
+      "district": "praha-1",
+      "address": "Vodičkova, 11, 11000, Praha 1",
+      "openingHours": "Dnes: 00:00 - 00:00 Pondělí: 00:00 - 00:00 Úterý: 00:00 - 00:00 Středa: 00:00 - 00:00 Čtvrtek: 00:00 - 00:00 Pátek: 00:00 - 00:00 Sobota: 00:00 - 00:00 Neděle: 00:00 - 00:00"
     },
     {
       "name": "Kyvadlo",
@@ -381,10 +387,16 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
+      "name": "La Piccola Perla",
+      "district": "praha-1",
+      "address": "Perlová, 1, 110 00, Praha 1",
+      "openingHours": "Dnes: 09:00 - 23:00 Pondělí: 09:00 - 23:00 Úterý: 09:00 - 23:00 Středa: 09:00 - 23:00 Čtvrtek: 09:00 - 23:00 Pátek: 09:00 - 23:00 Sobota: 10:00 - 23:00 Neděle: 10:00 - 23:00"
+    },
+    {
       "name": "La Republica Restaurant",
       "district": "praha-1",
       "address": "Na Poříčí, 12, 11000, Praha 1",
-      "openingHours": "Dnes: 11:00 - 0:00 Pondělí: 11:00 - 0:00 Úterý: 11:00 - 0:00 Středa: 11:00 - 0:00 Čtvrtek: 11:00 - 0:00 Pátek: 11:00 - 1:00 Sobota: 12:00 - 1:00 Neděle: 12:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 1:00 Pondělí: 11:00 - 0:00 Úterý: 11:00 - 0:00 Středa: 11:00 - 0:00 Čtvrtek: 11:00 - 0:00 Pátek: 11:00 - 1:00 Sobota: 12:00 - 1:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "Pizzeria La Ventola",
@@ -420,7 +432,7 @@
       "name": "Hospoda v Lucerně",
       "district": "praha-1",
       "address": "Vodičkova, 36, 110 00, Praha 1",
-      "openingHours": "Dnes: 11:00 - 24.00 Pondělí: 11:00 - 24.00 Úterý: 11:00 - 24.00 Středa: 11:00 - 24.00 Čtvrtek: 11:00 - 24.00 Pátek: 11:00 - 03.00 Sobota: 17:00 - 03.00 Neděle: ----------"
+      "openingHours": "Dnes: 11:00 - 03.00 Pondělí: 11:00 - 24.00 Úterý: 11:00 - 24.00 Středa: 11:00 - 24.00 Čtvrtek: 11:00 - 24.00 Pátek: 11:00 - 03.00 Sobota: 17:00 - 03.00 Neděle: ----------"
     },
     {
       "name": "Restaurace MAITREA",
@@ -444,13 +456,19 @@
       "name": "Max´s Steakhouse",
       "district": "praha-1",
       "address": "Ostrovní , 1447/26, 110 00, Praha 1",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Meat & Greet burgerhouse",
       "district": "praha-1",
       "address": "Senovážné náměstí, 994/2, 110 00, Praha 1",
       "openingHours": "Dnes: 11:00–23:00 Pondělí: 11:00–23:00 Úterý: 11:00–23:00 Středa: 11:00–23:00 Čtvrtek: 11:00–23:00 Pátek: 11:00–23:00 Sobota: 12:00–23:00 Neděle: 12:00–23:00"
+    },
+    {
+      "name": "Meat Beer",
+      "district": "praha-1",
+      "address": "Washingtonova , 1568/23, 1100, Praha 1",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 12:00 - 23:00 Neděle: 12:00 - 22:00"
     },
     {
       "name": "Mimosa",
@@ -469,6 +487,12 @@
       "district": "praha-1",
       "address": "Na Perštýně , 15, 110 00, Praha 1",
       "openingHours": "Dnes: 11:30 - 23:00 Pondělí: 11:30 - 23:00 Úterý: 11:30 - 23:00 Středa: 11:30 - 23:00 Čtvrtek: 11:30 - 23:00 Pátek: 11:30 - 23:00 Sobota: 11:30 - 23:00 Neděle: 17:00 - 23:00"
+    },
+    {
+      "name": "Národní kavárna",
+      "district": "praha-1",
+      "address": "Národní třída, 11, 110 00, Praha 1",
+      "openingHours": "Dnes: 8:00 - 22:00 Pondělí: 8:00 - 22:00 Úterý: 8:00 - 22:00 Středa: 8:00 - 22:00 Čtvrtek: 8:00 - 22:00 Pátek: 8:00 - 22:00 Sobota: 9:00 - 22:00 Neděle: 9:00 - 22:00"
     },
     {
       "name": "Natureza",
@@ -492,13 +516,13 @@
       "name": "Peony Asian Fusion",
       "district": "praha-1",
       "address": "Václavské náměstí, 846/1, 110 00, Praha 1",
-      "openingHours": "Dnes: 11:30 - 23:00 Pondělí: 11:30 - 23:00 Úterý: 11:30 - 23:00 Středa: 11:30 - 23:00 Čtvrtek: 11:30 - 23:00 Pátek: 11:30 - 0:00 Sobota: 12:00 - 0:00 Neděle: 12:00 - 23:00"
+      "openingHours": "Dnes: 11:30 - 0:00 Pondělí: 11:30 - 23:00 Úterý: 11:30 - 23:00 Středa: 11:30 - 23:00 Čtvrtek: 11:30 - 23:00 Pátek: 11:30 - 0:00 Sobota: 12:00 - 0:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "Hybernská",
       "district": "praha-1",
       "address": "Dlážděná , 1003/7, 110 00, Praha 1",
-      "openingHours": "Dnes: 10:45 - 23:00 Pondělí: 10:45 - 23:00 Úterý: 10:45 - 23:00 Středa: 10:45 - 23:00 Čtvrtek: 10:45 - 00:00 Pátek: 10:45 - 00:00 Sobota: 11:30 - 00:00 Neděle: 11:30 - 22:30"
+      "openingHours": "Dnes: 10:45 - 00:00 Pondělí: 10:45 - 23:00 Úterý: 10:45 - 23:00 Středa: 10:45 - 23:00 Čtvrtek: 10:45 - 00:00 Pátek: 10:45 - 00:00 Sobota: 11:30 - 00:00 Neděle: 11:30 - 22:30"
     },
     {
       "name": "Pilsnerka Národní",
@@ -549,16 +573,22 @@
       "openingHours": "Dnes: 11:00-00:30 Pondělí: 11:00-00:30 Úterý: 11:00-00:30 Středa: 11:00-00:30 Čtvrtek: 11:00-00:30 Pátek: 11:00-00:30 Sobota: Zavřeno. Neděle: Zavřeno."
     },
     {
+      "name": "Potrefená husa Platnéřská",
+      "district": "praha-1",
+      "address": "Platnéřská, 88/9, 110 00, Praha 1",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 12:00 - 23:00 Neděle: 12:00 - 23:00"
+    },
+    {
       "name": "PRAHA GGOGI",
       "district": "praha-1",
       "address": "Spálená, 98/31, 110 00, Praha 1",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 01:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Příčný řez",
       "district": "praha-1",
       "address": "Příčná, 668/3, 110 00, Praha 1",
-      "openingHours": "Dnes: 10:30 - 23:00 Pondělí: 10:30 - 23:00 Úterý: 10:30 - 23:00 Středa: 10:30 - 23:00 Čtvrtek: 10:30 - 23:00 Pátek: 10:30 - 24:00 Sobota: Neděle:"
+      "openingHours": "Dnes: 10:30 - 24:00 Pondělí: 10:30 - 23:00 Úterý: 10:30 - 23:00 Středa: 10:30 - 23:00 Čtvrtek: 10:30 - 23:00 Pátek: 10:30 - 24:00 Sobota: Neděle:"
     },
     {
       "name": "Repre restaurace",
@@ -567,9 +597,21 @@
       "openingHours": "Dnes: 11.00 - 15.30 Pondělí: 11.00 - 15.30 Úterý: 11.00 - 15.30 Středa: 11.00 - 15.30 Čtvrtek: 11.00 - 15.30 Pátek: 11.00 - 15.30 Sobota: Neděle:"
     },
     {
+      "name": "Bistro Republika",
+      "district": "praha-1",
+      "address": "Petrská , 5, 110 00, Praha 1",
+      "openingHours": "Dnes: 7:30-20:00 Pondělí: 7:30-20:00 Úterý: 7:30-20:00 Středa: 7:30-20:00 Čtvrtek: 7:30-20:00 Pátek: 7:30-20:00 Sobota: 8:00-22:00 Neděle: 8:00-20:00"
+    },
+    {
       "name": "Restaurant Amos",
       "district": "praha-1",
       "address": "Masná, 17, 11000, Praha 1",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+    },
+    {
+      "name": "Restaurace Husinec",
+      "district": "praha-1",
+      "address": "Mezibranská, 1450/13, 110 00, Praha 1",
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
@@ -582,19 +624,25 @@
       "name": "Restaurace Sklep",
       "district": "praha-1",
       "address": "Na Poříčí, 1933/36, 11000, Praha 1",
-      "openingHours": "Dnes: 11:00-23:00 Pondělí: 11:00-23:00 Úterý: 11:00-23:00 Středa: 11:00-23:00 Čtvrtek: 11:00-23:00 Pátek: 11:00-23:30 Sobota: 11:30-23:30 Neděle: 11:00-23:00"
+      "openingHours": "Dnes: 11:00-23:30 Pondělí: 11:00-23:00 Úterý: 11:00-23:00 Středa: 11:00-23:00 Čtvrtek: 11:00-23:00 Pátek: 11:00-23:30 Sobota: 11:30-23:30 Neděle: 11:00-23:00"
     },
     {
       "name": "Restaurant & Café U Sv. Jakuba",
       "district": "praha-1",
       "address": "Malá Štupartská, 636/5, 11000, Praha 1",
-      "openingHours": "Dnes: 10:00 - 22:00 Pondělí: 10:00 -22:00 Úterý: 10:00 - 22:00 Středa: 10:00 - 22:00 Čtvrtek: 10:00 - 22:00 Pátek: 10:00 - 22:30 Sobota: 10:00 - 22:30 Neděle: 10:00 - 22:00"
+      "openingHours": "Dnes: 10:00 - 22:30 Pondělí: 10:00 -22:00 Úterý: 10:00 - 22:00 Středa: 10:00 - 22:00 Čtvrtek: 10:00 - 22:00 Pátek: 10:00 - 22:30 Sobota: 10:00 - 22:30 Neděle: 10:00 - 22:00"
     },
     {
       "name": "Roesel",
       "district": "praha-1",
       "address": "Mostecká , 20, 118 00, Praha 1",
       "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 12:00 - 19:30"
+    },
+    {
+      "name": "Rustica",
+      "district": "praha-1",
+      "address": "Opletalova, 36, 11000, Praha 1",
+      "openingHours": "Dnes: 11:00-22:00 Pondělí: 11:00-22:00 Úterý: 11:00-22:00 Středa: 11:00-22:00 Čtvrtek: 11:00-22:00 Pátek: 11:00-22:00 Sobota: 11:00-22:00 Neděle: 11:00-22:00"
     },
     {
       "name": "Sicily Café",
@@ -642,7 +690,7 @@
       "name": "The Piano Bar Prague",
       "district": "praha-1",
       "address": "Na Příkopě, 852/10, 110 00, Praha 1",
-      "openingHours": "Dnes: 11:30-01:00 Pondělí: - Úterý: 11:30-00:00 Středa: 11:30-01:00 Čtvrtek: 11:30-01:00 Pátek: 11:30-03:00 Sobota: 11:30-03:00 Neděle: 11:30-00:00"
+      "openingHours": "Dnes: 11:30-03:00 Pondělí: - Úterý: 11:30-00:00 Středa: 11:30-01:00 Čtvrtek: 11:30-01:00 Pátek: 11:30-03:00 Sobota: 11:30-03:00 Neděle: 11:30-00:00"
     },
     {
       "name": "The Pub",
@@ -663,6 +711,12 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 12:00 - 23:00 Neděle: 12:00 - 23:00"
     },
     {
+      "name": "Titanic steak & beer",
+      "district": "praha-1",
+      "address": "Štěpánská, 24, 110 00, Praha 1",
+      "openingHours": "Dnes: 10:00-23:00 Pondělí: 10:00-23:00 Úterý: 10:00-23:00 Středa: 10:00-23:00 Čtvrtek: 10:00-23:00 Pátek: 10:00-23:00 Sobota: 11:30-23 Neděle: 11.30-22.30"
+    },
+    {
       "name": "Tlustá Myš",
       "district": "praha-1",
       "address": "Všehrdova, 19, 118 00, Praha 1",
@@ -672,7 +726,7 @@
       "name": "U Balbínů",
       "district": "praha-1",
       "address": "Jungmannova, 742/22, 110 00, Praha 1",
-      "openingHours": "Dnes: 12:00 - 24:00 Pondělí: 12:00 - 24:00 Úterý: 12:00 - 24:00 Středa: 12:00 - 24:00 Čtvrtek: 12:00 - 01:00 Pátek: 12:00 - 01:00 Sobota: 12:00 - 01:00 Neděle: 12:00 - 24:00"
+      "openingHours": "Dnes: 12:00 - 01:00 Pondělí: 12:00 - 24:00 Úterý: 12:00 - 24:00 Středa: 12:00 - 24:00 Čtvrtek: 12:00 - 01:00 Pátek: 12:00 - 01:00 Sobota: 12:00 - 01:00 Neděle: 12:00 - 24:00"
     },
     {
       "name": "U Betlémské kaple",
@@ -690,7 +744,7 @@
       "name": "U Jindřišské věže",
       "district": "praha-1",
       "address": "Jindřišská, 26, 110 00, Praha 1",
-      "openingHours": "Dnes: 10:00 - 22:00 Pondělí: 10:00 - 22:00 Úterý: 10:00 - 22:00 Středa: 10:00 - 22:00 Čtvrtek: 1:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 -22:00 Neděle: 11:00 -22:00"
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 10:00 - 22:00 Úterý: 10:00 - 22:00 Středa: 10:00 - 22:00 Čtvrtek: 1:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 -22:00 Neděle: 11:00 -22:00"
     },
     {
       "name": "Restaurace U Kotvy",
@@ -702,7 +756,7 @@
       "name": "U Medvídků",
       "district": "praha-1",
       "address": "Na Perštýně, 7, 110 00, Praha 1",
-      "openingHours": "Dnes: 11:30 – 22:00 Pondělí: 11:30 – 22:00 Úterý: 11:30 – 22:00 Středa: 11:30 – 22:00 Čtvrtek: 11:30 – 22:00 Pátek: 11:30 – 23:00 Sobota: 11:30 – 23:00 Neděle: 11.30 - 22.00"
+      "openingHours": "Dnes: 11:30 – 23:00 Pondělí: 11:30 – 22:00 Úterý: 11:30 – 22:00 Středa: 11:30 – 22:00 Čtvrtek: 11:30 – 22:00 Pátek: 11:30 – 23:00 Sobota: 11:30 – 23:00 Neděle: 11.30 - 22.00"
     },
     {
       "name": "Kozlovna U Paukerta",
@@ -741,6 +795,12 @@
       "openingHours": "Dnes: 11:00 - 21:00 Pondělí: 11:00 - 21:00 Úterý: 11:00 - 21:00 Středa: 11:00 - 21:00 Čtvrtek: 11:00 - 21:00 Pátek: 11:00 - 21:00 Sobota: 11:00 - 21:00 Neděle: 11:00 - 21:00"
     },
     {
+      "name": "U Tří růží",
+      "district": "praha-1",
+      "address": "Husova, 10/232, 110 00, Praha 1",
+      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 11:00 - 00:00"
+    },
+    {
       "name": "U tří zlatých trojek",
       "district": "praha-1",
       "address": "Tomášská, 25/6, 118 00, Praha 1",
@@ -762,7 +822,7 @@
       "name": "Ungelt Club",
       "district": "praha-1",
       "address": "Týnská, 632/10, 11000, Praha 1",
-      "openingHours": "Dnes: 11:00-22:00 Pondělí: zavřeno Úterý: 11:00-22:00 Středa: 11:00-22:00 Čtvrtek: 11:00-22:00 Pátek: 11:00-23:00 Sobota: 11:00-23:00 Neděle: zavřeno"
+      "openingHours": "Dnes: 11:00-23:00 Pondělí: zavřeno Úterý: 11:00-22:00 Středa: 11:00-22:00 Čtvrtek: 11:00-22:00 Pátek: 11:00-23:00 Sobota: 11:00-23:00 Neděle: zavřeno"
     },
     {
       "name": "Veget bistro café",
@@ -786,7 +846,7 @@
       "name": "Vojanův dvůr",
       "district": "praha-1",
       "address": "U Lužického semináře, 21, 110 00, Praha 1",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 21:00"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 21:00"
     },
     {
       "name": "Yori Restaurant",
@@ -810,13 +870,13 @@
       "name": "Zlatá Lyra",
       "district": "praha-1",
       "address": "Michalská, 11/440, 11000, Praha 1",
-      "openingHours": "Dnes: 12:00 - 21:00 Pondělí: 12:00 - 20:00 Úterý: 12:00 - 21:00 Středa: 12:00 - 21:00 Čtvrtek: 12:00 - 21:00 Pátek: 12:00 - 22:00 Sobota: 12:00 - 22:00 Neděle: Zavřeno"
+      "openingHours": "Dnes: 12:00 - 22:00 Pondělí: 12:00 - 20:00 Úterý: 12:00 - 21:00 Středa: 12:00 - 21:00 Čtvrtek: 12:00 - 21:00 Pátek: 12:00 - 22:00 Sobota: 12:00 - 22:00 Neděle: Zavřeno"
     },
     {
       "name": "Zlaté Časy",
       "district": "praha-1",
       "address": "Vladislavova , 1719/1, 11000, Praha 1",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 1:00 - 00:00 Sobota: 12:00 - 00:00 Neděle: 12:00 - 23:00"
+      "openingHours": "Dnes: 1:00 - 00:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 1:00 - 00:00 Sobota: 12:00 - 00:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "Zorto",
@@ -825,34 +885,46 @@
       "openingHours": "Dnes: 8:30-23:00 Pondělí: 8:30-23:00 Úterý: 8:30-23:00 Středa: 8:30-23:00 Čtvrtek: 8:30-23:00 Pátek: 8:30-23:00 Sobota: Zavřeno Neděle: Zavřeno"
     },
     {
-      "name": "Nova Via",
+      "name": "Choryňský šenk v CHORYNI",
       "district": "praha-1",
-      "address": "Studentská , 9/125, 360 07, Karlovy Vary",
-      "openingHours": "Dnes: Pondělí: Úterý: Středa: Čtvrtek: Pátek: Sobota: Neděle:"
+      "address": "Choryně , 46, 75642, Valašské Meziříčí",
+      "openingHours": "Dnes: 10.00-22.00 Pondělí: 10.00-20.00 Úterý: 10.00-20.00 Středa: 10.00-20.00 Čtvrtek: 10.00-20.00 Pátek: 10.00-22.00 Sobota: 10.00-22.00 Neděle: 10.00-20.00"
     },
     {
-      "name": "Hasičárna Lipník",
+      "name": "Pizza & Pub Bombastica na Jílkové",
       "district": "praha-1",
-      "address": "Jezerská , 208/3, 75131 , Lipník nad Bečvou",
-      "openingHours": "Dnes: Pondělí: Úterý: Středa: Čtvrtek: Pátek: Sobota: Neděle:"
+      "address": "Jílkova, 165, 61500, Brno",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
-      "name": "Řeznictví H+H",
+      "name": "Corado steak",
       "district": "praha-1",
-      "address": "Horní, 24, 744 01, Frenštát pod Rad.",
-      "openingHours": "Dnes: 08:00 - 15:00 Pondělí: 08:00 - 15:00 Úterý: 08:00 - 15:00 Středa: 08:00 - 15:00 Čtvrtek: 08:00 - 15:00 Pátek: 08:00 - 15:00 Sobota: -------------- Neděle: --------------"
+      "address": "Klostermannova , 148, 43001, Chomutov",
+      "openingHours": "Dnes: 11.00-14.00 Pondělí: 11.00-15.00 Úterý: 11.00-15.00 Středa: 11.00-15.00 Čtvrtek: 11.00-15.00 Pátek: 11.00-14.00 Sobota: Neděle:"
     },
     {
-      "name": "U Zdravé výživy",
+      "name": "U Dvou pupků",
       "district": "praha-1",
-      "address": "U horní brány , 40/17, 785 01, Šternberk",
-      "openingHours": "Dnes: 11:00 - 14:00 Pondělí: 11:00 - 14:00 Úterý: 11:00 - 14:00 Středa: 11:00 - 14:00 Čtvrtek: 11:00 - 14:00 Pátek: 11:00 - 14:00 Sobota: -------------- Neděle: --------------"
+      "address": "Starodubečská 7/1, 7/1, 107 00, Praha 10",
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 21:00"
     },
     {
-      "name": "Viking Bar & Restaurant",
+      "name": "BUDe Lunch",
       "district": "praha-1",
-      "address": "Stará Ves, 227, 75002, Přerov",
-      "openingHours": "Dnes: 11:00-14:00 17:00-22 Pondělí: 11:00-14:00 17:00-22 Úterý: 11:00-14:00 17:00-22 Středa: 11:00-14:00 17:00-22 Čtvrtek: 11:00-14:00 17:00-22 Pátek: 11:00-14:00 17:00-23 Sobota: 10:00-23:59 Neděle: 10:00-22:00"
+      "address": "Kněžská, 411/6, 370 01, České Budějovice",
+      "openingHours": "Dnes: 10:50 – 14:00 Pondělí: 10:50 – 14:00 Úterý: 10:50 – 14:00 Středa: 10:50 – 14:00 Čtvrtek: 10:50 – 14:00 Pátek: 10:50 – 14:00 Sobota: Neděle:"
+    },
+    {
+      "name": "Art Garden Restaurant",
+      "district": "praha-2",
+      "address": "Fügnerovo náměstí, 1865/4, 120 00, Praha 2",
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
+    },
+    {
+      "name": "Pizzeria Al Tagliere",
+      "district": "praha-2",
+      "address": "Balbínova, 496/8, 120 00, Praha 2",
+      "openingHours": "Dnes: 11:30 - 22:30 Pondělí: 11:30 - 22:30 Úterý: 11:30 - 22:30 Středa: 11:30 - 22:30 Čtvrtek: 11:30 - 22:30 Pátek: 11:30 - 22:30 Sobota: 12:00 - 22:30 Neděle: 12:00 - 22:30"
     },
     {
       "name": "Amiata - La Cucina Toscana",
@@ -864,7 +936,7 @@
       "name": "Beer & Burger U Čížků",
       "district": "praha-2",
       "address": "Karlovo náměstí, 551/34, 120 00, Praha 2",
-      "openingHours": "Dnes: 10:00 - 22:00 Pondělí: 10:00 - 22:00 Úterý: 10:00 - 22:00 Středa: 10:00 - 22:00 Čtvrtek: 10:00 - 22:00 Pátek: 10:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 10:00 - 23:00 Pondělí: 10:00 - 22:00 Úterý: 10:00 - 22:00 Středa: 10:00 - 22:00 Čtvrtek: 10:00 - 22:00 Pátek: 10:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Bistro Poctivka",
@@ -882,7 +954,7 @@
       "name": "Bruxx",
       "district": "praha-2",
       "address": "Náměstí Míru, 9, 120 00, Praha 2",
-      "openingHours": "Dnes: 11:30 - 23:30 Pondělí: 11:30 - 23:00 Úterý: 11:30 - 23:30 Středa: 11:30 - 23:30 Čtvrtek: 11:30 - 00:00 Pátek: 11:30 - 00:00 Sobota: 11:30 - 00:00 Neděle: 11:30 - 23:00"
+      "openingHours": "Dnes: 11:30 - 00:00 Pondělí: 11:30 - 23:00 Úterý: 11:30 - 23:30 Středa: 11:30 - 23:30 Čtvrtek: 11:30 - 00:00 Pátek: 11:30 - 00:00 Sobota: 11:30 - 00:00 Neděle: 11:30 - 23:00"
     },
     {
       "name": "Restaurace Buket",
@@ -945,10 +1017,10 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
-      "name": "Art Garden Restaurant",
+      "name": "Hajnovka",
       "district": "praha-2",
-      "address": "Fügnerovo náměstí, 1865/4, 120 00, Praha 2",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
+      "address": "Vinohradská, 35/25, 12000, Praha 2",
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:30 - 24:00 Neděle: 11:30 - 22:00"
     },
     {
       "name": "Herbivore",
@@ -972,7 +1044,7 @@
       "name": "Restaurace Kravín",
       "district": "praha-2",
       "address": "Náměstí Míru, 109/18, 12000, Praha 2",
-      "openingHours": "Dnes: 11:00- 24:00 Pondělí: 11:00- 24:00 Úterý: 11:00- 24:00 Středa: 11:00- 24:00 Čtvrtek: 11:00- 24:00 Pátek: 11:00-01:00 Sobota: 12:00-24:00 Neděle: 12:00-23:00"
+      "openingHours": "Dnes: 11:00-01:00 Pondělí: 11:00- 24:00 Úterý: 11:00- 24:00 Středa: 11:00- 24:00 Čtvrtek: 11:00- 24:00 Pátek: 11:00-01:00 Sobota: 12:00-24:00 Neděle: 12:00-23:00"
     },
     {
       "name": "Las Adelitas - Americká",
@@ -996,7 +1068,7 @@
       "name": "Máchova plzeňská restaurace",
       "district": "praha-2",
       "address": "Máchova, 56/20, 120 00, Praha 2",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Polévkárna paní Mančo",
@@ -1039,6 +1111,12 @@
       "district": "praha-2",
       "address": "Masarykovo nábřeží, 10, 12000, Praha 2",
       "openingHours": "Dnes: 11:30 - 23:30 Pondělí: 11:30 - 23:30 Úterý: 11:30 - 23:30 Středa: 11:30 - 23:30 Čtvrtek: 11:30 - 23:30 Pátek: 11:30 - 23:30 Sobota: 11:30 - 23:30 Neděle: Zavřeno."
+    },
+    {
+      "name": "Římská Pivovar",
+      "district": "praha-2",
+      "address": "Římská, 2135/45, 120 00, Praha 2",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: zavřeno"
     },
     {
       "name": "Pivovarský dům Benedict",
@@ -1098,7 +1176,7 @@
       "name": "S PIZZA BAR",
       "district": "praha-2",
       "address": "Legerova 1832, 40, 12000, Praha 2",
-      "openingHours": "Dnes: 12:00 - 24:00 Pondělí: 12:00 - 24:00 Úterý: 12:00 - 24:00 Středa: 12:00 - 24:00 Čtvrtek: 12:00 - 24:00 Pátek: 12:00 - 2:00 Sobota: 12:00 - 2:00 Neděle: 12:00 - 24:00"
+      "openingHours": "Dnes: 12:00 - 2:00 Pondělí: 12:00 - 24:00 Úterý: 12:00 - 24:00 Středa: 12:00 - 24:00 Čtvrtek: 12:00 - 24:00 Pátek: 12:00 - 2:00 Sobota: 12:00 - 2:00 Neděle: 12:00 - 24:00"
     },
     {
       "name": "Sapori da Paolo",
@@ -1113,6 +1191,12 @@
       "openingHours": "Dnes: 11:00 - 1:00 Pondělí: 11:00 - 1:00 Úterý: 11:00 - 1:00 Středa: 11:00 - 1:00 Čtvrtek: 11:00 - 1:00 Pátek: 11:00 - 1:00 Sobota: 16:00 - 1:00 Neděle: zavřeno"
     },
     {
+      "name": "Restaurace Sladovna Praha",
+      "district": "praha-2",
+      "address": "Vodičkova, 12/5, 120 00, Praha 2",
+      "openingHours": "Dnes: 11.00 - 24.00 Pondělí: 11.00 - 23.00 Úterý: 11.00 - 23.00 Středa: 11.00 - 23.00 Čtvrtek: 11.00 - 23.00 Pátek: 11.00 - 24.00 Sobota: 11.30-23.00 Neděle: 11.30-22.00"
+    },
+    {
       "name": "Sokolovna",
       "district": "praha-2",
       "address": "Slezská, 22/821, 120 00, Praha 2",
@@ -1125,6 +1209,12 @@
       "openingHours": "Dnes: 11:00 - 15:00 Pondělí: 11:00 - 15:00 Úterý: 11:00 - 15:00 Středa: 11:00 - 15:00 Čtvrtek: 11:00 - 15:00 Pátek: 11:00 - 15:00 Sobota: Zavřeno Neděle: Zavřeno"
     },
     {
+      "name": "The PUB",
+      "district": "praha-2",
+      "address": "Hálkova , 6, 120 00, Praha 2",
+      "openingHours": "Dnes: 11:00 - 05:00 Pondělí: 11:00 - 02:00 Úterý: 11:00 - 02:00 Středa: 11:00 - 02:00 Čtvrtek: 11:00 - 02:00 Pátek: 11:00 - 05:00 Sobota: 18:00 - 05:00 Neděle: zavřeno"
+    },
+    {
       "name": "Trattoria Da Adi",
       "district": "praha-2",
       "address": "Oldřichova, 251/3, 128 00, Praha 2",
@@ -1134,13 +1224,13 @@
       "name": "U Dobré myšlenky",
       "district": "praha-2",
       "address": "Podsklaská, 27, 12800, Praha 2",
-      "openingHours": "Dnes: 11:00 -19:00 Pondělí: 11:00 - 19:00 Úterý: 11:00 -19:00 Středa: 11:00 -19:00 Čtvrtek: 11:00 - 19:00 Pátek: 11:00 - 19:00 Sobota: 11:00 -19:00 Neděle: 11:00 - 19:00"
+      "openingHours": "Dnes: 11:00 - 19:00 Pondělí: 11:00 - 19:00 Úterý: 11:00 -19:00 Středa: 11:00 -19:00 Čtvrtek: 11:00 - 19:00 Pátek: 11:00 - 19:00 Sobota: 11:00 -19:00 Neděle: 11:00 - 19:00"
     },
     {
       "name": "U Gráffů",
       "district": "praha-2",
       "address": "náměstí I. P. Pavlova, 1790/6, 120 00, Praha 2",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:45 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 23:45 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:45 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Restaurace U Houmra",
@@ -1194,7 +1284,7 @@
       "name": "U Růžového sadu",
       "district": "praha-2",
       "address": "Mánesova, 1407/89, 120 00, Praha 2",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Plzeňská restaurace U Sedlerů",
@@ -1215,10 +1305,16 @@
       "openingHours": "Dnes: 11:30 - 22:00 Pondělí: 15:00 - 22:00 Úterý: 11:30 - 22:00 Středa: 11:30 - 22:00 Čtvrtek: 11:30 - 22:00 Pátek: 11:30 - 22:00 Sobota: Zavřeno Neděle: Zavřeno"
     },
     {
+      "name": "Hospůdka U Voraře",
+      "district": "praha-2",
+      "address": "Na výtoni, 1259/12, 128 00, Praha 2",
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:30 Úterý: 11:00 - 23:30 Středa: 11:00 - 23:30 Čtvrtek: 11:00 - 23:30 Pátek: 11:00 - 24:00 Sobota: 13:00 - 24:00 Neděle: 13:00 - 23:00"
+    },
+    {
       "name": "Plzeňská restaurace U Vyšehradu",
       "district": "praha-2",
       "address": "Ostrčilovo náměstí, 462/4, 128 00, Praha 2",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00-24:00 Sobota: 10:00-24:00 Neděle: 10:00-23:00"
+      "openingHours": "Dnes: 11:00-24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00-24:00 Sobota: 10:00-24:00 Neděle: 10:00-23:00"
     },
     {
       "name": "V Podskalí",
@@ -1236,7 +1332,7 @@
       "name": "Vinohradský parlament",
       "district": "praha-2",
       "address": "Korunní, 1, 120 00, Praha 2",
-      "openingHours": "Dnes: 10:45 – 23:30 Pondělí: 10:45 – 23:00 Úterý: 10:45 – 23:30 Středa: 10:45 – 23:30 Čtvrtek: 10:45 – 24:00 Pátek: 10:45 – 24:00 Sobota: 11:30 – 24:00 Neděle: 11:30 – 23:00"
+      "openingHours": "Dnes: 10:45 – 24:00 Pondělí: 10:45 – 23:00 Úterý: 10:45 – 23:30 Středa: 10:45 – 23:30 Čtvrtek: 10:45 – 24:00 Pátek: 10:45 – 24:00 Sobota: 11:30 – 24:00 Neděle: 11:30 – 23:00"
     },
     {
       "name": "Restaurace Zapomenutý čas",
@@ -1257,12 +1353,6 @@
       "openingHours": "Dnes: 09:00 - 15:00 Pondělí: 09:00 - 15:00 Úterý: 09:00 - 15:00 Středa: 09:00 - 15:00 Čtvrtek: 09:00 - 15:00 Pátek: 09:00 - 15:00 Sobota: zavřeno Neděle: zavřeno"
     },
     {
-      "name": "Pub Na Plech",
-      "district": "praha-3",
-      "address": "Bořivojova , 503/25, 13000, Praha 3",
-      "openingHours": "Dnes: 11:00-23:00 Pondělí: 11:00-23:00 Úterý: 11:00-23:00 Středa: 11:00-23:00 Čtvrtek: 11:00-23:00 Pátek: 11:00-0:00 Sobota: 11:00-0:00 Neděle: 11:00-23:00"
-    },
-    {
       "name": "Balu Kitchen",
       "district": "praha-3",
       "address": "Pod Krejcárkem , 975/2 , 130 00, Praha 3",
@@ -1272,7 +1362,7 @@
       "name": "Bistro Empras",
       "district": "praha-3",
       "address": "Sudoměřská, 1092/30, 130 00, Praha 3",
-      "openingHours": "Dnes: 10:30 - 17:00 Pondělí: 10:30 - 17.00 Úterý: 10:30 - 17:00 Středa: 10:30 - 17:00 Čtvrtek: 10:30 - 17:00 Pátek: 10:30 - 16:30 Sobota: ---------- Neděle: ----------"
+      "openingHours": "Dnes: 10:30 - 16:30 Pondělí: 10:30 - 17.00 Úterý: 10:30 - 17:00 Středa: 10:30 - 17:00 Čtvrtek: 10:30 - 17:00 Pátek: 10:30 - 16:30 Sobota: ---------- Neděle: ----------"
     },
     {
       "name": "Bombay Express",
@@ -1284,13 +1374,13 @@
       "name": "Cafe Lux=Air",
       "district": "praha-3",
       "address": "Premyslovska , 43, 130 00, Praha 3",
-      "openingHours": "Dnes: 8:00 - 17:00 Pondělí: 8:00 - 17:00 Úterý: 8:00 - 17:00 Středa: 8:00 - 17:00 Čtvrtek: 8:00 - 17:00 Pátek: 8:00 - 15:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
+      "openingHours": "Dnes: 8:00 - 15:00 Pondělí: 8:00 - 17:00 Úterý: 8:00 - 17:00 Středa: 8:00 - 17:00 Čtvrtek: 8:00 - 17:00 Pátek: 8:00 - 15:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
     },
     {
       "name": "Gouranga",
       "district": "praha-3",
       "address": "Chlumova, 2, 13000, Praha 3",
-      "openingHours": "Dnes: 11:30 - 20:00 Pondělí: 11:30 - 20:00 Úterý: 11:30 - 20:00 Středa: 11:30 - 20:00 Čtvrtek: 11:30 - 20:00 Pátek: 11:30 - 17:00 Sobota: Zavřeno Neděle: Zavřeno"
+      "openingHours": "Dnes: 11:30 - 17:00 Pondělí: 11:30 - 20:00 Úterý: 11:30 - 20:00 Středa: 11:30 - 20:00 Čtvrtek: 11:30 - 20:00 Pátek: 11:30 - 17:00 Sobota: Zavřeno Neděle: Zavřeno"
     },
     {
       "name": "Jídelna Sudop",
@@ -1338,7 +1428,7 @@
       "name": "Menza AV GASTRO",
       "district": "praha-3",
       "address": "náměstí Winstona Churchilla, 1938/4, 130 67, Praha 3",
-      "openingHours": "Dnes: 11:00 - 18:30 Pondělí: 11:00 - 18:30 Úterý: 11:00 - 18:30 Středa: 11:00 - 18:30 Čtvrtek: 11:00 - 18:30 Pátek: 11:00 - 14:30 Sobota: Neděle:"
+      "openingHours": "Dnes: 11:00 - 14:30 Pondělí: 11:00 - 18:30 Úterý: 11:00 - 18:30 Středa: 11:00 - 18:30 Čtvrtek: 11:00 - 18:30 Pátek: 11:00 - 14:30 Sobota: Neděle:"
     },
     {
       "name": "Mikrofarma",
@@ -1356,19 +1446,19 @@
       "name": "Restaurace Oryx",
       "district": "praha-3",
       "address": "Na Jarově, 2, 130 00, Praha 3",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 12:00 - 00:00 Neděle: 12:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 12:00 - 00:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "Osika Restaurant",
       "district": "praha-3",
       "address": "Osiková , 2882/4, 130 00, Praha 3",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
-      "name": "Pivnice U Sadu",
+      "name": "Café Pavlač",
       "district": "praha-3",
-      "address": "Pospíšilova , 1528/2, 13000, Praha 3",
-      "openingHours": "Dnes: 08:00 - 04:00 Pondělí: 08:00 - 02:00 Úterý: 08:00 - 04:00 Středa: 08:00 - 04:00 Čtvrtek: 08:00 - 04:00 Pátek: 08:00 - 04:00 Sobota: 08:00 - 04:00 Neděle: 08:00 - 02:00"
+      "address": "Víta Nejedlého, 23, 13000, Praha 3",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle:"
     },
     {
       "name": "PJ Bistro a Bar",
@@ -1383,16 +1473,34 @@
       "openingHours": "Dnes: 11:00 – 01:00 Pondělí: 11:00 – 01:00 Úterý: 11:00 – 01:00 Středa: 11:00 – 01:00 Čtvrtek: 11:00 – 01:00 Pátek: 11:00 – 01:00 Sobota: 11:00 – 01:00 Neděle: 11:00 – 00:00"
     },
     {
+      "name": "Pub Na Plech",
+      "district": "praha-3",
+      "address": "Bořivojova , 503/25, 13000, Praha 3",
+      "openingHours": "Dnes: 11:00-0:00 Pondělí: 11:00-23:00 Úterý: 11:00-23:00 Středa: 11:00-23:00 Čtvrtek: 11:00-23:00 Pátek: 11:00-0:00 Sobota: 11:00-0:00 Neděle: 11:00-23:00"
+    },
+    {
+      "name": "Restaurace U Tří Prasátek",
+      "district": "praha-3",
+      "address": "Vinohradská, 122, 13000, Praha 3",
+      "openingHours": "Dnes: 11:00-00:00 Pondělí: 11:00-23:00 Úterý: 11:00-23:00 Středa: 11:00-23:00 Čtvrtek: 11:00-23:00 Pátek: 11:00-00:00 Sobota: 11:00-00:00 Neděle: 12:00-23:00"
+    },
+    {
       "name": "Roma Uno",
       "district": "praha-3",
       "address": "Jagellonská, 1634/16, 130 00, Praha 3",
       "openingHours": "Dnes: Nonstop Pondělí: Nonstop Úterý: Nonstop Středa: Nonstop Čtvrtek: Nonstop Pátek: Nonstop Sobota: Nonstop Neděle: Nonstop"
     },
     {
+      "name": "Sou100 Žižkov",
+      "district": "praha-3",
+      "address": "Štítného , 11/625, 130 00, Praha 3",
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 24:00"
+    },
+    {
       "name": "Spravovna",
       "district": "praha-3",
       "address": "Ondříčkova, 1, 130 00, Praha 3",
-      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 01:00 Pátek: 11:00 - 01:00 Sobota: 11:30 - 24:00 Neděle: 11:30 - 23:00"
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 01:00 Pátek: 11:00 - 01:00 Sobota: 11:30 - 24:00 Neděle: 11:30 - 23:00"
     },
     {
       "name": "Restaurace U 3 trojek",
@@ -1416,13 +1524,13 @@
       "name": "U Dobruských",
       "district": "praha-3",
       "address": "Husinecká , 829/6, 13000, Praha 3",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Pivnice U Járy",
       "district": "praha-3",
       "address": "Dalimilova, 1, 130 00, Praha 3",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "U Lapáčků",
@@ -1470,7 +1578,7 @@
       "name": "X Bowling Žižkov",
       "district": "praha-3",
       "address": "Pitterova , 5, 130 00, Praha 3",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Zelená Perla",
@@ -1479,16 +1587,16 @@
       "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 12:00 - 22:00 Neděle: 12:00 - 22:00"
     },
     {
-      "name": "Restaurace u Krčáku",
-      "district": "praha-4",
-      "address": "Hrabákova, 2001/21, 14800, Praha 4",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
-    },
-    {
       "name": "Perfect Canteen - Moneta",
       "district": "praha-4",
       "address": "Vyskočilova, 1422/1a,, 140 0, Praha 4",
-      "openingHours": "Dnes: 07:30 - 17:30 Pondělí: 07:30 - 17:30 Úterý: 07:30 - 17:30 Středa: 07:30 - 17:30 Čtvrtek: 07:30 - 17:30 Pátek: 07:30 - 16:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
+      "openingHours": "Dnes: 07:30 - 16:00 Pondělí: 07:30 - 17:30 Úterý: 07:30 - 17:30 Středa: 07:30 - 17:30 Čtvrtek: 07:30 - 17:30 Pátek: 07:30 - 16:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
+    },
+    {
+      "name": "Restaurace ABC",
+      "district": "praha-4",
+      "address": "Za Mlýnem, 1774/12, 147 00, Praha 4",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Arrosto Ristorante",
@@ -1500,7 +1608,7 @@
       "name": "Balounova restaurace U Břízy",
       "district": "praha-4",
       "address": "Jižní, IX , 2960/12, 141 00, Praha 4",
-      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 24:00"
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 24:00"
     },
     {
       "name": "Be Gourmet - Jídelna Bezová",
@@ -1512,7 +1620,7 @@
       "name": "BejkBuu KantýnaBar",
       "district": "praha-4",
       "address": "Sofijské náměstí, 3, 14300, Praha 4",
-      "openingHours": "Dnes: 7:00 - 22:00 Pondělí: 7:00 - 22:00 Úterý: 7:00 - 22:00 Středa: 7:00 - 22:00 Čtvrtek: 7:00 - 23:00 Pátek: 7:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 7:00 - 23:00 Pondělí: 7:00 - 22:00 Úterý: 7:00 - 22:00 Středa: 7:00 - 22:00 Čtvrtek: 7:00 - 23:00 Pátek: 7:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Bistro Plavecký areál Jedenáctka",
@@ -1524,7 +1632,7 @@
       "name": "Bistro Rybárna.net",
       "district": "praha-4",
       "address": "Na Dvorcích, 184/3, 140 00, Praha 4",
-      "openingHours": "Dnes: 11.00 - 16.00 Pondělí: 11.00 - 16.00 Úterý: 11.00 - 16.00 Středa: 11.00 - 16.00 Čtvrtek: 11.00 - 16.00 Pátek: 11.00 - 15.00 Sobota: Neděle:"
+      "openingHours": "Dnes: 11.00 - 15.00 Pondělí: 11.00 - 16.00 Úterý: 11.00 - 16.00 Středa: 11.00 - 16.00 Čtvrtek: 11.00 - 16.00 Pátek: 11.00 - 15.00 Sobota: Neděle:"
     },
     {
       "name": "Botanic",
@@ -1536,7 +1644,7 @@
       "name": "Bread & Water",
       "district": "praha-4",
       "address": "Kloknerova , 1245/1, 148 00, Praha 4",
-      "openingHours": "Dnes: 10:00 - 14:30 Pondělí: 10:00 - 14:30 Úterý: 10:00 - 14:00 Středa: 10:00 - 14:30 Čtvrtek: 10:00 - 14:00 Pátek: 10:00 - 14:00 Sobota: ---------- Neděle: ----------"
+      "openingHours": "Dnes: 10:00 - 14:00 Pondělí: 10:00 - 14:30 Úterý: 10:00 - 14:00 Středa: 10:00 - 14:30 Čtvrtek: 10:00 - 14:00 Pátek: 10:00 - 14:00 Sobota: ---------- Neděle: ----------"
     },
     {
       "name": "Kolkovna Budějovická",
@@ -1578,7 +1686,7 @@
       "name": "Eureka Kitchen",
       "district": "praha-4",
       "address": "Roztylské náměstí, 619/14, 14100, Praha 4",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Fresherie Bistro",
@@ -1602,13 +1710,13 @@
       "name": "Pizzeria il Pinocchio",
       "district": "praha-4",
       "address": "Komořanská , 157/11 , 14300, Praha 4",
-      "openingHours": "Dnes: 11:00 - 22:30 Pondělí: 11:00 - 22:30 Úterý: 11:00 - 22:30 Středa: 11:00 - 22:30 Čtvrtek: 11:00 - 22:30 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:30"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:30 Úterý: 11:00 - 22:30 Středa: 11:00 - 22:30 Čtvrtek: 11:00 - 22:30 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:30"
     },
     {
       "name": "il Primo Piatto",
       "district": "praha-4",
       "address": "Hornokrčská, 646/39, 140 00, Praha 4",
-      "openingHours": "Dnes: 08:00 – 22:00 Pondělí: 08:00 – 22:00 Úterý: 08:00 – 22:00 Středa: 08:00 – 22:00 Čtvrtek: 08:00 – 22:00 Pátek: 08:00 – 23:00 Sobota: Zavřeno Neděle: Zavřeno"
+      "openingHours": "Dnes: 08:00 – 23:00 Pondělí: 08:00 – 22:00 Úterý: 08:00 – 22:00 Středa: 08:00 – 22:00 Čtvrtek: 08:00 – 22:00 Pátek: 08:00 – 23:00 Sobota: Zavřeno Neděle: Zavřeno"
     },
     {
       "name": "Kafárna Na kus řeči",
@@ -1644,7 +1752,7 @@
       "name": "La Forchetta",
       "district": "praha-4",
       "address": "Na Strži , 343/5, 140 00, Praha 4",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: Neděle:"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Restaurace Maják",
@@ -1683,6 +1791,12 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
+      "name": "Na Paloučku",
+      "district": "praha-4",
+      "address": "Žateckých, 1091/16, 140 00, Praha 4",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+    },
+    {
       "name": "Na Pekařce",
       "district": "praha-4",
       "address": "Pod Pekařkou , 224/46, 14000, Praha 4",
@@ -1692,7 +1806,7 @@
       "name": "Restaurace na Rychtě",
       "district": "praha-4",
       "address": "Starochodovská, 72/5, 149 00, Praha 4",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Na Staré Sokolovně",
@@ -1722,7 +1836,7 @@
       "name": "Obederia",
       "district": "praha-4",
       "address": "Milevská , 5, 14000, Praha 4",
-      "openingHours": "Dnes: 8:00 - 15:00 Pondělí: 8:00 - 15:00 Úterý: 8:00 - 15:00 Středa: 8:00 - 15:00 Čtvrtek: 8:00 - 15:00 Pátek: 8:00 - 14:30 Sobota: Zavřeno Neděle: Zavřeno"
+      "openingHours": "Dnes: 8:00 - 14:30 Pondělí: 8:00 - 15:00 Úterý: 8:00 - 15:00 Středa: 8:00 - 15:00 Čtvrtek: 8:00 - 15:00 Pátek: 8:00 - 14:30 Sobota: Zavřeno Neděle: Zavřeno"
     },
     {
       "name": "Restaurace Olympie",
@@ -1752,19 +1866,19 @@
       "name": "Pizza Papa Cipolla",
       "district": "praha-4",
       "address": "Brandlova , 2381/1b, 149 00, Praha 4",
-      "openingHours": "Dnes: 10:30 - 23:00 Pondělí: 10:30 - 23:00 Úterý: 10:30 - 23:00 Středa: 10:30 - 23:00 Čtvrtek: 10:30 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 10:30 - 23:00"
-    },
-    {
-      "name": "Pizza West",
-      "district": "praha-4",
-      "address": "Náměstí bratří Synků, 5/1, 140 00, Praha 4",
-      "openingHours": "Dnes: 11:00 - 23:30 Pondělí: 11:00 - 23:30 Úterý: 11:00 - 23:30 Středa: 11:00 - 23:30 Čtvrtek: 11:00 - 23:30 Pátek: 11:00 - 23:30 Sobota: 11:00 - 23:30 Neděle: 11:00 - 23:30"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 10:30 - 23:00 Úterý: 10:30 - 23:00 Středa: 10:30 - 23:00 Čtvrtek: 10:30 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 10:30 - 23:00"
     },
     {
       "name": "Podolská kotva",
       "district": "praha-4",
       "address": "Podolské nábřeží , 46/20, 147 00, Praha 4",
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+    },
+    {
+      "name": "Prague Gate",
+      "district": "praha-4",
+      "address": "Turkova, 2319/5b, 149 00, Praha 4",
+      "openingHours": "Dnes: 8:00-15:00 Pondělí: 8:00-15:00 Úterý: 8:00-15:00 Středa: 8:00-15:00 Čtvrtek: 8:00-15:00 Pátek: 8:00-15:00 Sobota: Neděle:"
     },
     {
       "name": "Red hook",
@@ -1779,10 +1893,22 @@
       "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 12:00 - 22:00 Neděle: 12:00 - 22:00"
     },
     {
+      "name": "Restaurace u Krčáku",
+      "district": "praha-4",
+      "address": "Hrabákova, 2001/21, 14800, Praha 4",
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
+    },
+    {
       "name": "Řízkovna a Pizzeria Jižní město",
       "district": "praha-4",
       "address": "Brandlova, 2381/1b, 149 0, Praha 4",
-      "openingHours": "Dnes: 10:30 - 23:00 Pondělí: 10:30 - 23:00 Úterý: 10:30 - 23:00 Středa: 10:30 - 23:00 Čtvrtek: 10:30 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 10:30 - 23:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 10:30 - 23:00 Úterý: 10:30 - 23:00 Středa: 10:30 - 23:00 Čtvrtek: 10:30 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 10:30 - 23:00"
+    },
+    {
+      "name": "Šalanda Pankrác",
+      "district": "praha-4",
+      "address": "Na Strži , 2097/63, 140 00, Praha 4",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Šalanda U Čejpů",
@@ -1815,6 +1941,12 @@
       "openingHours": "Dnes: 10:30 - 23:00 Pondělí: 10:30 - 23:00 Úterý: 10:30 - 23:00 Středa: 10:30 - 23:00 Čtvrtek: 10:30 - 23:00 Pátek: 10:30 - 23:00 Sobota: 10:30 - 23:00 Neděle: 10:30 - 23:00"
     },
     {
+      "name": "Sliačská - Depo Kačerov DP",
+      "district": "praha-4",
+      "address": "Sliačská , 1150/1, 141 00, Praha 4",
+      "openingHours": "Dnes: 6:00 - 13:30 Pondělí: 6:00 - 13:30 Úterý: 6:00 - 13:30 Středa: 6:00 - 13:30 Čtvrtek: 6:00 - 13:30 Pátek: 6:00 - 13:30 Sobota: Neděle:"
+    },
+    {
       "name": "Tácy na Pankráci",
       "district": "praha-4",
       "address": "Na Strži, 65/1702, 14000, Praha 4",
@@ -1839,6 +1971,12 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
+      "name": "U Čámrse",
+      "district": "praha-4",
+      "address": "Ražická, 88, 143 00, Praha 4",
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
+    },
+    {
       "name": "U Čtyř Bernardýnů",
       "district": "praha-4",
       "address": "Novodvorská, 1176/112, 142 00, Praha 4",
@@ -1854,7 +1992,7 @@
       "name": "Pod Lípou",
       "district": "praha-4",
       "address": "Libušská, 393/225, 142 00, Praha 4",
-      "openingHours": "Dnes: 10:30 - 22:00 Pondělí: 10:30 - 22:00 Úterý: 10:30 - 22:00 Středa: 10:30 - 22:00 Čtvrtek: 10:30 - 22:00 Pátek: 10:30 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 21:00"
+      "openingHours": "Dnes: 10:30 - 23:00 Pondělí: 10:30 - 22:00 Úterý: 10:30 - 22:00 Středa: 10:30 - 22:00 Čtvrtek: 10:30 - 22:00 Pátek: 10:30 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 21:00"
     },
     {
       "name": "U Klokočníka",
@@ -1881,6 +2019,12 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
+      "name": "U Ryby",
+      "district": "praha-4",
+      "address": "Libušská, 400/115, 142 00, Praha 4",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+    },
+    {
       "name": "Restaurace V Čase",
       "district": "praha-4",
       "address": "Na Pankráci, 353/7, 140 00, Praha 4",
@@ -1890,7 +2034,7 @@
       "name": "XL Restaurant Grill & Bar",
       "district": "praha-4",
       "address": "Klecandova , 1, 149 00, Praha 4",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Grill Restaurant Za Větrem",
@@ -1902,13 +2046,13 @@
       "name": "ZÁVODNÍ JÍDELNA PRAŽSKÉ PLYNÁRENSKÉ, A.S.",
       "district": "praha-4",
       "address": "U Plynárny, 500 , 145 08, Praha 4",
-      "openingHours": "Dnes: 12:00 - 13:30 Pondělí: 12:00 - 13:30 Úterý: 12:00 - 13:30 Středa: 12:00 - 13:30 Čtvrtek: 12:00 - 13:30 Pátek: 12:00 - 13:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
+      "openingHours": "Dnes: 12:00 - 13:00 Pondělí: 12:00 - 13:30 Úterý: 12:00 - 13:30 Středa: 12:00 - 13:30 Čtvrtek: 12:00 - 13:30 Pátek: 12:00 - 13:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
     },
     {
       "name": "Hostinec \"U Rozcestí\"",
       "district": "praha-5",
       "address": "K Lochkovu, 377, 154 00, Praha 5",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Ananta",
@@ -1917,10 +2061,22 @@
       "openingHours": "Dnes: 11:00 - 21:00 Pondělí: 11:00 - 21:00 Úterý: 11:00 - 21:00 Středa: 11:00 - 21:00 Čtvrtek: 11:00 - 21:00 Pátek: 11:00 - 21:00 Sobota: Zavřeno. Neděle: Zavřeno."
     },
     {
+      "name": "Plzeňský restaurant Anděl",
+      "district": "praha-5",
+      "address": "Nádražní, 60/114, 150 00, Praha 5",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+    },
+    {
       "name": "Andělský Pivovar",
       "district": "praha-5",
       "address": "Lidická, 30, 15000, Praha 5",
-      "openingHours": "Dnes: 11:00 - 0:00 Pondělí: 11:00 - 0:00 Úterý: 11:00 - 0:00 Středa: 11:00 - 0:00 Čtvrtek: 11:00 - 0:00 Pátek: 11:00 -0:00 Sobota: 11:00 - 0:00 Neděle: 11:00 - 0:00"
+      "openingHours": "Dnes: 11:00 -0:00 Pondělí: 11:00 - 0:00 Úterý: 11:00 - 0:00 Středa: 11:00 - 0:00 Čtvrtek: 11:00 - 0:00 Pátek: 11:00 -0:00 Sobota: 11:00 - 0:00 Neděle: 11:00 - 0:00"
+    },
+    {
+      "name": "Arbeska",
+      "district": "praha-5",
+      "address": "Zubatého, 289/3, 150 00, Praha 5",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 15:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 13:00 - 23:00 Neděle:"
     },
     {
       "name": "Bendy Lounge",
@@ -1968,13 +2124,25 @@
       "name": "Gastro Bistro",
       "district": "praha-5",
       "address": "Zborovská, 81/11, 150 21, Praha 5",
-      "openingHours": "Dnes: 07:00 - 15:00 Pondělí: 07:00 - 15:00 Úterý: 07:00 - 14:00 Středa: 07:00 - 15:00 Čtvrtek: 07:00 - 14:00 Pátek: 07:00 - 14:00 Sobota: ---------- Neděle: ----------"
+      "openingHours": "Dnes: 07:00 - 14:00 Pondělí: 07:00 - 15:00 Úterý: 07:00 - 14:00 Středa: 07:00 - 15:00 Čtvrtek: 07:00 - 14:00 Pátek: 07:00 - 14:00 Sobota: ---------- Neděle: ----------"
+    },
+    {
+      "name": "U svatého Filipa a Jakuba",
+      "district": "praha-5",
+      "address": "Arbesovo náměstí , 71/5, 150 00, Praha 5",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Plzeňský restaurant Kamera",
       "district": "praha-5",
       "address": "Tilleho náměstí, 792/2, 150 00, Praha 5",
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+    },
+    {
+      "name": "Kaskáda",
+      "district": "praha-5",
+      "address": "Voskovcova , 1075/43, 152 00, Praha 5",
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Klamovka",
@@ -1989,6 +2157,12 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: dle rezervací Neděle: dle rezervací"
     },
     {
+      "name": "Le Camille",
+      "district": "praha-5",
+      "address": "Štefánikova, 316/8, 15000, Praha 5",
+      "openingHours": "Dnes: 7:00 - 20:00 Pondělí: 7:00 - 20:00 Úterý: 7:00 - 20:00 Středa: 7:00 - 20:00 Čtvrtek: 7:00 - 20:00 Pátek: 7:00 - 20:00 Sobota: 10:00 - 17:00 Neděle: 10:00 - 17:00"
+    },
+    {
       "name": "Lokal Blok",
       "district": "praha-5",
       "address": "Náměstí 14. října , 2173/1, 150 00, Praha 5",
@@ -1998,13 +2172,13 @@
       "name": "Loki Burgers",
       "district": "praha-5",
       "address": "Vítězná , 419/15, 150 00, Praha 5",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Mark's pub",
       "district": "praha-5",
       "address": "Bozděchova, 758/8, 15000, Praha 5",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 12:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 12:00 - 22:00"
     },
     {
       "name": "Mlejn",
@@ -2025,6 +2199,12 @@
       "openingHours": "Dnes: 11:00 - 23:30 Pondělí: 11:00 - 23:30 Úterý: 11:00 - 23:30 Středa: 11:00 - 23:30 Čtvrtek: 11:00 - 23:30 Pátek: 11:00 - 23:30 Sobota: 11:00 - 23:30 Neděle: 11:00 - 23:30"
     },
     {
+      "name": "NaJedli",
+      "district": "praha-5",
+      "address": "Plzeňská , 608/7, 150 00, Praha 5",
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:30 Úterý: 11:00 - 23:30 Středa: 11:00 - 23:30 Čtvrtek: 11:00 - 23:30 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: Zavřeno"
+    },
+    {
       "name": "Na kopci",
       "district": "praha-5",
       "address": "K Závěrce , 2774/20, 150 00, Praha 5",
@@ -2040,7 +2220,7 @@
       "name": "Na Václavce 32",
       "district": "praha-5",
       "address": "Na Václavce , 1079/32, 150 00, Praha 5",
-      "openingHours": "Dnes: 11:30 - 21:00 Pondělí: 11:30 - 21:00 Úterý: 11:30 - 21:00 Středa: 11:30 - 21:00 Čtvrtek: 11:30 - 21:00 Pátek: 11:30 - 22:00 Sobota: 12:00 - 22:00 Neděle: 12:00 - 20:00"
+      "openingHours": "Dnes: 11:30 - 22:00 Pondělí: 11:30 - 21:00 Úterý: 11:30 - 21:00 Středa: 11:30 - 21:00 Čtvrtek: 11:30 - 21:00 Pátek: 11:30 - 22:00 Sobota: 12:00 - 22:00 Neděle: 12:00 - 20:00"
     },
     {
       "name": "Olive Coral",
@@ -2070,7 +2250,7 @@
       "name": "Radegastovna Perón",
       "district": "praha-5",
       "address": "Stroupežnického, 20, 115 00, Praha 5",
-      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 12:00 - 01:00 Sobota: 12:00 - 01:00 Neděle:"
+      "openingHours": "Dnes: 12:00 - 01:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 12:00 - 01:00 Sobota: 12:00 - 01:00 Neděle:"
     },
     {
       "name": "Potrefená husa Na Verandách",
@@ -2088,7 +2268,7 @@
       "name": "Restaurace Pod Černým vrchem",
       "district": "praha-5",
       "address": "Mahenova, 5, 150 00, Praha 5",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00-23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 02:00 Sobota: 15:00 - 02:00 Neděle: 13:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 02:00 Pondělí: 11:00-23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 02:00 Sobota: 15:00 - 02:00 Neděle: 13:00 - 23:00"
     },
     {
       "name": "Restaurace Pod Radnicí",
@@ -2106,7 +2286,7 @@
       "name": "Red Café",
       "district": "praha-5",
       "address": "náměstí Junkových , 2, 155 00, Praha 5",
-      "openingHours": "Dnes: 07:30 - 15:00 Pondělí: 07:30 - 15:00 Úterý: 07:30 - 15:00 Středa: 07:30 - 15:00 Čtvrtek: 07:30 - 15:00 Pátek: 07:30 - 14:00 Sobota: zavřeno Neděle: zavřeno"
+      "openingHours": "Dnes: 07:30 - 14:00 Pondělí: 07:30 - 15:00 Úterý: 07:30 - 15:00 Středa: 07:30 - 15:00 Čtvrtek: 07:30 - 15:00 Pátek: 07:30 - 14:00 Sobota: zavřeno Neděle: zavřeno"
     },
     {
       "name": "Restaurace Akcent",
@@ -2118,13 +2298,13 @@
       "name": "Šenkýrna Hlubina",
       "district": "praha-5",
       "address": "Lidická, 37, 15000, Praha 5",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Škoda lásky",
       "district": "praha-5",
       "address": "Zbraslavské náměstí , 453 , 156 00, Praha 5",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 11:00 - 21:00"
+      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 11:00 - 21:00"
     },
     {
       "name": "Hotel Smaragd",
@@ -2137,6 +2317,12 @@
       "district": "praha-5",
       "address": "Na Čečeličce, 402, 150 00, Praha 5",
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+    },
+    {
+      "name": "Restaurace SoliS",
+      "district": "praha-5",
+      "address": "Kobrova , 3354/5, 150000, Praha 5",
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Kolkovna Stodůlky",
@@ -2160,13 +2346,19 @@
       "name": "U Bílého Lva",
       "district": "praha-5",
       "address": "Na bělidle, 30/310, 150 00, Praha 5",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:30 - 23:00 Neděle: 11:30 - 22:00"
+      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:30 - 23:00 Neděle: 11:30 - 22:00"
     },
     {
       "name": "Restaurace U Bůčka",
       "district": "praha-5",
       "address": "K Lochkovu, 29/7, 154 00, Praha 5",
-      "openingHours": "Dnes: 10:30 - 22:00 Pondělí: 10:30 - 22:00 Úterý: 10:30 - 22:00 Středa: 10:30 - 22:00 Čtvrtek: 10:30 - 22:00 Pátek: 10:30 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 10:30 - 23:00 Pondělí: 10:30 - 22:00 Úterý: 10:30 - 22:00 Středa: 10:30 - 22:00 Čtvrtek: 10:30 - 22:00 Pátek: 10:30 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+    },
+    {
+      "name": "Srdcovka U Drsnejch",
+      "district": "praha-5",
+      "address": "Mukařovského, 1985/8, 155 00, Praha 5",
+      "openingHours": "Dnes: 10:30 - 24:00 Pondělí: 10:30 - 24:00 Úterý: 10:30 - 24:00 Středa: 10:30 - 24:00 Čtvrtek: 10:30 - 24:00 Pátek: 10:30 - 24:00 Sobota: 10:30 - 24:00 Neděle: 10:30 - 24:00"
     },
     {
       "name": "Restaurace U Kristiána",
@@ -2184,13 +2376,19 @@
       "name": "Restaurace U Přístavu",
       "district": "praha-5",
       "address": "U Malé řeky, 623, 156 00, Praha 5",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 21:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 21:00"
     },
     {
       "name": "U Ringhoferky",
       "district": "praha-5",
       "address": "Radlická, 3185/1c, 150 00, Praha 5",
       "openingHours": "Dnes: Pondělí: Úterý: Středa: Čtvrtek: Pátek: Sobota: Neděle:"
+    },
+    {
+      "name": "U Sousedů",
+      "district": "praha-5",
+      "address": "Pod Kavalírkou, 1311/29, 150 00, Praha 5",
+      "openingHours": "Dnes: 11:00–23:00 Pondělí: 11:00–23:00 Úterý: 11:00–23:00 Středa: 11:00–23:00 Čtvrtek: 11:00–23:00 Pátek: 11:00–23:00 Sobota: 11:00–23:00 Neděle: 11:00–23:00"
     },
     {
       "name": "U Starého lva",
@@ -2203,6 +2401,12 @@
       "district": "praha-5",
       "address": "V Stráni , 11, 155 00, Praha 5",
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+    },
+    {
+      "name": "Smíchovské Vidličky a nože",
+      "district": "praha-5",
+      "address": "Vodní , 93/11, 150 00, Praha 5",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 12:00 - 23:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "Volcano Grill",
@@ -2232,19 +2436,19 @@
       "name": "Zlatý Klas",
       "district": "praha-5",
       "address": "Plzeňská , 609/9, 150 00, Praha 5",
-      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 01:00 Sobota: 11:30 - 01:00 Neděle: 11:30 - 23:00"
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 01:00 Sobota: 11:30 - 01:00 Neděle: 11:30 - 23:00"
+    },
+    {
+      "name": "Dejvická 34",
+      "district": "praha-6",
+      "address": "Dejvická, 34, 16000, Praha 6",
+      "openingHours": "Dnes: 12:00-15:00 a 16:30- Pondělí: Úterý: 12:00-15:00 a 16:30- Středa: 12:00-15:00 a 16:30- Čtvrtek: 12:00-15:00 a 16:30- Pátek: 12:00-15:00 a 16:30- Sobota: 12:00-15:00 a 16:30- Neděle:"
     },
     {
       "name": "Restaurace U Drahušky",
       "district": "praha-6",
       "address": "Ke Goniu, 123, 16400, Praha 6",
       "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
-    },
-    {
-      "name": "Restaurace U Topolů",
-      "district": "praha-6",
-      "address": "Jugoslávských partyzánů , 32, 160 0, Praha 6",
-      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 24:00"
     },
     {
       "name": "500 Restaurant",
@@ -2256,13 +2460,19 @@
       "name": "a Table!",
       "district": "praha-6",
       "address": "Mařákova, 276/10, 16000, Praha 6",
-      "openingHours": "Dnes: 7:30-23.00 Pondělí: 7:30-23.00 Úterý: 11:30-23.00 Středa: 7:30-23.00 Čtvrtek: 11:30-23.00 Pátek: 11:30-23.00 Sobota: 11.30-23.00 Neděle:"
+      "openingHours": "Dnes: 11:30-23.00 Pondělí: 7:30-23.00 Úterý: 11:30-23.00 Středa: 7:30-23.00 Čtvrtek: 11:30-23.00 Pátek: 11:30-23.00 Sobota: 11.30-23.00 Neděle:"
+    },
+    {
+      "name": "Ballon restaurant",
+      "district": "praha-6",
+      "address": "Kladenská, 115, 16000, Praha 6",
+      "openingHours": "Dnes: 9:30 - 23:30 Pondělí: 9:30 - 23:30 Úterý: 9:30 - 23:30 Středa: 9:30 - 23:30 Čtvrtek: 9:30 - 23:30 Pátek: 9:30 - 23:30 Sobota: 9:30 - 23:30 Neděle: 9:30 - 23:30"
     },
     {
       "name": "Bowling Manta",
       "district": "praha-6",
       "address": "Makovského, 1342, 16300, Praha 6",
-      "openingHours": "Dnes: 11.00 – 24.00 Pondělí: 11.00 – 24.00 Úterý: 11.00 – 24.00 Středa: 11.00 – 24.00 Čtvrtek: 11.00 – 24.00 Pátek: 11.00 – 1.00 Sobota: 11.00 – 1.00 Neděle: 11.00 – 24.00"
+      "openingHours": "Dnes: 11.00 – 1.00 Pondělí: 11.00 – 24.00 Úterý: 11.00 – 24.00 Středa: 11.00 – 24.00 Čtvrtek: 11.00 – 24.00 Pátek: 11.00 – 1.00 Sobota: 11.00 – 1.00 Neděle: 11.00 – 24.00"
     },
     {
       "name": "Budvarka",
@@ -2298,7 +2508,7 @@
       "name": "Country Life Dejvice",
       "district": "praha-6",
       "address": "Čs. armády, 30, 160 00, Praha 6",
-      "openingHours": "Dnes: 10.00 - 18.00 Pondělí: 10.00 - 18.00 Úterý: 10.00 - 18.00 Středa: 10.00 - 18.00 Čtvrtek: 10.00 - 18.00 Pátek: 10.00 - 17.00 Sobota: zavřeno Neděle: zavřeno"
+      "openingHours": "Dnes: 10.00 - 17.00 Pondělí: 10.00 - 18.00 Úterý: 10.00 - 18.00 Středa: 10.00 - 18.00 Čtvrtek: 10.00 - 18.00 Pátek: 10.00 - 17.00 Sobota: zavřeno Neděle: zavřeno"
     },
     {
       "name": "Hotel DAP ***",
@@ -2313,16 +2523,34 @@
       "openingHours": "Dnes: 10:30 – 24:00 Pondělí: 10:30 – 23:00 Úterý: 10:30 – 23:00 Středa: 10:30 – 24:00 Čtvrtek: 10:30 – 24:00 Pátek: 10:30 – 24:00 Sobota: 11:00 – 23:00 Neděle: 11:00 – 23:00"
     },
     {
+      "name": "Ristorante Fabiano",
+      "district": "praha-6",
+      "address": "Libocká, 64/10, 16200, Praha 6",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+    },
+    {
       "name": "Guilty Pleasure Diner",
       "district": "praha-6",
       "address": "Terronská, 727/7, 16000, Praha 6",
-      "openingHours": "Dnes: 11:30 - 22:00 Pondělí: 11:30 - 22:00 Úterý: 11:30 - 22:00 Středa: 11:30 - 22:00 Čtvrtek: 11:30 - 22:00 Pátek: 11:30 - 00:00 Sobota: 12:00 - 00:00 Neděle: 12:00 - 22:00"
+      "openingHours": "Dnes: 11:30 - 00:00 Pondělí: 15:00 - 22:00 Úterý: 11:30 - 22:00 Středa: 11:30 - 22:00 Čtvrtek: 11:30 - 22:00 Pátek: 11:30 - 00:00 Sobota: 12:00 - 00:00 Neděle: 12:00 - 22:00"
+    },
+    {
+      "name": "Hotel Krystal",
+      "district": "praha-6",
+      "address": "José Martího, 407/2, 162 00, Praha 6",
+      "openingHours": "Dnes: 07:00 - 22:00 Pondělí: 07:00 - 22:00 Úterý: 07:00 - 22:00 Středa: 07:00 - 22:00 Čtvrtek: 07:00 - 22:00 Pátek: 07:00 - 22:00 Sobota: 07:00 - 22:00 Neděle: 07:00 - 22:00"
     },
     {
       "name": "Stravování Hvězdička",
       "district": "praha-6",
       "address": "Heyrovského náměstí, 1888/2 , 162 00, Praha 6",
       "openingHours": "Dnes: 6:00–14:00 Pondělí: 6:00–14:00 Úterý: 6:00–14:00 Středa: 6:00–14:00 Čtvrtek: 6:00–14:00 Pátek: 6:00–14:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
+    },
+    {
+      "name": "Restaurace Kaštan",
+      "district": "praha-6",
+      "address": "V Kruhu , 2, 160 0, Praha 6",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Klášterní Šenk",
@@ -2349,6 +2577,12 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
+      "name": "Na břehu Rhôny",
+      "district": "praha-6",
+      "address": "Puškinovo náměstí, 633/13, 160 00, Praha 6",
+      "openingHours": "Dnes: 11:30 - 22:00 Pondělí: 11:30 - 22:00 Úterý: 11:30 - 22:00 Středa: 11:30 - 22:00 Čtvrtek: 11:30 - 22:00 Pátek: 11:30 - 22:00 Sobota: 11:30 - 22:00 Neděle: 11:30 - 22:00"
+    },
+    {
       "name": "Na Hradčanské",
       "district": "praha-6",
       "address": "Milady Horákové, 125, 16000, Praha 6",
@@ -2370,7 +2604,13 @@
       "name": "Restaurace Na Marjánce",
       "district": "praha-6",
       "address": "Bělohorská, 262/35, 16900, Praha 6",
-      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 11:00 - 24:00"
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 11:00 - 24:00"
+    },
+    {
+      "name": "Restaurace Na Markétě",
+      "district": "praha-6",
+      "address": "Radimova, 2322/40, 160 00, Praha 6",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Restaurace Na Rozhraní",
@@ -2395,6 +2635,12 @@
       "district": "praha-6",
       "address": "Uralská, 9, 16000, Praha 6",
       "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 24:00"
+    },
+    {
+      "name": "Nad Alejí",
+      "district": "praha-6",
+      "address": "Brunclíkova, 1875/17, 16200, Praha 6",
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 12:00 - 24:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "Oléo Pazzo",
@@ -2433,22 +2679,34 @@
       "openingHours": "Dnes: 10:00 - 24:00 Pondělí: 10:00 - 24:00 Úterý: 10:00 - 24:00 Středa: 10:00 - 24:00 Čtvrtek: 10:00 - 24:00 Pátek: 10:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 24:00"
     },
     {
+      "name": "Staročeská krčma",
+      "district": "praha-6",
+      "address": "V.P. ČKALOVA , 15 , 160 00, Praha 6",
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
+    },
+    {
       "name": "Stejkárna Řepy",
       "district": "praha-6",
       "address": "Žufanova , 1714/28, 16300, Praha 6",
-      "openingHours": "Dnes: 11:00 – 23:00 Pondělí: 11:00 – 23:00 Úterý: 11:00 – 23:00 Středa: 11:00 – 23:00 Čtvrtek: 11:00 – 23:00 Pátek: 11:00 – 24:00 Sobota: 12:00 – 24:00 Neděle: 12:00 – 22:00"
+      "openingHours": "Dnes: 11:00 – 24:00 Pondělí: 11:00 – 23:00 Úterý: 11:00 – 23:00 Středa: 11:00 – 23:00 Čtvrtek: 11:00 – 23:00 Pátek: 11:00 – 24:00 Sobota: 12:00 – 24:00 Neděle: 12:00 – 22:00"
     },
     {
       "name": "The Pub",
       "district": "praha-6",
       "address": "Čs. Armády, 22, 16000, Praha 6",
-      "openingHours": "Dnes: 10:00 - 24:00 Pondělí: 10:00 - 24:00 Úterý: 10:00 - 24:00 Středa: 10:00 - 24:00 Čtvrtek: 10:00 - 24:00 Pátek: 10:00 – 02:00 Sobota: 16:00 - 02:00 Neděle: 16:00 - 23:00"
+      "openingHours": "Dnes: 10:00 – 02:00 Pondělí: 10:00 - 24:00 Úterý: 10:00 - 24:00 Středa: 10:00 - 24:00 Čtvrtek: 10:00 - 24:00 Pátek: 10:00 – 02:00 Sobota: 16:00 - 02:00 Neděle: 16:00 - 23:00"
     },
     {
       "name": "Tonkin Dejvice",
       "district": "praha-6",
       "address": "Na Hutích, 661/9, 160 00, Praha 6",
       "openingHours": "Dnes: 11:00 - 21:30 Pondělí: 11:00 - 21:30 Úterý: 11:00 - 21:30 Středa: 11:00 - 21:30 Čtvrtek: 11:00 - 21:30 Pátek: 11:00 - 21:30 Sobota: 11:00 - 21:30 Neděle: 11:00 - 21:30"
+    },
+    {
+      "name": "Bernard Pub U Bílého Lva",
+      "district": "praha-6",
+      "address": "Bělohorská, 241/79, 169 00, Praha 6",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "U Čechů",
@@ -2460,13 +2718,13 @@
       "name": "Restaurace U Holečků",
       "district": "praha-6",
       "address": "Libocká, 268/6, 16200, Praha 6",
-      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 00:00 Úterý: 11:00 - 00:00 Středa: 11:00 - 00:00 Čtvrtek: 11:00 - 00:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 11:00 - 00:00"
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 00:00 Úterý: 11:00 - 00:00 Středa: 11:00 - 00:00 Čtvrtek: 11:00 - 00:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 11:00 - 00:00"
     },
     {
       "name": "U Marčanů",
       "district": "praha-6",
       "address": "Veleslavínská , 14 , 162 00, Praha 6",
-      "openingHours": "Dnes: 11:00 - 15:30 Pondělí: 11:00 - 15:30 Úterý: 11:00 - 15:30 Středa: 11:00 - 15:30 Čtvrtek: 11:00 - 15:30 Pátek: 11:00 - 22:00 Sobota: 11:00-22:00 Neděle: ZAVŘENO"
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 15:30 Úterý: 11:00 - 15:30 Středa: 11:00 - 15:30 Čtvrtek: 11:00 - 15:30 Pátek: 11:00 - 22:00 Sobota: 11:00-22:00 Neděle: ZAVŘENO"
     },
     {
       "name": "U Pětníka",
@@ -2481,10 +2739,16 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
+      "name": "Restaurace U Topolů",
+      "district": "praha-6",
+      "address": "Jugoslávských partyzánů , 32, 160 0, Praha 6",
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 24:00"
+    },
+    {
       "name": "Restaurace U Viléma",
       "district": "praha-6",
       "address": "Čs. armády, 276/3, 16000, Praha 6",
-      "openingHours": "Dnes: 11.00:23:00 Pondělí: 11:00-23:00 Úterý: 11:00-23:00 Středa: 11.00:23:00 Čtvrtek: 11:00-23:00 Pátek: 11:00-23:00 Sobota: 11:00-23:00 Neděle: 11:00-23:00"
+      "openingHours": "Dnes: 11:00-23:00 Pondělí: 11:00-23:00 Úterý: 11:00-23:00 Středa: 11.00:23:00 Čtvrtek: 11:00-23:00 Pátek: 11:00-23:00 Sobota: 11:00-23:00 Neděle: 11:00-23:00"
     },
     {
       "name": "V zahradě",
@@ -2511,12 +2775,6 @@
       "openingHours": "Dnes: Pondělí: Úterý: Středa: Čtvrtek: Pátek: Sobota: Neděle:"
     },
     {
-      "name": "U Kohouta",
-      "district": "praha-7",
-      "address": "Janovského, 36, 170 00, Praha 7",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
-    },
-    {
       "name": "Kolkovna Argentinská",
       "district": "praha-7",
       "address": "U garáží , 1611/1, 170 00, Praha 7",
@@ -2527,6 +2785,12 @@
       "district": "praha-7",
       "address": "Milady Horákové, 8, 17000, Praha 7",
       "openingHours": "Dnes: 8:00 - 21:00 Pondělí: 8:00 - 21:00 Úterý: 8:00 - 21:00 Středa: 8:00 - 21:00 Čtvrtek: 8:00 - 21:00 Pátek: 8:00 - 21:00 Sobota: 8:00 - 21:00 Neděle: 8:00 - 21:00"
+    },
+    {
+      "name": "Belcredi Bistro & Bar",
+      "district": "praha-7",
+      "address": "Milady Horákové, 479/19, 170 00, Praha 7",
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: ---------- Neděle: ----------"
     },
     {
       "name": "bento café & bistro",
@@ -2562,7 +2826,7 @@
       "name": "Dim Sum Spot Letná",
       "district": "praha-7",
       "address": "Milady Horákové , 806/29, 170 00, Praha 7",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 9:00 - 22:00 Sobota: 9:00 - 22:00 Neděle: 9:00 - 22:00"
+      "openingHours": "Dnes: 9:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 9:00 - 22:00 Sobota: 9:00 - 22:00 Neděle: 9:00 - 22:00"
     },
     {
       "name": "Domažlická Jizba",
@@ -2646,7 +2910,7 @@
       "name": "Mama Shelter Prague",
       "district": "praha-7",
       "address": "Veletržní , 1502/20, 17000, Praha 7",
-      "openingHours": "Dnes: 07:00 - 23:00 Pondělí: 07:00 - 23:00 Úterý: 07:00 - 23:00 Středa: 07:00 - 23:00 Čtvrtek: 07:00 - 23:00 Pátek: 07:00 - 24:00 Sobota: 07:00 - 24:00 Neděle: 07:00 - 22:00"
+      "openingHours": "Dnes: 07:00 - 24:00 Pondělí: 07:00 - 23:00 Úterý: 07:00 - 23:00 Středa: 07:00 - 23:00 Čtvrtek: 07:00 - 23:00 Pátek: 07:00 - 24:00 Sobota: 07:00 - 24:00 Neděle: 07:00 - 22:00"
     },
     {
       "name": "Restaurace Na Mělníku",
@@ -2691,16 +2955,10 @@
       "openingHours": "Dnes: 10:30 - 17:00 Pondělí: 10:30 - 17:00 Úterý: 10:30 - 17:00 Středa: 10:30 - 17:00 Čtvrtek: 10:30 - 17:00 Pátek: 10:30 - 17:00 Sobota: Neděle:"
     },
     {
-      "name": "REAL BOX Písek, spol. s r.o.",
-      "district": "praha-7",
-      "address": "Kamenická , 607/17, 170 00, Praha 7",
-      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 01:00 Sobota: 11:30 - 01:00 Neděle: 11:30 - 23:30"
-    },
-    {
       "name": "Restaurace U divadla",
       "district": "praha-7",
       "address": "pplk. Sochora, 1387/9, 17000, Praha 7",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 2300 Sobota: 12:00 - 23:00 Neděle: 12:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 2300 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 2300 Sobota: 12:00 - 23:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "Salut Restaurant",
@@ -2718,7 +2976,7 @@
       "name": "Stereo",
       "district": "praha-7",
       "address": "Ovenecká , 562/26, 170 00, Praha 7",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:30 - 24:00 Neděle: 11:30 - 22:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:30 - 24:00 Neděle: 11:30 - 22:00"
     },
     {
       "name": "Teplá Kačka",
@@ -2737,6 +2995,12 @@
       "district": "praha-7",
       "address": "Dukelských Hrdinů, 573/30, 170 00, Praha 7",
       "openingHours": "Dnes: 11:00 – 0:00 Pondělí: 11:00 – 0:00 Úterý: 11:00 – 0:00 Středa: 11:00 – 0:00 Čtvrtek: 11:00 – 0:00 Pátek: 11:00 – 0:00 Sobota: 11:00 – 0:00 Neděle: 11:00 – 0:00"
+    },
+    {
+      "name": "U Kohouta",
+      "district": "praha-7",
+      "address": "Janovského, 36, 170 00, Praha 7",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "U Malého Berlína",
@@ -2787,16 +3051,16 @@
       "openingHours": "Dnes: 10:00-22:00 Pondělí: 10:00-22:00 Úterý: 10:00-22:00 Středa: 10:00-22:00 Čtvrtek: 10:00-22:00 Pátek: 10:00-22:00 Sobota: 10:30-21:00 Neděle: 10:30-21:00"
     },
     {
+      "name": "Vegtral restaurace bar",
+      "district": "praha-7",
+      "address": "Čechova, 243/12, 170 00, Praha 7",
+      "openingHours": "Dnes: 12.00 - 24.00 Pondělí: 12.00 - 24.00 Úterý: 12.00 - 24.00 Středa: 12.00 - 24.00 Čtvrtek: 12.00 - 24.00 Pátek: 12.00 - 24.00 Sobota: 12.00 - 24.00 Neděle: 12.00 - 24.00"
+    },
+    {
       "name": "Ztracený ráj",
       "district": "praha-7",
       "address": "Čechova, 239/9, 17000, Praha 7",
       "openingHours": "Dnes: 11:00 - 23:30 Pondělí: 11:00 - 23:30 Úterý: 11:00 - 23:30 Středa: 11:00 - 23:30 Čtvrtek: 11:00 - 23:30 Pátek: 11:00 - 23:30 Sobota: 11:30 - 23:30 Neděle: 11:30 - 23:00"
-    },
-    {
-      "name": "Restaurace Koráb",
-      "district": "praha-8",
-      "address": "Krejčího, 2261/2a, 18000, Praha 8",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Arthur's Pub Karlín",
@@ -2805,16 +3069,28 @@
       "openingHours": "Dnes: 11:30 - 24:00 Pondělí: Zavřeno Úterý: 11:30 - 24:00 Středa: 11:30 - 24:00 Čtvrtek: 11:30 - 24:00 Pátek: 11:30 - 24:00 Sobota: 16:00 - 24:00 Neděle: Zavřeno"
     },
     {
+      "name": "Bella Vita Karlin",
+      "district": "praha-8",
+      "address": "Křižíkova, 65a, 19800, Praha 8",
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
+    },
+    {
       "name": "Bistro Avion",
       "district": "praha-8",
       "address": "Českomoravská , 2408/1a, 190 00, Praha 8",
       "openingHours": "Dnes: Pondělí: Úterý: Středa: Čtvrtek: Pátek: Sobota: Neděle:"
     },
     {
+      "name": "Bistro Genius",
+      "district": "praha-8",
+      "address": "Dopraváků, 749/3, 184 00, Praha 8",
+      "openingHours": "Dnes: 9:00 – 14:00 Pondělí: 9:00 – 14:00 Úterý: 9:00 – 14:00 Středa: 9:00 – 14:00 Čtvrtek: 9:00 – 14:00 Pátek: 9:00 – 14:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
+    },
+    {
       "name": "Restaurace Palmovka by Bohemia Boards&Brews",
       "district": "praha-8",
       "address": "Sokolovská , 125, 18000, Praha 8",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 -23:00 Sobota: 16:00 - 23:00 Neděle: 16:00 - 22:00"
+      "openingHours": "Dnes: 11:00 -23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 -23:00 Sobota: 16:00 - 23:00 Neděle: 16:00 - 22:00"
     },
     {
       "name": "Bonaccia",
@@ -2844,7 +3120,7 @@
       "name": "Castle Residence",
       "district": "praha-8",
       "address": "Květinářská , 755, 182 00, Praha 8",
-      "openingHours": "Dnes: 07:00 - 22:00 Pondělí: 07:00 - 22:00 Úterý: 07:00 - 22:00 Středa: 07:00 - 22:00 Čtvrtek: 07:00 - 22:00 Pátek: 07:00 - 23:00 Sobota: 7,30 - 23:00 Neděle: 7,30 - 22:00"
+      "openingHours": "Dnes: 07:00 - 23:00 Pondělí: 07:00 - 22:00 Úterý: 07:00 - 22:00 Středa: 07:00 - 22:00 Čtvrtek: 07:00 - 22:00 Pátek: 07:00 - 23:00 Sobota: 7,30 - 23:00 Neděle: 7,30 - 22:00"
     },
     {
       "name": "Charleston",
@@ -2862,7 +3138,7 @@
       "name": "Curry House- Indian Nepali and Bangladeshi Restaurant",
       "district": "praha-8",
       "address": "Novákových, 7, 180 00, Praha 8",
-      "openingHours": "Dnes: 11:00 - 22: 00 Pondělí: 11:00 - 22: 00 Úterý: 11:00 - 22: 00 Středa: 11:00 - 22: 00 Čtvrtek: 11:00 - 22: 00 Pátek: 11:00 - 23: 00 Sobota: 12:00 - 23: 00 Neděle: Closed"
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 21:30 Úterý: 11:00 - 21:30 Středa: 11:00 - 21:30 Čtvrtek: 11:00 - 21:30 Pátek: 11:00 - 22:00 Sobota: 12:00 - 22:00 Neděle: Closed"
     },
     {
       "name": "Diego pivní bar",
@@ -2889,6 +3165,12 @@
       "openingHours": "Dnes: 08:00 - 15:00 Pondělí: 08:00 - 15:00 Úterý: 08:00 - 15:00 Středa: 08:00 - 15:00 Čtvrtek: 08:00 - 15:00 Pátek: 08:00 - 15:00 Sobota: ---------- Neděle: ----------"
     },
     {
+      "name": "FastGood Rustonka",
+      "district": "praha-8",
+      "address": "Sokolovská, 115, 18000, Praha 8",
+      "openingHours": "Dnes: 10:00 - 16:00 Pondělí: 10:00 - 16:00 Úterý: 10:00 - 16:00 Středa: 10:00 - 16:00 Čtvrtek: 10:00 - 16:00 Pátek: 10:00 - 16:00 Sobota: Neděle:"
+    },
+    {
       "name": "Fuel bistro",
       "district": "praha-8",
       "address": "Pernerova, 42, 18600, Praha 8",
@@ -2910,7 +3192,7 @@
       "name": "Gate Restaurant",
       "district": "praha-8",
       "address": "Sokolovská, 539/31, 186 00, Praha 8",
-      "openingHours": "Dnes: 08:00 - 24:00 Pondělí: 08:00 - 24:00 Úterý: 08:00 - 24:00 Středa: 08:00 - 24:00 Čtvrtek: 08:00 - 24:00 Pátek: 08:00 - 01:00 Sobota: 12:00 - 01:00 Neděle: 12:00 - 24:00"
+      "openingHours": "Dnes: 08:00 - 01:00 Pondělí: 08:00 - 24:00 Úterý: 08:00 - 24:00 Středa: 08:00 - 24:00 Čtvrtek: 08:00 - 24:00 Pátek: 08:00 - 01:00 Sobota: 12:00 - 01:00 Neděle: 12:00 - 24:00"
     },
     {
       "name": "Grande Vita",
@@ -3000,7 +3282,7 @@
       "name": "Restaurace Merkur",
       "district": "praha-8",
       "address": "Heydukova, 2, 18000, Praha 8",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 12:00 - 24:00 Neděle: 12:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 12:00 - 24:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "Mlsná kantýna",
@@ -3018,7 +3300,7 @@
       "name": "Restaurace Na Hlavní 23",
       "district": "praha-8",
       "address": "Na Hlavní , 21/23, 18200, Praha 8",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 12:00 - 23:00 Neděle: 12:00 - 21:00"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 12:00 - 23:00 Neděle: 12:00 - 21:00"
     },
     {
       "name": "Restaurace Na Pěšinách",
@@ -3036,7 +3318,7 @@
       "name": "Restaurace Na Verandě",
       "district": "praha-8",
       "address": "Trousilova, 1065/6, 18200, Praha 8",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 12:00-22:00"
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 12:00-22:00"
     },
     {
       "name": "Nenápadné bistro",
@@ -3066,7 +3348,13 @@
       "name": "Pivovar Ládví COBOLIS",
       "district": "praha-8",
       "address": "Burešova , 1661/2, 182 00, Praha 8",
-      "openingHours": "Dnes: 11:00-23.00 Pondělí: 11:00-23.00 Úterý: 11:00-23.00 Středa: 11:00-23.00 Čtvrtek: 11:00-23.00 Pátek: 11:00-23:30 Sobota: 11:00-23:30 Neděle: 11:00-22:00"
+      "openingHours": "Dnes: 11:00-23:30 Pondělí: 11:00-23.00 Úterý: 11:00-23.00 Středa: 11:00-23.00 Čtvrtek: 11:00-23.00 Pátek: 11:00-23:30 Sobota: 11:00-23:30 Neděle: 11:00-22:00"
+    },
+    {
+      "name": "Pivovarský klub Benedict",
+      "district": "praha-8",
+      "address": "Křižíkova, 17, 18500, Praha 8",
+      "openingHours": "Dnes: 11:00-23:30 Pondělí: 11:00-23:30 Úterý: 11:00-23:30 Středa: 11:00-23:30 Čtvrtek: 11:00-23:30 Pátek: 11:00-23:30 Sobota: 11:00-23:30 Neděle: 12:00-22:00"
     },
     {
       "name": "Pizzeria Aria",
@@ -3091,6 +3379,12 @@
       "district": "praha-8",
       "address": "Březinova , 22/471, 186 00, Praha 8",
       "openingHours": "Dnes: 08:30 - 22:00 Pondělí: 08:30 - 22:00 Úterý: 08:30 - 22:00 Středa: 08:30 - 22:00 Čtvrtek: 08:30 - 22:00 Pátek: 08:30 - 22:00 Sobota: 09:00 - 18:00 Neděle: ----------"
+    },
+    {
+      "name": "Restaurace Koráb",
+      "district": "praha-8",
+      "address": "Krejčího, 2261/2a, 18000, Praha 8",
+      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Restaurace U Cihelny",
@@ -3153,16 +3447,22 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
+      "name": "U Horkých pivní sanatorium",
+      "district": "praha-8",
+      "address": "Koželužská, 8, 180 00, Praha 8",
+      "openingHours": "Dnes: 10:30 - 23:00 Pondělí: 10:30 - 23:00 Úterý: 10:30 - 23:00 Středa: 10:30 - 23:00 Čtvrtek: 10:30 - 23:00 Pátek: 10:30 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+    },
+    {
       "name": "U Jagušky",
       "district": "praha-8",
       "address": "Na Žertvách , 28, 18000, Praha 8",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Restaurace U Rokytky",
       "district": "praha-8",
       "address": "Náměstí Dr. Václava Holého, 7, 18000, Praha 8",
-      "openingHours": "Dnes: 10:30 - 22:30 Pondělí: 10:30 - 22:30 Úterý: 10:30 - 22:30 Středa: 10:30 - 22:30 Čtvrtek: 10:30 - 22:30 Pátek: 10:30 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:30 - 22:00"
+      "openingHours": "Dnes: 10:30 - 23:00 Pondělí: 10:30 - 22:30 Úterý: 10:30 - 22:30 Středa: 10:30 - 22:30 Čtvrtek: 10:30 - 22:30 Pátek: 10:30 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:30 - 22:00"
     },
     {
       "name": "Restaurace U Saní",
@@ -3186,7 +3486,7 @@
       "name": "Restaurace U Trumpety",
       "district": "praha-8",
       "address": "Na pěšině , 428 , 184 00, Praha 8",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "U Tunelu",
@@ -3198,7 +3498,7 @@
       "name": "Restaurace U Zábranských",
       "district": "praha-8",
       "address": "Křižíkova , 89/330, 186 00, Praha 8",
-      "openingHours": "Dnes: 11:00 - 23:30 Pondělí: 11:00 - 23:30 Úterý: 11:00 - 23:30 Středa: 11:00 - 23:30 Čtvrtek: 11:00 - 23:30 Pátek: 11:00 - 01:00 Sobota: 12:00 - 01:00 Neděle: 12:00 - 22:30"
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 23:30 Úterý: 11:00 - 23:30 Středa: 11:00 - 23:30 Čtvrtek: 11:00 - 23:30 Pátek: 11:00 - 01:00 Sobota: 12:00 - 01:00 Neděle: 12:00 - 22:30"
     },
     {
       "name": "Veggie One",
@@ -3213,16 +3513,16 @@
       "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
     },
     {
-      "name": "Restaurace Sezona",
-      "district": "praha-9",
-      "address": "Na Chvalské tvrzi, 858/11, 19300, Praha 9",
-      "openingHours": "Dnes: 8:00 - 22:00 Pondělí: 8:00 - 22:00 Úterý: 8:00 - 22:00 Středa: 8:00 - 22:00 Čtvrtek: 8:00 - 22:00 Pátek: 8:00 - 22:00 Sobota: 10:00 - 22:00 Neděle: 10:00 - 16:00"
-    },
-    {
       "name": "Penzion a Restaurace Šimanda",
       "district": "praha-9",
       "address": "Šimanovská , 47 , 198 00, Praha 9",
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+    },
+    {
+      "name": "The ONE Bistro & Bar",
+      "district": "praha-9",
+      "address": "Tupolevova, 676, 199 00, Praha 9",
+      "openingHours": "Dnes: 7:00-22:00 Pondělí: 7:00-22:00 Úterý: 7:00-22:00 Středa: 7:00-22:00 Čtvrtek: 7:00-22:00 Pátek: 7:00-22:00 Sobota: 7:00-10:30 Neděle: 7:00-10:30"
     },
     {
       "name": "Aroma Harfa",
@@ -3235,6 +3535,12 @@
       "district": "praha-9",
       "address": "Slavětínská , 120, 190 14, Praha 9",
       "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 22:00 Sobota: 11:00 - 22:00 Neděle: 11:00 - 22:00"
+    },
+    {
+      "name": "BACKSTAGE RESTAURANT",
+      "district": "praha-9",
+      "address": "Českomoravská , 19a, 19000, Praha 9",
+      "openingHours": "Dnes: 6:30 - 22:00 Pondělí: 6:30 - 22:00 Úterý: 6:30 - 22:00 Středa: 6:30 - 22:00 Čtvrtek: 6:30 - 22:00 Pátek: 6:30 - 22:00 Sobota: 6:30 - 22:00 Neděle: 6:30 - 22:00"
     },
     {
       "name": "Bazar Klánovice",
@@ -3294,7 +3600,7 @@
       "name": "Restaurace Hokejka",
       "district": "praha-9",
       "address": "Breitcetlova, 771/6, 198 00, Praha 9",
-      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 02:00 Sobota: 11:00 - 02:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 02:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 02:00 Sobota: 11:00 - 02:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Honest food",
@@ -3307,6 +3613,12 @@
       "district": "praha-9",
       "address": "Sokolovská , 324/14, 190 49, Praha 9",
       "openingHours": "Dnes: 11.00 - 23.00 Pondělí: 11.00 - 23.00 Úterý: 11.00 - 23.00 Středa: 11.00 - 23.00 Čtvrtek: 11.00 - 23.00 Pátek: 11.00 - 23.00 Sobota: 11.00 - 23.00 Neděle: 11.00 - 23.00"
+    },
+    {
+      "name": "Jídelna Čakovice",
+      "district": "praha-9",
+      "address": "Cukrovarská, 957/21b, 19600, Praha 9",
+      "openingHours": "Dnes: 11:00 - 13:30 Pondělí: 11.00 - 13:30 Úterý: 11:00 - 13:30 Středa: 11:00 - 13:30 Čtvrtek: 11:00 - 13:30 Pátek: 11:00 - 13:30 Sobota: 11:00 - 13:30 Neděle: 11:00 - 13:30"
     },
     {
       "name": "Jíme lépe",
@@ -3354,7 +3666,7 @@
       "name": "Pivnice Chelsea",
       "district": "praha-9",
       "address": "Beranových, 125, 19900 , Praha 9",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Pizzeria Vysočany",
@@ -3377,7 +3689,7 @@
     {
       "name": "Restaurace U Králů",
       "district": "praha-9",
-      "address": "Dudkova , 99, 199 00, Praha 9",
+      "address": "Dudkova, 99, 199 00, Praha 9",
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 12:00 - 23:00 Neděle: 12:00 - 23:00"
     },
     {
@@ -3387,10 +3699,22 @@
       "openingHours": "Dnes: 11:15 - 23:00 Pondělí: 11:15 - 23:00 Úterý: 11:15 - 23:00 Středa: 11:15 - 23:00 Čtvrtek: 11:15 - 23:00 Pátek: 11:15 - 23:00 Sobota: 12:00 - 23:00 Neděle: 12:00 - 23:00"
     },
     {
+      "name": "Restaurace Sezona",
+      "district": "praha-9",
+      "address": "Na Chvalské tvrzi, 858/11, 19300, Praha 9",
+      "openingHours": "Dnes: 8:00 - 22:00 Pondělí: 8:00 - 22:00 Úterý: 8:00 - 22:00 Středa: 8:00 - 22:00 Čtvrtek: 8:00 - 22:00 Pátek: 8:00 - 22:00 Sobota: 10:00 - 22:00 Neděle: 10:00 - 16:00"
+    },
+    {
       "name": "Svatojánský dvůr",
       "district": "praha-9",
       "address": "Střížkovská , 1/29A, 190 00, Praha 9",
       "openingHours": "Dnes: 11:00 – 23:00 Pondělí: 11:00 – 23:00 Úterý: 11:00 – 23:00 Středa: 11:00 – 23:00 Čtvrtek: 11:00 – 23:00 Pátek: 11:00 – 23:00 Sobota: 11:00 – 23:00 Neděle: 11:00 – 23:00"
+    },
+    {
+      "name": "Jídelna Tesla",
+      "district": "praha-9",
+      "address": "Poděbradská, 186/56, 198 00, Praha 9",
+      "openingHours": "Dnes: 08.00 - 14.00 Pondělí: 08.00 - 14.00 Úterý: 08.00 - 14.00 Středa: 08.00 - 14.00 Čtvrtek: 08.00 - 14.00 Pátek: 08.00 - 14.00 Sobota: zavřeno Neděle: zavřeno"
     },
     {
       "name": "Jídelna U Červenků",
@@ -3411,6 +3735,12 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
+      "name": "U Hubatků",
+      "district": "praha-9",
+      "address": "Pod Pekárnami, 162/9, 190 00, Praha 9",
+      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 11:00 - 23:00"
+    },
+    {
       "name": "U Kocoura",
       "district": "praha-9",
       "address": "Jandova, 207/4, 1900, Praha 9",
@@ -3426,7 +3756,7 @@
       "name": "Restaurace u Pecků",
       "district": "praha-9",
       "address": "Staromlýnská, 621/5, 190 00, Praha 9",
-      "openingHours": "Dnes: 10:00 - 22:00 Pondělí: 10:00 - 22:00 Úterý: 10:00 - 22:00 Středa: 10:00 - 22:00 Čtvrtek: 10:00 - 22:00 Pátek: 10:00 - 23:00 Sobota: 10:00 - 23:00 Neděle: 10:00 - 22:00"
+      "openingHours": "Dnes: 10:00 - 23:00 Pondělí: 10:00 - 22:00 Úterý: 10:00 - 22:00 Středa: 10:00 - 22:00 Čtvrtek: 10:00 - 22:00 Pátek: 10:00 - 23:00 Sobota: 10:00 - 23:00 Neděle: 10:00 - 22:00"
     },
     {
       "name": "Restaurace U Pejšů",
@@ -3462,7 +3792,7 @@
       "name": "3.Lékařská fakulta U.K.",
       "district": "praha-10",
       "address": "Ruská , 2411/87, 100 00, Praha 10",
-      "openingHours": "Dnes: 07:45 - 16:00 Pondělí: 07:45 - 16:00 Úterý: 07:45 - 16:00 Středa: 07:45 - 16:00 Čtvrtek: 07:45 - 16:00 Pátek: 07:45 - 14:00 Sobota: Neděle:"
+      "openingHours": "Dnes: 07:45 - 14:00 Pondělí: 07:45 - 16:00 Úterý: 07:45 - 16:00 Středa: 07:45 - 16:00 Čtvrtek: 07:45 - 16:00 Pátek: 07:45 - 14:00 Sobota: Neděle:"
     },
     {
       "name": "Allegria",
@@ -3486,7 +3816,7 @@
       "name": "Dobrá společnost",
       "district": "praha-10",
       "address": "Parmská , 387, 109 00, Praha 10",
-      "openingHours": "Dnes: 11,00 - 23.00 Pondělí: 11,00 - 23.00 Úterý: 11,00 - 23.00 Středa: 11,00 - 23.00 Čtvrtek: 11,00 - 23.00 Pátek: 11,00 - 01,00 Sobota: 11,30 - 01,00 Neděle: 12,00 - 22,00"
+      "openingHours": "Dnes: 11,00 - 01,00 Pondělí: 11,00 - 23.00 Úterý: 11,00 - 23.00 Středa: 11,00 - 23.00 Čtvrtek: 11,00 - 23.00 Pátek: 11,00 - 01,00 Sobota: 11,30 - 01,00 Neděle: 12,00 - 22,00"
     },
     {
       "name": "Restaurace Hamr - Sport",
@@ -3504,7 +3834,7 @@
       "name": "Hector Sport Centre",
       "district": "praha-10",
       "address": "Malešická, 655/59C, 10800, Praha 10",
-      "openingHours": "Dnes: 7:00 - 23:00 Pondělí: 7:00 - 23:00 Úterý: 7:00 - 23:00 Středa: 7:00 - 23:00 Čtvrtek: 7:00 - 23:00 Pátek: 7:00 - 22:00 Sobota: 8:00 - 22:00 Neděle: 8:00 - 23:00"
+      "openingHours": "Dnes: 7:00 - 22:00 Pondělí: 7:00 - 23:00 Úterý: 7:00 - 23:00 Středa: 7:00 - 23:00 Čtvrtek: 7:00 - 23:00 Pátek: 7:00 - 22:00 Sobota: 8:00 - 22:00 Neděle: 8:00 - 23:00"
     },
     {
       "name": "Kantýna Hostivař",
@@ -3549,6 +3879,12 @@
       "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
     },
     {
+      "name": "Kantýna Průmyslová",
+      "district": "praha-10",
+      "address": "Průmyslová, 1472/11, 102 00, Praha 10",
+      "openingHours": "Dnes: 7:00 - 14:00 Pondělí: 7:00 - 14:00 Úterý: 7:00 - 14:00 Středa: 7:00 - 14:00 Čtvrtek: 7:00 - 14:00 Pátek: 7:00 - 14:00 Sobota: Neděle:"
+    },
+    {
       "name": "Klub Varta - restaurant & lounge",
       "district": "praha-10",
       "address": "Boloňská , 310, 10900, Praha 10",
@@ -3582,25 +3918,37 @@
       "name": "Meatery",
       "district": "praha-10",
       "address": "Říčanská, 2414/7, 10100, Praha 10",
-      "openingHours": "Dnes: 12:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 12:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 12:00 - 24:00 Neděle: 12:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 12:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 12:00 - 24:00 Neděle: 12:00 - 22:00"
     },
     {
       "name": "Milano pizzeria",
       "district": "praha-10",
       "address": "Milánská, 571 , 109 00, Praha 10",
-      "openingHours": "Dnes: 11.00 - 23:00 Pondělí: 11.00 - 23:00 Úterý: 11.00 - 23:00 Středa: 11.00 - 23:00 Čtvrtek: 11.00 - 23:00 Pátek: 11.00 - 24.00 Sobota: 11.30 - 24.00 Neděle: 11.30 - 23.00"
+      "openingHours": "Dnes: 11.00 - 24.00 Pondělí: 11.00 - 23:00 Úterý: 11.00 - 23:00 Středa: 11.00 - 23:00 Čtvrtek: 11.00 - 23:00 Pátek: 11.00 - 24.00 Sobota: 11.30 - 24.00 Neděle: 11.30 - 23.00"
+    },
+    {
+      "name": "Na Kačabce - Putyka",
+      "district": "praha-10",
+      "address": "Chalupnická , 12/82, 102 00, Praha 10",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 12:00 - 22:00"
     },
     {
       "name": "Na Šancích",
       "district": "praha-10",
       "address": "Turínská, 1494/1, 10900, Praha 10",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Olive Kodaňská",
       "district": "praha-10",
       "address": "Kodaňská , 46, 101 00, Praha 10",
       "openingHours": "Dnes: 7:30 – 16:00 Pondělí: 7:30 – 16:00 Úterý: 7:30 – 16:00 Středa: 7:30 – 16:00 Čtvrtek: 7:30 – 16:00 Pátek: 7:30 – 16:00 Sobota: ZAVŘENO Neděle: ZAVŘENO"
+    },
+    {
+      "name": "Restaurant Pivovarská",
+      "district": "praha-10",
+      "address": "K sokolovně, 38, 104 00, Praha 10",
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 24:00 Úterý: 11:00 - 24:00 Středa: 11:00 - 24:00 Čtvrtek: 11:00 - 24:00 Pátek: 11:00 - 24:00 Sobota: 11:00 - 24:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Průmyslová 7 Business park",
@@ -3618,7 +3966,7 @@
       "name": "Restaurace U Švehly",
       "district": "praha-10",
       "address": "Švehlova, 3125/10, 102 00, Praha 10",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 12:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "Roza Grill / Pizza / Pasta",
@@ -3631,6 +3979,12 @@
       "district": "praha-10",
       "address": "Nad Primaskou, 526/35, 10000, Praha 10",
       "openingHours": "Dnes: 11:00 – 23:00 Pondělí: 11:00 – 23:00 Úterý: 11:00 – 23:00 Středa: 11:00 – 23:00 Čtvrtek: 11:00 – 23:00 Pátek: 11:00 – 23:00 Sobota: 11:00 – 23:00 Neděle: 11:00 – 23:00"
+    },
+    {
+      "name": "Šenkýrna U Milionu",
+      "district": "praha-10",
+      "address": "Hostivařská , 66, 10200, Praha 10",
+      "openingHours": "Dnes: 10:30 - 23:00 Pondělí: 10:30 - 23:00 Úterý: 10:30 - 23:00 Středa: 10:30 - 23:00 Čtvrtek: 10:30 - 23:00 Pátek: 10:30 - 23:00 Sobota: 10:30 - 23:00 Neděle: 10:30 - 23:00"
     },
     {
       "name": "Restaurace Solidarita",
@@ -3660,19 +4014,25 @@
       "name": "U 2 dubů",
       "district": "praha-10",
       "address": "Štychova , 2/34, 104 00, Praha 10",
-      "openingHours": "Dnes: 11:00 - 22:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 22:00 Středa: 11:00 - 22:00 Čtvrtek: 11:00 - 22:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "Restaurace U Husiček",
       "district": "praha-10",
       "address": "Gutova, 1240/17, 100 00, Praha 10",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 12:00 - 24:00 Neděle: 12:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 12:00 - 24:00 Neděle: 12:00 - 22:00"
+    },
+    {
+      "name": "Hospůdka u Kašpárka",
+      "district": "praha-10",
+      "address": "Dubečská, 4/74, 10000, Praha 10",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 12:00 - 23:00 Neděle: 12:00 - 23:00"
     },
     {
       "name": "U Klokoně",
       "district": "praha-10",
       "address": "28. pluku, 1/456, 101 00, Praha 10",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 11:00 - 23:00"
+      "openingHours": "Dnes: 11:00 - 00:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 00:00 Sobota: 11:00 - 00:00 Neděle: 11:00 - 23:00"
     },
     {
       "name": "Restaurace U Michálků",
@@ -3681,10 +4041,22 @@
       "openingHours": "Dnes: 09:00 - 22:00 Pondělí: 09:00 - 22:00 Úterý: 09:00 - 22:00 Středa: 09:00 - 22:00 Čtvrtek: 09:00 - 22:00 Pátek: 09:00 - 22:00 Sobota: 09:00 - 22:00 Neděle: 09:00 - 22:00"
     },
     {
+      "name": "Restaurace U Pepíčka",
+      "district": "praha-10",
+      "address": "Oblouková , 684/17, 101 00, Praha 10",
+      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 23:00 Sobota: 11:00 - 23:00 Neděle: 11:00 - 23:00"
+    },
+    {
       "name": "U Slámů - Plzeňská restaurace",
       "district": "praha-10",
       "address": "Starostrašnická , 584/52, 100 00, Praha 10",
       "openingHours": "Dnes: 11:00 – 23:00 Pondělí: 11:00 – 23:00 Úterý: 11:00 – 23:00 Středa: 11:00 – 23:00 Čtvrtek: 11:00 – 23:00 Pátek: 11:00 – 23:00 Sobota: 11:00 – 23:00 Neděle: 11:00 – 23:00"
+    },
+    {
+      "name": "U Sokolovny",
+      "district": "praha-10",
+      "address": "Městská, 227/2, 107 00, Praha 10",
+      "openingHours": "Dnes: 11:00 - 01:00 Pondělí: 11:00 - 22:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 01:00 Sobota: 11:00 - 01:00 Neděle: 11:00 - 22:00"
     },
     {
       "name": "U Sudu",
@@ -3720,7 +4092,7 @@
       "name": "Výčep",
       "district": "praha-10",
       "address": "Korunní , 92, 10100, Praha 10",
-      "openingHours": "Dnes: 11:00 - 23:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 12:00 - 24:00 Neděle: 12:00 - 22:00"
+      "openingHours": "Dnes: 11:00 - 24:00 Pondělí: 11:00 - 23:00 Úterý: 11:00 - 23:00 Středa: 11:00 - 23:00 Čtvrtek: 11:00 - 23:00 Pátek: 11:00 - 24:00 Sobota: 12:00 - 24:00 Neděle: 12:00 - 22:00"
     },
     {
       "name": "Waldeska",
