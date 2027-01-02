@@ -1,121 +1,7 @@
 {
-  "scraped_at": "2027-01-01T15:58:52",
-  "count": 149,
+  "scraped_at": "2027-01-02T14:45:52",
+  "count": 68,
   "restaurants": [
-    {
-      "name": "FUZE",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/9302-1-dsc09312jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Naše koprovka zastřené vejce, pošírované hovězí a šest houskových knedlíků 1 3 7",
-          "price": "199 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pečená vepřová panenka gratinované brambory, fazolky a pepřová omáčka 1 3 7",
-          "price": "169 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Grilovaný bůček chimichurry, česneková bageta, padron papričky 1 3 7",
-          "price": "289 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "US prime hovězí burger opečená slanina, čedar, cibulová marmeláda, pikantní majonéza 1 3 7 10",
-          "price": "299 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Smetanová panna cotta s višněmi 7",
-          "price": "99 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "FUZE Sváteční 13 silné pivo temné barvy s jemně praženou chutí, čokoládo-kávovým nádechem a příjemnou hořkostí, nefiltrované, nepasterizované",
-          "price": ""
-        }
-      ],
-      "items_count": 6
-    },
-    {
-      "name": "Malostranský Restaurant Pod Petřínem",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/3704-1-petrin-restauracejpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Kuřecí vývar s masem a nudlemi (obsahuje 9)",
-          "price": "65 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Vepřový steak \" Texas \", hranolky, tatarská omáčka (obsahuje 1,3,7,9)",
-          "price": "299 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pečená 1/4 kachny, červené zelí, variace knedlíků (obsahuje 1,3,7,9)",
-          "price": "279 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Řízečky z vepřové panenky, petrželkové brambory, citrón (obsahuje 1,3,6,7,9,11)",
-          "price": "279 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Hamburská vepřová kýta, houskové knedlíky (obsahuje 1,3,7,9)",
-          "price": "269 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "\" Fisch and Chips (aljašská tresk a v bylinkové krustě) (obsahuje 1,3,4,7,11)",
-          "price": "269 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Opečená vinná klobása, vařené brambory, hořčice (obsahuje 1,3,7,9)",
-          "price": "239 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Uzená krkovice, čočka na kyselo, okurka (obsahuje 1,3,7,9)",
-          "price": "239 Kč"
-        }
-      ],
-      "items_count": 8
-    },
-    {
-      "name": "Hostinec u Rotundy",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/2103-1-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Čočková polévka s klobásou",
-          "price": "69 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Kachní stehno s červeným a bílím zelím, mix knedlíků",
-          "price": "298 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Vepřový řízek s bramborovým salátem",
-          "price": "275 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Jablečný štrúdl se šlehačkou a zmrzlinou",
-          "price": "119 Kč"
-        }
-      ],
-      "items_count": 4
-    },
     {
       "name": "U Jindřišské věže",
       "district": "praha-1",
@@ -128,7 +14,7 @@
         },
         {
           "type": "dish",
-          "name": "Česneková s vejci a bramborem A 3",
+          "name": "Čočková s klobásou A 1a",
           "price": "59 Kč"
         },
         {
@@ -143,23 +29,18 @@
         },
         {
           "type": "dish",
-          "name": "150g Kuřecí steak zapečený s Hermelínem, vařený brambor A 1a, 7",
+          "name": "150g Kuřecí steak zapečený se šunkou a sýrem, hranolky A 1a, 7",
           "price": "199 Kč"
         },
         {
           "type": "dish",
-          "name": "150g Roštěná na roštu s pepřovou omáčkou, krokety A 1a, 3, 7",
+          "name": "150g Roštěná na roštu s vídeňskou cibulkou, vařený brambor A 1a",
           "price": "239 Kč"
         },
         {
           "type": "dish",
-          "name": "150g Vepřový steak na grilu se sweet chilli omáčkou, americký",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "brambor A 1a, 6",
-          "price": ""
+          "name": "150g Vepřový steak na grilu, americký brambor, tatarská omáčka A 1a, 3, 7, 10",
+          "price": "209 Kč"
         },
         {
           "type": "dish",
@@ -168,13 +49,8 @@
         },
         {
           "type": "dish",
-          "name": "150g Filet z tresky zapečený s rajčaty a balkánským sýrem, vařený",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "brambor A",
-          "price": "4 Kč"
+          "name": "150g Smažený filet z tresky, vařený brambor, citrón A 1a, 3, 4, 7",
+          "price": "189 Kč"
         },
         {
           "type": "dish",
@@ -183,13 +59,23 @@
         },
         {
           "type": "dish",
+          "name": "130g Štěpánská hovězí pečeně, dušená rýže A 1a, 3",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
           "name": "130g Svíčková na smetaně, houskový knedlík, citrónový terč A 1a, 3, 7, 9, 10",
           "price": "195 Kč"
         },
         {
           "type": "dish",
-          "name": "130g Hovězí guláš s opečenou klobásou, houskový knedlík A 1a, 3, 7",
+          "name": "130g Hovězí guláš s barevnou cibulkou, houskový knedlík A 1a, 3, 7",
           "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "130g Selská vepřová pečínka, houskový knedlík, zelí A 1a, 3, 7",
+          "price": "189 Kč"
         },
         {
           "type": "dish",
@@ -200,55 +86,32 @@
       "items_count": 15
     },
     {
-      "name": "Špejle Jindřišská",
+      "name": "Hostinec u Rotundy",
       "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/10073-1-logo-spejle.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/2103-1-1.jpg",
       "menu": [
         {
           "type": "dish",
-          "name": "Bramborová polévka s houbami",
-          "price": "39 Kč"
+          "name": "Hovězí vývar s játrovými knedlíčky",
+          "price": "69 Kč"
         },
         {
           "type": "dish",
-          "name": "Kuřecí burger, majonéza, sušená rajčata, salát, rajče",
-          "price": "117 Kč"
+          "name": "Srnčí guláš s houskovým knedlíkem",
+          "price": "299 Kč"
         },
         {
           "type": "dish",
-          "name": "Vepřová pečeně, červené zelí, bramborový knedlík",
-          "price": "117 Kč"
+          "name": "Kachní stehno, červené a bílé zelí, mix knedlíků",
+          "price": "298 Kč"
         },
         {
           "type": "dish",
-          "name": "Koprovka \"VEGE\", vejce 63, zakysaná smetana, brambory Grenaille",
-          "price": "117 Kč"
+          "name": "Jablečný štrúdl se šlehačkou a zrmzlinou",
+          "price": "119 Kč"
         }
       ],
       "items_count": 4
-    },
-    {
-      "name": "U Rozvařilů",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/9890-1-jidelna-u-rozvarilu-prahajpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "Denní menu vám servírujeme ve všední dny od 11:00 do vyprodání.",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "POCTIVÁ ČESNEČKA s majoránkou a s kousky brambor",
-          "price": "55 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150g UZENÉ MASO podávané s hustou sladkokyselou čočkou na cibulovém základu a se znojemskou kyselou okurkou",
-          "price": "140 Kč"
-        }
-      ],
-      "items_count": 3
     },
     {
       "name": "Kozlovna U Paukerta",
@@ -274,26 +137,13 @@
       "items_count": 3
     },
     {
-      "name": "Yori Restaurant",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/8038-1-dsc_0737.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "zobrazit více jídel",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
       "name": "U tří zlatých trojek",
       "district": "praha-1",
       "image": "https://www.menicka.cz//foto/thumb2/nenikdispozici.jpg",
       "menu": [
         {
           "type": "dish",
-          "name": "Čočková polévka s klobásou",
+          "name": "Hovězí vývar s játrovými knedlíčky",
           "price": "65 Kč"
         },
         {
@@ -315,216 +165,27 @@
       "items_count": 4
     },
     {
-      "name": "Natureza",
+      "name": "Himalaya Restaurant",
       "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/5933-1-3.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/9868-1-tempimagerv9azzgif",
       "menu": [
         {
           "type": "dish",
-          "name": "otevřeno / bez denního menu/",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Restaurace Štupartská",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/2009-1-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Svátek",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Bílá Vrána",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/6743-1-obrazek-munu2.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Vánoční a novoroční otevírací doba",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Kolkovna Celnice",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/6794-1-kolkovna-celnice-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Česnečka s chlebovými krutóny, bramborami a tvarůžky 0,33 l |1,7,9,12|",
-          "price": "55 Kč"
+          "name": "Kuřecí Dansak Jemná, ale pikantní omáčka připravená z indického koření, česneku, ananasu a čočky, ochucená koriandrem, sladkokyselá, podávaná s rýží.",
+          "price": "185 Kč"
         },
         {
           "type": "dish",
-          "name": "Novoroční čočka s uzenou šunkou vejcem a kys. okurkou 180 g |1,3,12|",
-          "price": "199 Kč"
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "Základna",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/6563-1-10.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "170g Svíčková na smetaně s houskovým, knedlíkem, citrónem, brusinkami a šlehačkou",
-          "price": "239 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "170g Pivovarský hovězí guláš s houskovým knedlíkem a červenou cibulkou",
-          "price": "239 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "490g Plněné bramborové knedlíky uzeným masem na kysaném zelí",
-          "price": "229 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "100g Smažený telecí řízek na vídeňský způsob s bramborovým salátem a citrónem",
-          "price": "239 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "120g Smažený hermelín s pažitkovým bramborem, malým listovým salátkem a tatarkou",
-          "price": "219 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "100g Míchaný tatarák z pravé svíčkové s topinkami a česnekem",
-          "price": "249 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "490g Velký polední zeleninový salát s pečeným kuřecím masem",
-          "price": "229 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "490g Velký polední zeleninový salát s tuňákem a vejcem",
-          "price": "229 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "490g Velký polední zeleninový salát se smaženými kousky kozího sýra, kapary",
-          "price": "229 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "1kus Čokoládový fondán se šlehačkou",
-          "price": "89 Kč"
-        }
-      ],
-      "items_count": 10
-    },
-    {
-      "name": "GamberoRosso",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/4515-1-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Zuppa di lenticchie piccante con pancetta e verdure - pikantní čočková polévka s pancettou a zeleninou",
-          "price": "75 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Rigatoni con ragù alla bolognese di manzo, parmigiano - rigatoni s hovězím boloňským ragú, parmezán",
-          "price": "295 Kč"
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "Café Platýz",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/1790-1-platyz1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Maďarská slepičí polévka Ujházy",
-          "price": "69 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Hovězí líčka na červeném víně a kořenové zelenině, podávané se šťouchanými bramborami 1 7 9 12",
-          "price": "259 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Čerstvé špagety aglio olio s restovanými krevetami, sypané parmazánem 1 2 3 7 12",
-          "price": "235 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Kuřecí stehýnko à la bažant pečené na másle a slanině. s divokým kořením, podávané s rýží 1 7",
-          "price": "229 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Teplá šunka s máslovou bramborovou kaší a restovanou cibulkou, podávaná s kyselou okurkou 7",
-          "price": "219 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Bavorský vdoleček s povidly sypané tvarohem 1 3 7",
-          "price": "79 Kč"
-        }
-      ],
-      "items_count": 6
-    },
-    {
-      "name": "U Betlémské kaple",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/2335-1-ub1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Česnečka s krutony 1 3 7 9",
-          "price": "46 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "100g Vepřový steak s houbovou omáčkou, hranolky 1 3 7",
-          "price": "162 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "100g Hovězí, znojemská, knedlík/rýže 1 3 7",
-          "price": "166 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "100g Smažený hermelín, hranolky, tatarka 1 3 7",
+          "name": "Masová Bhuna Plátky lilků a masa podle speciálního receptu, podávané s rýží.",
           "price": "179 Kč"
-        }
-      ],
-      "items_count": 4
-    },
-    {
-      "name": "Restaurace Tiskárna",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/5994-1-1.jpg",
-      "menu": [
+        },
         {
           "type": "dish",
-          "name": "Státní svátek",
-          "price": ""
+          "name": "Dall Tarka Čočka vařená v husté pikantní omáčce, podávaná s rýží.",
+          "price": "169 Kč"
         }
       ],
-      "items_count": 1
+      "items_count": 3
     },
     {
       "name": "PRAHA GGOGI",
@@ -535,90 +196,102 @@
           "type": "special_or_info",
           "name": "Dnes máme zavřeno.",
           "price": ""
-        },
-        {
-          "type": "special_or_info",
-          "name": "Každý set zahrnuje 4 druhy banchanu, čerstvé listy salátu a ssamjang. Na výběr rýže s polévkou Doenjang-guk, nebo rýžová nudlová polévka.",
-          "price": ""
-        },
-        {
-          "type": "special_or_info",
-          "name": "HANSANG – korejský oběd. Po–Pá 11:00–15:00.",
-          "price": ""
-        },
-        {
-          "type": "special_or_info",
-          "name": "Podrobné informace o alergenech najdete v jídelním lístku nebo u obsluhy.",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Jeyuk HANSANG – pikantní vepřové maso v omáčce gochujang",
-          "price": "199 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Bulgogi HANSANG – vepřové maso ve sladko-slané sójové marinádě se zeleninou",
-          "price": "199 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Bossam HANSANG – jemně vařené vepřové maso s tofu",
-          "price": "199 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Dakgalbi HANSANG – pikantní restované kuře v omáčce gochujang",
-          "price": "199 Kč"
         }
       ],
-      "items_count": 8
+      "items_count": 1
     },
     {
-      "name": "Himalaya Restaurant",
+      "name": "Jídelna SVĚTOZOR",
       "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/9868-1-tempimagerv9azzgif",
+      "image": "https://www.menicka.cz/foto/thumb2/9914-1-logo-400x158.jpg",
       "menu": [
         {
+          "type": "special_or_info",
+          "name": "DENNÍ MENU Polévka, hlavní chod, zákusek",
+          "price": "169 Kč"
+        },
+        {
           "type": "dish",
-          "name": "+ Polévka a dezert zdarma",
+          "name": "Polévky",
           "price": ""
         },
         {
           "type": "dish",
-          "name": "Kuřecí Tikka Masala Lehce kořeněné grilované kuře vařené v jemné tandoori omáčce, podávané s rýží.",
-          "price": "209 Kč"
+          "name": "Hovězí vývar s nudlemi",
+          "price": "42 Kč"
         },
         {
           "type": "dish",
-          "name": "Masová Chana Cizrna vařená podle speciálního receptu, podávaná s Nanem.",
-          "price": "199 Kč"
+          "name": "Gulášová",
+          "price": "49 Kč"
         },
         {
           "type": "dish",
-          "name": "Dall Makhani Celá černá čočka a červené fazole kidney se pomalu vaří s kořením, máslem a smetanou a podávají se s rýží.",
+          "name": "Hlavní jídla",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Pečená kachna 1/4, červené zelí, houskové knedlíky",
+          "price": "219 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Smažený holandský řízek, bramborová kaše",
           "price": "189 Kč"
-        }
-      ],
-      "items_count": 4
-    },
-    {
-      "name": "Špejle Jungmannova",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/10075-1-logo-spejle.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Polévka | Dle denní nabídky",
-          "price": "39 Kč"
         },
         {
           "type": "dish",
-          "name": "Sladká tečka",
-          "price": "39 Kč"
+          "name": "Pikantní masová směs, rýže",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Krkovice po selsku, dušené zelí, houskové knedlíky",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Boloňské špagety sypané sýrem",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Trhané vepřové maso, bramborová kaše",
+          "price": "179 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Uzená vepřová pečeně, bramborová kaše, okurka",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Svíčková omáčka, hovězí maso zadní, houskové knedlíky",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Koprová omáčka, hovězí maso zadní, houskové knedlíky",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Křenová omáčka, hovězí maso zadní, houskové knedlíky",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Segedínský guláš, houskové knedlíky",
+          "price": "159 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "zobrazit více jídel",
+          "price": ""
         }
       ],
-      "items_count": 2
+      "items_count": 17
     },
     {
       "name": "Kavárna Adria",
@@ -689,44 +362,13 @@
       "items_count": 12
     },
     {
-      "name": "Pivovar Národní",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/4504-1-pivovar-narodni-logo-200.jpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "Státní svátek - Nabídka ze stálého menu",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
       "name": "La Casa Blů",
       "district": "praha-1",
       "image": "https://www.menicka.cz/foto/thumb2/2159-1-eee1.jpg",
       "menu": [
         {
           "type": "dish",
-          "name": "SVÁTEK (menu není)",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "rajčatová s parmezánem (7) 7",
-          "price": ""
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "U Dvou Koček",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/2069-1-dsc_0745-2.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Meníčka nemáme",
+          "name": "hrachová s klobásou (1) 1",
           "price": ""
         }
       ],
@@ -739,7 +381,7 @@
       "menu": [
         {
           "type": "dish",
-          "name": "0,25l Flamendrova krémová česnečka s uzeným masem a chlebovými krutóny (1,7,9)",
+          "name": "0,25l Polévka zelňačka s pikantní klobásou (1,7,910)",
           "price": "69 Kč"
         },
         {
@@ -754,33 +396,28 @@
         },
         {
           "type": "dish",
-          "name": "150g Pomalu tažená hovězí líčka na červeném víně, bramborová kaše, zeleninový chips (1,7,9)",
-          "price": "249 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "160g Smažené vepřové medailonky, bramborová kaše, okurkové řezy (1,3,7,9,10)",
+          "name": "150g Hovězí pečeně na myslivecký způsob, houskové knedlíky, divoké brusinky (1,3,7,9,10,12)",
           "price": "239 Kč"
         },
         {
           "type": "dish",
-          "name": "150g Zeleninové kari s červenou čočkou v kokosovém mléce, dušená jasmínová rýže (6,7,9,11,12) BEZ LEPKU",
-          "price": "219 Kč"
+          "name": "200g Konfitovaný plátek vepřové krkovičky, opečené brambory, jablečný křen, hořčice (1,7,9,10)",
+          "price": "229 Kč"
         },
         {
           "type": "dish",
-          "name": "900g Ovarové kolínko s jablečným křenem, kváskový chléb (1,9,10)",
-          "price": "169 Kč"
+          "name": "150g Smažený kuřecí řízek v panko strouhance, bramborová kaše, marinované kukuřice (1,3,7,9,10)",
+          "price": "239 Kč"
         },
         {
           "type": "dish",
-          "name": "150g Pečená pražská šunka, čočka nakyselo, sázené vejce, okurka (1,3,9,10)",
-          "price": "219 Kč"
+          "name": "350g Restovaná cuketa v pikantní tomatové omáčce, bramborové gnocchi, sýr grana padano (1,3,7,9,10)",
+          "price": "209 Kč"
         },
         {
           "type": "dish",
-          "name": "350g Čočka nakyselo se sázenými vejci, karamelizovaná cibulka (1,3,9,10)",
-          "price": "179 Kč"
+          "name": "150g SPECIALITA - pikantní krůtí nudličky se zeleninou, dušená rýže basmati (7,9,12) BEZ LEPKU",
+          "price": "239 Kč"
         },
         {
           "type": "dish",
@@ -798,118 +435,6 @@
           "price": "319 Kč"
         }
       ],
-      "items_count": 12
-    },
-    {
-      "name": "Lehká hlava",
-      "district": "praha-1",
-      "image": "https://www.menicka.cz/foto/thumb2/4541-1-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Na Nový rok otevíráme ve 12:00 a vaříme ze stálého menu.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Amiata - La Cucina Toscana",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz/foto/thumb2/9997-1-11jpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "Přijďte na pravý italský oběd!",
-          "price": ""
-        },
-        {
-          "type": "special_or_info",
-          "name": "V tento den podáváme pouze jídla z à la carte menu",
-          "price": ""
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "Pivovarský dům Benedict",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz//foto/thumb2/nenikdispozici.jpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "Přijďte na skvělý oběd a ochutnejte naše domácí pivo!",
-          "price": ""
-        },
-        {
-          "type": "special_or_info",
-          "name": "V tento den podáváme pouze jídla z à la carte menu",
-          "price": ""
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "S PIZZA BAR",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz/foto/thumb2/10120-1-logo-hdjpeg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Tomatová polévka",
-          "price": "49 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Boršč",
-          "price": "49 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Zeleninový salát s grilovaným hermelínem, brusinkami a toastový chléb",
-          "price": "195 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Spaghetti s lososem (80g), smetanou, špenátem a česnekem",
-          "price": "205 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Smažený vepřový řízek (150g) s bramborovou kaší a obloha",
-          "price": "205 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Kuřecí steak (200g) s houbovým rizotem",
-          "price": "235 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Palačinky s ovocem a zmrzlinou",
-          "price": "99 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pizza Salámová (tomatové sugo, mozzarella, mix salámů)",
-          "price": "185 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pizza Žampionová (smetana, mozzarella, žampiony, cibule)",
-          "price": "185 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pizza Slaninová (tomato, mozzarella, anglická slanina, cibule)",
-          "price": "185 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pizza Bambini (smetana, mozzarella, šunka, kuřecí maso, kukuřice)",
-          "price": "185 Kč"
-        }
-      ],
       "items_count": 11
     },
     {
@@ -919,27 +444,27 @@
       "menu": [
         {
           "type": "dish",
-          "name": "Staročeská bramboračka s hříbky",
+          "name": "Jihočeská kulajda s hříbky a smetanou",
           "price": "65 Kč"
         },
         {
           "type": "dish",
-          "name": "Silný hovězí vývar, játrové knedlíčky, zelenina, nudle",
-          "price": "65 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Staročeská česnečka s krutony",
+          "name": "Hovězí vývar, maso, zelenina, nudle",
           "price": "55 Kč"
         },
         {
           "type": "dish",
-          "name": "150g Vepřová pečená krkovička, kysané zelí / špenát, bramborové a houskové knedlíky",
-          "price": "189 Kč"
+          "name": "150g Losos na másle, bramborová kaše, tatarka, salát / bramborový lahůdkový salát",
+          "price": "239 Kč"
         },
         {
           "type": "dish",
-          "name": "150g Domácí uzená krkovička, kysané zelí, bramborové knedlíky s cibulkou",
+          "name": "200g Smažený kapr, lahůdkový bramborový salát / br. kaše",
+          "price": "290 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Vepřová směs s pikantní zeleninou, domácí bramboráčky",
           "price": "189 Kč"
         },
         {
@@ -964,7 +489,7 @@
         },
         {
           "type": "dish",
-          "name": "400g Rizoto s kuřecím masem, sýr, okurka",
+          "name": "400g Rizoto s vepřovým masem, sýr, okurka",
           "price": "149 Kč"
         },
         {
@@ -981,172 +506,6 @@
       "items_count": 12
     },
     {
-      "name": "Restart Pub",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz/foto/thumb2/5482-1-restart-pub-10.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "ČESNEČKA se sýrem a chlebovými krutony",
-          "price": "49 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "200g ČOČKA NA KYSELO S UZENOU KRKOVIČKOU A KLOBÁSKOU, sázeným vejcem, cibulkou a kyselou okurkou",
-          "price": "195 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "180g SILVESTROVSKÉ OVAROVÉ KOLENO s křenem, hořčici a kmínovým chlebem",
-          "price": "195 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "STÁLÁ MINUTKOVÁ NABÍDKA TÝDNE:",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "180g GURMÁNSKÁ PLJESKAVICE se sýrem, opečenými bylinkovými brambory, zeleninovým salátkem a ajvarem",
-          "price": "195 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150g JACK DANIELS BURGER s cheddarem, slaninou, okurkou, rajčetem, Jack Daniels dip, hranolkami a tatarkou",
-          "price": "195 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150g BURGER S TRHANÝM VEPŘOVÝM, cheddarem, BBQ, kys. okurkou, rajčetem, rukola, hranolkami a tatarkou",
-          "price": "195 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "250g QUESADILLA S KUŘECÍM MASEM, cheddarem, slaninou, jalapeňos, rajčaty, cibulkou s dipem a hranolkami",
-          "price": "179 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150g SMAŽENÝ KUŘECÍ / VEPŘOVÝ ŘÍZEK s vařenými petrželovými brambory / hranolky, citronem a naší tatarkou",
-          "price": "179 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150g KUŘECÍ STRIPSY obalované v kukuřičných cornflakes s hranolkami a naší tatarkou",
-          "price": "179 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150g SMAŽENÁ NIVA v trojobalu s hranolkami a naší tatarkou",
-          "price": "175 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150g SMAŽENÝ SÝR EIDAM v trojobalu s hranolkami a naší tatarkou",
-          "price": "175 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "120g SMAŽENÝ HERMELÍN v trojobalu s hranolkami a naší tatarkou",
-          "price": "175 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "zobrazit více jídel",
-          "price": ""
-        }
-      ],
-      "items_count": 14
-    },
-    {
-      "name": "MAT",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz/foto/thumb2/6928-1-mat_interiery_webres_04_c_petrahajska.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Na silvestra a nový rok má restaurace zavřeno.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Fair Food Club",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz/foto/thumb2/5964-1-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Od 21. 12. do 4. 1. máme zavřeno",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Plavecká Polévka",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz/foto/thumb2/2031-1-pp1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Vážení zákazníci, od pondělí 21. 12. 2026 do pátku 1. 1. 2027 budeme mít z důvodu vánoční dovolené zavřeno! Přejeme Vám příjemné prožití svátků vánočních, do nového roku pevné zdraví, štěstí, klid a radost z maličkostí. To Vám pos",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "The PUB",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz/foto/thumb2/2139-1-tt1",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Dnes máme zavřeno, přejeme krásný sváteční den :-)",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Bistro Poctivka",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz/foto/thumb2/10141-1-nasivkajpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "zobrazit více jídel",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Mlsnej Kocour",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz/foto/thumb2/2120-1-mls1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Česnečka z vývaru s uzeným masem bramborem vejci a majoránkou, opečený chléb strouhaný sýr",
-          "price": "85 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Novoroční čočka s opečenou cibulkou a znojemskou okurkou",
-          "price": "99 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pečená uzená krkovička, novoroční čočka s opečenou cibulkou a znojemskou okurkou",
-          "price": "219 Kč"
-        }
-      ],
-      "items_count": 3
-    },
-    {
       "name": "Herbivore",
       "district": "praha-2",
       "image": "https://www.menicka.cz/foto/thumb2/8385-1-img_9658.jpg",
@@ -1160,35 +519,27 @@
       "items_count": 1
     },
     {
-      "name": "Faust Restaurant",
-      "district": "praha-2",
-      "image": "https://www.menicka.cz/foto/thumb2/8194-1-logo-faust-menu-cz.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Zavřeno",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
       "name": "Spravovna",
       "district": "praha-3",
       "image": "https://www.menicka.cz/foto/thumb2/9733-1-t-akce-2jpg",
       "menu": [
         {
           "type": "dish",
-          "name": "Česnečka se sýrem a chlebovými krutony",
+          "name": "Mexická fazolová",
           "price": "69 Kč"
         },
         {
           "type": "dish",
-          "name": "Čočka na kyselo, uzené maso, sázené vejce, kyselá okurka, cibulka",
-          "price": "239 Kč"
+          "name": "Grilovaný T-bone steak, kukuřičný klas, hranolky, demi glace",
+          "price": "269 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Kančí kýta s brusinkovou omáčkou, zeleninové chipsy, bramborové rösti",
+          "price": "269 Kč"
         }
       ],
-      "items_count": 2
+      "items_count": 3
     },
     {
       "name": "Zelená Perla",
@@ -1204,48 +555,87 @@
       "items_count": 1
     },
     {
-      "name": "Balu Kitchen",
+      "name": "U české chalupy",
       "district": "praha-3",
-      "image": "https://www.menicka.cz/foto/thumb2/4690-1-img_0889.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/8700-1-666.jpg",
       "menu": [
         {
           "type": "dish",
-          "name": "Svátek",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Lets Meat",
-      "district": "praha-3",
-      "image": "https://www.menicka.cz/foto/thumb2/7234-1-let1.jpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "Dnes je naše restaurace uzavřena. Přejeme šťastný nový rok a děkujeme za vaši přízeň!",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Bistro Empras",
-      "district": "praha-3",
-      "image": "https://www.menicka.cz/foto/thumb2/7872-1-55.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Od 24. 12 do 3. 1. 2027 máme zavřeno.",
+          "name": "Polévka",
           "price": ""
         },
         {
           "type": "dish",
-          "name": "Děkujeme za pochopení.",
+          "name": "Hovězí vývar s masem a nudlemi",
+          "price": "45 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Sobota 2. 1",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Informace o alergenech Vám budou poskytnuty u obsluhy",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Polední nabídka 11:00 – 15:00",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Menu box na jídlo/polévku",
+          "price": "10 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Nabídka dne",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "200g Medailonky z vepřové panenky, houbová omáčka, hranolky",
+          "price": "235 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Hlavní nabídka",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "180g Hovězí štěpánská pečeně, rýže nebo knedlík",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "180g Kuřecí nudličky se zeleninou, dušená rýže",
+          "price": "165 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "180g Smažený vepřový řízek, vařený brambor, okurka",
+          "price": "170 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "180g Kuřecí steak s pepřovou omáčkou, hranolky",
+          "price": "170 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120g Smažený sýr, vařený brambor, tatarka",
+          "price": "160 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "zobrazit více jídel",
           "price": ""
         }
       ],
-      "items_count": 2
+      "items_count": 15
     },
     {
       "name": "Lavička zahradní restaurace",
@@ -1254,8 +644,8 @@
       "menu": [
         {
           "type": "dish",
-          "name": "Česnečka s vejcem, bramborem, slaninou a chlebovými krutóny",
-          "price": "55 Kč"
+          "name": "Zelná s párkem a bramborem",
+          "price": "58 Kč"
         },
         {
           "type": "dish",
@@ -1264,16 +654,21 @@
         },
         {
           "type": "dish",
-          "name": "Plátek z pečené hovězí kýty po španělsku v omáčce s cibulí, uzeninou, slaninou, vejcem a kyselými okurkami, dušená jasmínová rýže",
-          "price": "220 Kč"
+          "name": "Vepřové ragú po srbsku s hráškem, karotkou a paprikou podávané v dušené kořeněné rýži, sypané strouhaným sýrem",
+          "price": "200 Kč"
         },
         {
           "type": "dish",
-          "name": "Restované nudličky z krůtích jater ve smetanové omáčce s koňakem a petrželkou, opečené kořeněné brambory",
-          "price": "195 Kč"
+          "name": "Chilli con carne – pikantní směs z hovězího masa s kukuřicí, paprikou a fazolemi, opečená sýrová tortilla, zakysaná smetana",
+          "price": "215 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Restované nudličky z krůtích prsou v ajvarové omáčce se zeleninou, servírované s opečenými bramborami",
+          "price": "205 Kč"
         }
       ],
-      "items_count": 4
+      "items_count": 5
     },
     {
       "name": "Restaurace U Tří Prasátek",
@@ -1282,121 +677,197 @@
       "menu": [
         {
           "type": "dish",
-          "name": "Čočková polévka s klobásou",
-          "price": "75 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Dal Palak – indická čočková polévka se špenátem",
-          "price": "75 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Čočka na kyselo s pražskou šunkou a volským okem, kyselá okurka a smažená cibulka",
-          "price": "199 Kč"
-        }
-      ],
-      "items_count": 3
-    },
-    {
-      "name": "Osika Restaurant",
-      "district": "praha-3",
-      "image": "https://www.menicka.cz/foto/thumb2/4322-1-99.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Vážení hosté, ve dnech od 24. 12. 2026 do 3. 1. 2027 je restaurace uzavřena. Těšíme se na Vaši návštěvu v novém roce.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Gouranga",
-      "district": "praha-3",
-      "image": "https://www.menicka.cz/foto/thumb2/2445-1-4.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Vážení zákazníci, moc nás to mrzí, ale restaurace se na trvalo uzavírá. pokud máte voucher slevomat, využijte ho prosím v restauraci góvinda, na hrázi 216/5, praha 8.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Café Pavlač",
-      "district": "praha-3",
-      "image": "https://www.menicka.cz/foto/thumb2/2434-1-11jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": ", –",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": ", –",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": ", –",
-          "price": ""
-        }
-      ],
-      "items_count": 3
-    },
-    {
-      "name": "U Slovanské Lípy",
-      "district": "praha-3",
-      "image": "https://www.menicka.cz/foto/thumb2/2367-1-us1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Státní svátek – nabídka ze stálého jídelního lístku",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Šalanda Pankrác",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/9960-1-krok5jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Kuřecí vývar s masem, zeleninou a nudlemi 1 3 9",
+          "name": "Bramboračka s houbami",
           "price": "55 Kč"
         },
         {
           "type": "dish",
-          "name": "400 g s.k. Kuřecí křídla v sladko-pálivé omáčce, smažené hranolky, Coleslaw 1 3 7 9 12",
-          "price": "175 Kč"
+          "name": "150g Vepřový \"Smash burger\" (čedar, jalapeňo majonéza, slanina) hranolky, česnekový dip",
+          "price": "199 Kč"
         },
         {
           "type": "dish",
-          "name": "150 g Wok z hovězích nudliček, zeleniny v teriyaki omáčce, jasmínová rýže 6",
-          "price": "179 Kč"
+          "name": "100g Smažený hermelín, vařené brambory, zeleninový salátek, brusinky, tatarská omáčka",
+          "price": "189 Kč"
         },
         {
           "type": "dish",
-          "name": "200 g Grilovaná vepřová panenka, smetanová omáčka s liškami, pečené brambory grenaille s bylinkami 1 7 9",
+          "name": "150g Hovězí maso trhané, rajská omáčka, kolínka/houskový knedlík",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Vepřové výpečky, dušené zelí, bramborový knedlík",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "250g Caesar salát s kuřecím masem, slaninou, parmazánem a krutony",
+          "price": "215 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Smažený vepřový řízek z kotlety, bramborový salát",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Kuřecí stripsy s hranolky a česnekovým dipem",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Svíčková na smetaně s brusinkovým terčem houskový knedlík",
+          "price": "215 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Hovězí guláš \"tři prasátka\" s červenou cibulkou, domácí bramboráčky",
+          "price": "215 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "1/4 Kachny pečené na kmíně, červené zelí, bramborové knedlíky",
+          "price": "265 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "300g Kuřecí křídla ve sladko-pálivé omáčce, hranolky, česnekový dip",
           "price": "235 Kč"
         },
         {
           "type": "dish",
-          "name": "300 g Gnocchi s italskou šunkou, špenátem, česnekem a sušeným rajčaty, parmazán 1 3 7",
-          "price": "225 Kč"
+          "name": "150g Vepřová panenka s pepřovou omáčkou, opečené brambory grenaille, bazalkový olej",
+          "price": "215 Kč"
         },
         {
           "type": "dish",
-          "name": "300 g Salátové listy s grilovanými krevetami na špízu, mangem, cherry rajčaty a granátovým jablkem, citrusovým vinagrettem, rozpečená bagetka 1 2 3 7 12",
-          "price": "229 Kč"
+          "name": "zobrazit více jídel",
+          "price": ""
         }
       ],
-      "items_count": 6
+      "items_count": 14
+    },
+    {
+      "name": "Na Paloučku",
+      "district": "praha-4",
+      "image": "https://www.menicka.cz/foto/thumb2/2209-1-krs.jpg",
+      "menu": [
+        {
+          "type": "dish",
+          "name": "3, 3 dcl Drůbeží vývar s masem, zeleninou a domácími nudlemi",
+          "price": "45 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Menu i.",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "3, 3 dcl Drůbeží vývar s masem, zeleninou a domácími nudlemi",
+          "price": "198 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120g Smažený sýr Gouda 48% s vařenými brambory s máslem a petrželkou, tatarská omáčka",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Menu ii.",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "3, 3 dcl Drůbeží vývar s masem, zeleninou a domácími nudlemi",
+          "price": "218 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "170g Steak z vepřové krkovice s peřenými čvrtky brambor a pepřovou omáčkou",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Dnes doporučujeme",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "120g Smažený sýr Gouda 48% s vařenými brambory s máslem a petrželkou, tatarská omáčka",
+          "price": "168 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "170g Steak z vepřové krkovice s peřenými čvrtky brambor a pepřovou omáčkou",
+          "price": "188 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "200g Kuřecí řízek obalovaný v kukuřičné strouhance s bramborovou kaší a kyselou okurkou",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "170g Španělský ptáček z vepřové krkovice s dušenou jasmínovou rýží",
+          "price": "168 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Hovězí svíčková na smetaně s karlovarskými knedlíky a brusinkovým terčem",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "zobrazit více jídel",
+          "price": ""
+        }
+      ],
+      "items_count": 14
+    },
+    {
+      "name": "Restaurace Sparta",
+      "district": "praha-4",
+      "image": "https://www.menicka.cz/foto/thumb2/7495-1-2.jpg",
+      "menu": [
+        {
+          "type": "special_or_info",
+          "name": "150g Vepřový plátek na kmíně s jasmínovou rýží",
+          "price": "179 Kč"
+        },
+        {
+          "type": "special_or_info",
+          "name": "150g Pečený vepřový bůček s červeným zelím a bramborovými knedlíky",
+          "price": "179 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Gulášová",
+          "price": "59 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Smažený sýr gouda (48%) s vařenými brambory a tatarskou omáčkou",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "200g Kuřecí steak zapečený šunkou a sýrem, krokety",
+          "price": "229 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Okurkový nebo tomatový",
+          "price": "60 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Šopský salát",
+          "price": "79 Kč"
+        }
+      ],
+      "items_count": 7
     },
     {
       "name": "Řízkovna a Pizzeria Jižní město",
@@ -1462,146 +933,6 @@
       "items_count": 11
     },
     {
-      "name": "U Bansethů",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/4439-1-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Česnečka s vejcem a chlebovými krutonky 1,3",
-          "price": "55 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Staropražská dršťková podle řezníka Krkovičky1",
-          "price": "55 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Rohlík DLOUBÁK1,3,7,11",
-          "price": "10 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Čtvrtka dozlatova pečené kachničky plněné bramborovými plackami a kysaným zelím1,3,7",
-          "price": "209 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Špikovaná svíčková podle paní Retigové v kamenině mořená, jihočeskou smetanou jemněná s houskovým a žemlovým knedlíkem a brusinkovým terčem1,3,7,9,10",
-          "price": "199 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pivovarský hovězí guláš cibulí a křenem sypaný s houskovým knedlíkem1,3,7",
-          "price": "199 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Uzené maso s čočkou na kyselo, kyselou okurkou a smaženou cibulkou1",
-          "price": "179 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Vykostěné ovarové kolínko s křenem, hořčicí a čerstvým chlebem od pekaře Matěje1,10",
-          "price": "189 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Smažený řízek \"Sloní ucho\" s bramborovým salátem a řezem citrónu1,3,7,9,10",
-          "price": "209 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Čočka na kyselo se sázeným vejcem, kyselou okurkou a smaženou cibulkou1,3",
-          "price": "149 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Domácí koláč od pekaře Matěje - dle nabídky1,3,7,8",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Zmrzlinová koule plněná meruňkovou zavařeninou, obalená v sekaných oříškách3,7,8",
-          "price": "59 Kč"
-        }
-      ],
-      "items_count": 12
-    },
-    {
-      "name": "Restaurant Na Květnici",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/6813-1-kvetnice1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Od 24. 12. do 3. 1. odpočíváme a máme zavřeno. Těšíme se na Vás v pondělí 4. 1. 2027.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Prague Gate",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz//foto/thumb2/nenikdispozici.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Státní svátek",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Restaurace Columna",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/2172-1-co1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Svátek",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "BejkBuu KantýnaBar",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/6065-1-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Vyproštovací česnečka",
-          "price": "69 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Čočka na kyselo s pečenou šunkou od kosti",
-          "price": "229 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Vinná klobása, bramborová kaše, zelný salát",
-          "price": "229 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Dukátové buchtičky s vanilkovým šodó a lesním ovocem",
-          "price": "169 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Dezerty 1 ks / 3 ks Kynutý borůvkový knedlík, cukr, máslo, tvaroh 69/175",
-          "price": ""
-        }
-      ],
-      "items_count": 5
-    },
-    {
       "name": "Na Zelené Lišce",
       "district": "praha-4",
       "image": "https://www.menicka.cz/foto/thumb2/2164-1-103.jpg",
@@ -1620,55 +951,95 @@
       "items_count": 2
     },
     {
-      "name": "Šalanda U Čejpů",
+      "name": "U Bansethů",
       "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/9516-1-1jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/4439-1-1.jpg",
       "menu": [
         {
           "type": "dish",
-          "name": "Hovězí vývar, maso, zelenina, nudle 1 3 7 9",
-          "price": "45 Kč"
+          "name": "Silný hovězí vývar na plotně přes noc tažený se zeleninou a játrovým knedlíkem1,3,9",
+          "price": "55 Kč"
         },
         {
           "type": "dish",
-          "name": "Česnečka s krutony 1 3 7",
-          "price": "45 Kč"
+          "name": "Záhorácká zelňačka s klobásou1",
+          "price": "55 Kč"
         },
         {
           "type": "dish",
-          "name": "350g Čočka s uzeným masem a vejcem, smažená cibulka, kyselá okurka 1 3 7",
-          "price": "179 Kč"
+          "name": "Rohlík DLOUBÁK1,3,7,11",
+          "price": "10 Kč"
         },
         {
           "type": "dish",
-          "name": "150g Vepřový řízek, bramborová kaše 1 3 7",
-          "price": "189 Kč"
+          "name": "Čtvrtka dozlatova pečené kachničky plněné bramborovými plackami a kysaným zelím1,3,7",
+          "price": "209 Kč"
         },
         {
           "type": "dish",
-          "name": "150g Hovězí guláš, houskové knedlíky 1 3 7",
-          "price": "184 Kč"
+          "name": "Špikovaná svíčková podle paní Rettigové v kamenině mořená, jihočeskou smetanou jemněná s houskovým a žemlovým knedlíkem a brusinkovým terčem1,3,7,9,10",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Pivovarský hovězí guláš cibulí a křenem sypaný s houskovým knedlíkem1,3,7",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Vepřová panenka na grilu s pepřovou omáčkou a smaženými hranolky1,7",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Smažený řízek \"Sloní ucho\" s bramborovým salátem a řezem citrónu1,3,7,9,10",
+          "price": "209 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Králičí stehýnko na česneku pečené s jemně sekaným špenátem a bramborovými špalíky1,3,7",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Smažené krůtí miniřízečky s mačkaným bramborem a meruňkovým kompotem1,3,7",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Smažený sýr Gouda s vařeným bramborem a tatarskou omáčkou1,3,7,10",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Domácí koláč od pekaře Matěje - dle nabídky1,3,7,8",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Kynutý borůvkový knedlík máslem maštěný, sladkým tvarohem sypaný1,3,7",
+          "price": "89 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Zmrzlinová koule plněná meruňkovou zavařeninou, obalená v sekaných oříškách3,7,8",
+          "price": "59 Kč"
         }
       ],
-      "items_count": 5
+      "items_count": 14
     },
     {
-      "name": "Restaurace U Labutě",
+      "name": "Restaurant Na Květnici",
       "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/4592-1-vchod.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/6813-1-kvetnice1.jpg",
       "menu": [
         {
           "type": "dish",
-          "name": "* Pikantní česnečka s chlebovými krutony a sýrem",
-          "price": "95 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "* Pečená uzená krkovice s čočkou na kyselo, sázené vejce, okurka",
-          "price": "245 Kč"
+          "name": "Od 24. 12. do 3. 1. odpočíváme a máme zavřeno. Těšíme se na Vás v pondělí 4. 1. 2027.",
+          "price": ""
         }
       ],
-      "items_count": 2
+      "items_count": 1
     },
     {
       "name": "U Ryby",
@@ -1732,8 +1103,8 @@
         },
         {
           "type": "dish",
-          "name": "1ks Ďábelská topinka s masovou směsí a sýrem",
-          "price": "99 Kč"
+          "name": "300g Francouzské brambory,okurka",
+          "price": "169 Kč"
         },
         {
           "type": "dish",
@@ -1757,6 +1128,69 @@
       "items_count": 1
     },
     {
+      "name": "Na Pekařce",
+      "district": "praha-4",
+      "image": "https://www.menicka.cz/foto/thumb2/6880-1-pek1.jpg",
+      "menu": [
+        {
+          "type": "dish",
+          "name": "Gulášová A/1",
+          "price": "49 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Česnečka A/3",
+          "price": "49 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Pečená KACHNA na kmíně, červené zelí, bramborové a houskové knedlíky s cibulkou A/1,3,7",
+          "price": "209 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Špikovaná hovězí pečeně, koprová omáčka, houskové knedlíky A/1,3,7,10",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Ovocné jahodové knedlíky se sladkým tvarohem, máslem a cukrem A/1,3,7",
+          "price": "179 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Zabijačkový prejt s kysaným zelím, vařené pažitkové brambory A/7",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Smažené řízečky z vepřové panenky, vařené pažitkové brambory, tatarská omáčka A/1,3,7",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Vepřové výpečky, špenát, bramborové knedlíky s cibulkou A/1,3,7",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Velká gulášová s pečivem A/1,3,7",
+          "price": "79 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Velká česnečka s pečivem A/1,3,7",
+          "price": "79 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Domácí koláč se šlehačkou a cukrem A/1,3,7",
+          "price": "69 Kč"
+        }
+      ],
+      "items_count": 11
+    },
+    {
       "name": "Bread & Water",
       "district": "praha-4",
       "image": "https://www.menicka.cz//foto/thumb2/nenikdispozici.jpg",
@@ -1770,81 +1204,6 @@
       "items_count": 1
     },
     {
-      "name": "Restaurace Terassa",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/2175-1-terassa-barjpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "V tento den polední menu nenabízíme Restaurace otevřena od 17. 00 do 22. 00",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Be Gourmet - Jídelna Bezová",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/4827-1-4.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Vánoční svátky NEVAŘÍME 23. 12. – 01. 01. 2026 znovu se těšíme 04. 01. 2027",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Mattes restaurant",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/2133-1-204.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Česnečka s uzeným masem, vejci a brambory /1ab, 3/",
-          "price": "49 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Čočka na kyselo, uzená krkovička, sázené vejce, vídeňská cibule, nakládaná okurka /1a, 3/",
-          "price": "185 Kč"
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "Perfect Canteen - Moneta",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz//foto/thumb2/nenikdispozici.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Zavřeno",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Kolkovna Budějovická",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/6795-1-budejovicka1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Česnečka s kroupami a uzeným masem |1,7,9,12|",
-          "price": "50 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Čočka na kyselo s gril. uzenou plecí, sázené vejce, okurka 150 g |1,3,12|",
-          "price": "189 Kč"
-        }
-      ],
-      "items_count": 2
-    },
-    {
       "name": "Restaurace V Čase",
       "district": "praha-4",
       "image": "https://www.menicka.cz/foto/thumb2/2292-1-vc1.jpg",
@@ -1856,29 +1215,6 @@
         }
       ],
       "items_count": 1
-    },
-    {
-      "name": "Na Pekařce",
-      "district": "praha-4",
-      "image": "https://www.menicka.cz/foto/thumb2/6880-1-pek1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Staročeská česnečka se slaninou, bramborem a majoránkou, opečený chléb A/1,3,7",
-          "price": "89 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Čočka na kyselo s volským okem a opečenou litoměřickou klobásou, restovaná cibulka, kyselá okurka A/1,3",
-          "price": "199 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Zabijačkový prejt s kysaným zelím, vařené pažitkové brambory A/7",
-          "price": "199 Kč"
-        }
-      ],
-      "items_count": 3
     },
     {
       "name": "Smíchovská Krčma",
@@ -1958,23 +1294,13 @@
       "menu": [
         {
           "type": "dish",
-          "name": "POLÉVKA Z ČERVENÉ ČOČKY S CHILLI A KYSANOU SMETANOU",
+          "name": "UKRAJINSKÝ BORŠČ",
           "price": "79 Kč"
         },
         {
           "type": "dish",
           "name": "HOVĚZÍ VÝVAR S CELESTÝNSKÝMI NUDLEMI",
           "price": "79 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "ČOČKA NA KYSELO S PEČENOU VEPŘOVOU ŠUNKOU, SÁZENÝM VEJCEM A SMAŽENOU CIBULKOU",
-          "price": "240 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "SALÁT ZE ZELENÉ ČOČKY S KOZÍM SÝREM A PEČENOU PAPRIKOU",
-          "price": "240 Kč"
         },
         {
           "type": "dish",
@@ -1985,99 +1311,92 @@
           "type": "dish",
           "name": "DVACETDVOJKA / TOMAT, EIDAM, ŠUNKA, CAMEMBERT, KUKUŘICE",
           "price": "220 Kč"
-        }
-      ],
-      "items_count": 6
-    },
-    {
-      "name": "Restaurace Pod Černým vrchem",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/2320-1-pod-cernym-vrchem-logojpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "Důležité upozornění pro všechny uživatele, zákazníky a návštěvníky platformy Menickacz !!!",
-          "price": ""
-        },
-        {
-          "type": "special_or_info",
-          "name": "Nabídka zde uvedená je k dispozici pouze v čase oběda !!!",
-          "price": ""
-        },
-        {
-          "type": "special_or_info",
-          "name": "Nejedná se o celodenní nabídku jídel !!!",
-          "price": ""
         },
         {
           "type": "dish",
-          "name": "Zavřeno",
-          "price": ""
-        }
-      ],
-      "items_count": 4
-    },
-    {
-      "name": "Andělský Pivovar",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/7685-1-111.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Smažený sýr 1 3 6 7 10",
-          "price": "219 Kč"
+          "name": "SALÁT ZE ZELENÉ ČOČKY S KOZÍM SÝREM A PEČENOU PAPRIKOU",
+          "price": "230 Kč"
         },
         {
           "type": "dish",
-          "name": "Hovězí guláš s knedlíkem 1 3 7 9",
-          "price": "190 Kč"
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "Mlejn",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/4195-1-6.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "24. - 26. 12. 🎄 30. 12. - 1. 1. 🥳 máme zavřeno. Přejeme vám krásné svátky a šťastný nový rok ❤️",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Corleone Anděl",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/2219-1-cc1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Svátek",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Srdcovka U Drsnejch",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/4248-1-6.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Svátek - Nový rok 2027",
-          "price": ""
+          "name": "PEČENÝ FILET Z CANDÁTA, ZELENINOVÝ KUSKUS",
+          "price": "250 Kč"
         },
         {
           "type": "dish",
-          "name": "Máme Otevřeno - 14:00 - 00:00 - nevaříme",
-          "price": ""
+          "name": "KUŘECÍ \"CORDON BLEU\", BRAMBOROVÁ KAŠE, CITRON",
+          "price": "250 Kč"
         }
       ],
-      "items_count": 2
+      "items_count": 7
+    },
+    {
+      "name": "Restaurace U Přístavu",
+      "district": "praha-5",
+      "image": "https://www.menicka.cz/foto/thumb2/2253-1-up1.jpg",
+      "menu": [
+        {
+          "type": "dish",
+          "name": "Bramborová",
+          "price": "45 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Hovězí vývar s masem a nudlemi",
+          "price": "45 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120 g Svíčková na smetaně, knedlík, brusinky",
+          "price": "210 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120 g Zbojnická roláda, bramborový knedlík, špenát",
+          "price": "205 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120 g Roštěná se zeleným pepřem a smetanou, krokety",
+          "price": "245 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120 g Katův šleh, hranolky",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120 g Šafářský vepřový řízek, brambor",
+          "price": "205 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "1/4 Pečené kachny, bramborový a houskový knedlík, červené a bílé zelí",
+          "price": "225 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120 g Vepřové medailonky se smetanou a hříbky, krokety",
+          "price": "215 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120 g Zapečený kuřecí steak s rajčaty a mozzarelou, hranolky",
+          "price": "210 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120 g Vepřová játra na roštu, hranolky, tatarka",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "120 g Smažený sýr, brambor, tatarka",
+          "price": "195 Kč"
+        }
+      ],
+      "items_count": 12
     },
     {
       "name": "Bifé restaurant",
@@ -2103,35 +1422,27 @@
       "items_count": 3
     },
     {
-      "name": "Kolkovna Olympia",
+      "name": "Restaurace Pod Černým vrchem",
       "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/6802-1-oly1.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/2320-1-pod-cernym-vrchem-logojpg",
       "menu": [
         {
-          "type": "dish",
-          "name": "Česnečka s chlebovými krutony, sýrem a slaninou |1,3,7,9|",
-          "price": "45 Kč"
+          "type": "special_or_info",
+          "name": "Důležité upozornění pro všechny uživatele, zákazníky a návštěvníky platformy Menickacz !!!",
+          "price": ""
         },
         {
-          "type": "dish",
-          "name": "Novoroční čočka s uzenou šunkou vejcem a kys. okurkou 180 g |1,3,12|",
-          "price": "199 Kč"
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "Smíchovské Vidličky a nože",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/2271-1-v1.jpg",
-      "menu": [
+          "type": "special_or_info",
+          "name": "Nabídka zde uvedená je k dispozici pouze v čase oběda !!!",
+          "price": ""
+        },
         {
-          "type": "dish",
-          "name": "ZAVŘENO – Nový rok",
+          "type": "special_or_info",
+          "name": "Nejedná se o celodenní nabídku jídel !!!",
           "price": ""
         }
       ],
-      "items_count": 1
+      "items_count": 3
     },
     {
       "name": "MOTOLMIXFUSION",
@@ -2147,167 +1458,32 @@
       "items_count": 1
     },
     {
-      "name": "CAPPUVINO",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/9992-1-logojpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "Denní menu vám servírujeme od pondělí do pátku od 11:00 do 15:00.",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "CARPACCIO DI PORCHETTA Jemné plátky tradiční italské porchetty doplněné svěžími fermentovanými ředkvičkami a sametovou pikantní majonézou. Podáváme s naším domácím pečivem.",
-          "price": "175 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "PENNE CON SALSICCIA E PORCINI Al dente těstoviny penne s italskou klobáskou salsiccia a voňavými hříbky, máslem čerstvou petrželkou.",
-          "price": "195 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150g PORCHETTA FATTA IN CASA CON LENTICCHIE ROSSE Domácí pomalu pečená vepřová porchetta podávaná s tradiční červenou čočkou a bramborem. Doplněno o silnou omáčku demi-glace a osvěžujícím marinovaným fenyklem.",
-          "price": "245 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "PIZZA ALLA PORCHETTA Křupavá italská pizza na jemném smetanovém základu s rozpečenou mozzarellou a tenkými plátky voňavé pečené porchetty.",
-          "price": "210 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "SORBETTO DELLA CASA AL PROSECCO Lehký a dokonale osvěžující domácí sorbet z prosecca s jemnou perlivou chutí. Ideální tečka za slavnostním menu.",
-          "price": "145 Kč"
-        }
-      ],
-      "items_count": 6
-    },
-    {
-      "name": "Potrefená husa Na Verandách",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/2248-1-zprava01.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "0, 33l POCTIVÁ ČESNEČKA s uzeným žebírkem a chlebovými krutony 1 3",
-          "price": "58 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "250g ČOČKA NA KYSELO se sázeným vejcem, kyselou okurkou, klobásou a smaženou cibulkou na sádle 1 3",
-          "price": "188 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "250g ŠPAGETY AGLIO OLIO PEPPERONCINO čerstvé těstoviny s olivovým olejem, česnekem, feferonkou a parmazánem 1 3 7",
-          "price": "188 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150g TIP ŠÉFKUCHŘE: CMUNDA PO KAPLICKU s uzeným kolenem, kysaným zelím a smaženou cibulkou 1 3 7 10 12",
-          "price": "198 Kč"
-        }
-      ],
-      "items_count": 4
-    },
-    {
-      "name": "Pizza Coloseum Zlatý Anděl",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/512-1-c1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Svátek",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
       "name": "Le Camille",
       "district": "praha-5",
       "image": "https://www.menicka.cz/foto/thumb2/2267-1-lecamille0.jpg",
       "menu": [
         {
-          "type": "dish",
-          "name": "Tomatová polévka s bazalkou",
-          "price": "70 Kč"
+          "type": "special_or_info",
+          "name": "VÍKENDOVÝ BRUNCH | 8:30–18:00",
+          "price": ""
         },
         {
-          "type": "dish",
-          "name": "Česnekový krém s krutony",
-          "price": "70 Kč"
+          "type": "special_or_info",
+          "name": "Přijďte si vychutnat pohodový víkend s naší brunchovou nabídkou.",
+          "price": ""
         },
         {
-          "type": "dish",
-          "name": "Pasta con Filetto di Manzo (hovězí svíčková na rozmarýnu, rajčatová ricotta)",
-          "price": "180 Kč"
+          "type": "special_or_info",
+          "name": "À la carte | po celý den",
+          "price": ""
         },
         {
-          "type": "dish",
-          "name": "Pasta al Limone e Menta con Gamberi (citron, máta, krevety, rukola)",
-          "price": "180 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pasta ai Quattro Formaggi (omáčka ze čtyř druhů sýrů, čerstvě mletý černý pepř)",
-          "price": "180 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Risotto alla Milanese (šafránové risotto, gorgonzola, klíčky)",
-          "price": "185 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Risotto alla Milanese con Filetto di Maiale (šafránové risotto, vepřová panenka)",
-          "price": "185 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "PROTEIN BOWL Uzený losos s kapary",
-          "price": "200 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "PROTEIN BOWL Burrata, polosušená rajčata a bazalkové pesto",
-          "price": "200 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Černá čočka Beluga se šunkou od kosti, sázeným vejcem a nakládanými okurkami",
-          "price": "190 Kč"
-        }
-      ],
-      "items_count": 10
-    },
-    {
-      "name": "Kaskáda",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/4197-1-4.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Svátek",
+          "type": "special_or_info",
+          "name": "Po celý víkend si můžete vybírat také z našeho stálého jídelního lístku.",
           "price": ""
         }
       ],
-      "items_count": 1
-    },
-    {
-      "name": "Gastro Bistro",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/7870-1-11.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Milí zákazníci, opět se na Vás těšíme v pondělí 4. ledna 2027. Krásné Vánoce a šťastný nový rok! Váš tým Gastro Bistro",
-          "price": ""
-        }
-      ],
-      "items_count": 1
+      "items_count": 4
     },
     {
       "name": "Hostinec \"U Rozcestí\"",
@@ -2317,32 +1493,6 @@
         {
           "type": "dish",
           "name": "Vánoční prázdniny:24. 12. - 3. 1. 2027 Děkujeme, že nám to přejete:)",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Zlatý Klas",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/2275-1-pl1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "1. 1. 2027 11. 30 – 23. 30 hodin",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Hotel Smaragd",
-      "district": "praha-5",
-      "image": "https://www.menicka.cz/foto/thumb2/4140-1-sma1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Vánoční provoz: od 24. 12. do 3. 1. je restaurace zavřená",
           "price": ""
         }
       ],
@@ -2362,106 +1512,60 @@
       "items_count": 1
     },
     {
-      "name": "Na Hradčanské",
-      "district": "praha-6",
-      "image": "https://www.menicka.cz/foto/thumb2/2451-1-dsc_0138-1024x682.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Česnečka se sýrem a chlebovými krutony",
-          "price": "59 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Novoroční teplá šunka od kosti s čočkou na kyselo, nakládanou okurkou a smaženou cibulkou",
-          "price": "229 Kč"
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "Guilty Pleasure Diner",
-      "district": "praha-6",
-      "image": "https://www.menicka.cz/foto/thumb2/9431-1-whatsapp-image-2024-11-28-at-144131jpeg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "GUILTY NEW YEAR'S BRUNCH | 1. 1. 2027 od 12:00 po celý den.",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Česnečka s uzeným masem – Česneková polévka z kuřecího vývaru s uzeným masem, bramborami a zeleninou. Alergeny: 9.",
-          "price": "69 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Novoroční čočková polévka – Tradiční čočková polévka s kořenovou zeleninou. Alergeny: 1, 9.",
-          "price": "69 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Hoppin’ John s trhaným vepřovým – Tradiční americký novoroční pokrm z rýže, černookých fazolí, slaniny, červené papriky, řapíkatého celeru a jižanského koření, doplněný trhaným vepřovým masem a čerstvou jarní cibulkou. Alergeny: 9",
-          "price": "249 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "New Year's Hangover Burger – Smash z mletého hovězího masa, křupavý hash brown, sázené vejce, nakládaná okurka a naše hořčicová majonéza v opečené burgerové bulce. Alergeny: 1, 3, 7, 10.",
-          "price": "289 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Full Guilty Breakfast – Vydatná americká snídaně – dvě sázená vejce, křupavý hash brown, opečená slanina, toast, pečené žampiony, salsiccia a fazole v rajčatové omáčce. Alergeny: 1, 3, 7.",
-          "price": "339 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pecan Pie – Tradiční americký pekanový koláč s javorovým sirupem a bourbonem. Alergeny: 1, 3, 7, 8.",
-          "price": "149 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Mimosa – Prosecco s pomerančovou šťávou. Alergeny: 12.",
-          "price": "139 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pomerančový fresh – Čerstvě vymačkaná pomerančová šťáva. Bez povinně deklarovaných alergenů.",
-          "price": "99 Kč"
-        }
-      ],
-      "items_count": 9
-    },
-    {
       "name": "Staročeská krčma",
       "district": "praha-6",
       "image": "https://www.menicka.cz/foto/thumb2/4657-1-20220514_1526091_rew.jpg",
       "menu": [
         {
           "type": "special_or_info",
-          "name": "Zavřeno",
+          "name": "Otevřeno 11:00 - 22:00",
           "price": ""
         },
         {
           "type": "special_or_info",
-          "name": "Bar Fontána otevřen od 16:30",
+          "name": "Stálý jídelní lístek a nabídka specialit",
           "price": ""
         }
       ],
       "items_count": 2
     },
     {
-      "name": "Řeznictví u Rudolfa",
+      "name": "Restaurace Na Rozhraní",
       "district": "praha-6",
-      "image": "https://www.menicka.cz/foto/thumb2/6382-1-suchdol.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/4188-1-na1.jpg",
       "menu": [
         {
-          "type": "special_or_info",
-          "name": "Suchdol dnes nabízí:",
-          "price": ""
+          "type": "dish",
+          "name": "Česnečka s krutony (1,3), domácí pečivo",
+          "price": "80 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Medailonky z vepřové panenky (200g) na houbové omáčce, opečené brambůrky, malý salátek (7)",
+          "price": "289 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Kuřecí steak s rajčaty zapečený mozzarellou, gratinované brambory, malý salátek (7)",
+          "price": "289 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Vepřový steak (200g) se sázeným vejcem, krokety, tatarská omáčka (1,3,10)",
+          "price": "289 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Telecí spider steak (250g) na švestkové omáčce, gratinované brambory (7)",
+          "price": "349 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Filírovaný hovězí flank steak (200g), zelené fazolky s česnekem, opečené mladé brambůrky",
+          "price": "379 Kč"
         }
       ],
-      "items_count": 1
+      "items_count": 6
     },
     {
       "name": "Restaurace U Drahušky",
@@ -2470,97 +1574,84 @@
       "menu": [
         {
           "type": "dish",
-          "name": "Česneková se slaninou a krutony",
-          "price": "69 Kč"
+          "name": "Kuřecí vývar s masem, zeleninou a těstovinami",
+          "price": "55 Kč"
         },
         {
           "type": "dish",
-          "name": "400g Čočka na sladko-kyselo, opékaná šunka od kosti, sázené vejce, cibulka, okurka",
+          "name": "Frankfurtská s párkem a brambory",
+          "price": "65 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Vepřový vývar s masem a kroupami",
+          "price": "49 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Drahuška wings - kuřecí křídla, chilli sweet /zeleninové crudite, dip/",
+          "price": "229 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Hovězí guláš, houskový knedlík",
           "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Vařený uzený jazyk, křenová omáčka, houskový knedlík",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Pečená vepřová žebra na medu, hořčice, cibule, čalamáda, chléb",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Mexická tortilla, hranolky, čerstvá zelenina",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Rizoto z kuřecího a vepřového masa, sypané sýrem gouda, okurka",
+          "price": "179 Kč"
         }
       ],
-      "items_count": 2
+      "items_count": 9
     },
     {
-      "name": "Klášterní Šenk",
+      "name": "Restaurace U Pramene",
       "district": "praha-6",
-      "image": "https://www.menicka.cz/foto/thumb2/7884-1-10.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/4199-1-un1.jpg",
       "menu": [
         {
           "type": "dish",
-          "name": "Nabídka poledního menu ve dnech 24. 12. 2025 – 3. 1. 2026 nenabízíme.",
-          "price": ""
+          "name": "Zeleninová krémová polévka s krutony",
+          "price": "65 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "BUBENEČSKÁ BAŠTA (vepřová pečeně, uzená krkovička, dva druhy zelí, variace knedlíků)",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "TIP..Tortilla plněná trhanou kachnou a červeným zelím, hranolky",
+          "price": "229 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Hovězí guláš s bramboráčky, cibulka",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Mandarinkový cheese cake",
+          "price": "99 Kč"
         }
       ],
-      "items_count": 1
-    },
-    {
-      "name": "Tonkin Dejvice",
-      "district": "praha-6",
-      "image": "https://www.menicka.cz/foto/thumb2/7909-1-br.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Pho tonkin",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Tom Yam",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Coconut wawe",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Massaman curry",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Yellow curry",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Mango curry",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Crunchy sake",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Peer beef",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Chicken noodles",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Spicy triple noodles",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Chilli and lemongrass",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Sake Ebi Tuna Ebitem poke bowl",
-          "price": ""
-        }
-      ],
-      "items_count": 12
+      "items_count": 5
     },
     {
       "name": "Restaurace Dejvická Sokolovna",
@@ -2568,35 +1659,97 @@
       "image": "https://www.menicka.cz/foto/thumb2/2587-1-882.jpg",
       "menu": [
         {
-          "type": "dish",
-          "name": "Česnečka s krutóny a sýrem",
-          "price": "65 Kč"
+          "type": "special_or_info",
+          "name": "Smažené Olomoucké syrečky, balené v Anglické slanině, pikantní omáčka",
+          "price": "174 Kč"
+        },
+        {
+          "type": "special_or_info",
+          "name": "U nás nakládaný Sedlčanský Hermelín s feferonkou",
+          "price": "109 Kč"
+        },
+        {
+          "type": "special_or_info",
+          "name": "Opečená „čertovská“ klobása s hořčicí",
+          "price": "118 Kč"
+        },
+        {
+          "type": "special_or_info",
+          "name": "Selská tlačenka s octem a cibulí",
+          "price": "99 Kč"
         },
         {
           "type": "dish",
-          "name": "Uzená krkovice, čočka na kyselo, okurka",
+          "name": "Zelná s klobásou",
+          "price": "56 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Hospodský hovězí guláš s cibulí, houskové knedlíky nebo penne",
           "price": "199 Kč"
         },
         {
           "type": "dish",
-          "name": "1ks pečiva, 1ks knedlíků 4, -Kč",
-          "price": "4 Kč"
-        }
-      ],
-      "items_count": 3
-    },
-    {
-      "name": "500 Restaurant",
-      "district": "praha-6",
-      "image": "https://www.menicka.cz/foto/thumb2/178-1-interier_bar_1_1328284740_640x480.jpg",
-      "menu": [
+          "name": "Tradiční Svíčková na smetaně s hovězím masem, houskové knedlíky, brusinky s čerstvou šlehačkou",
+          "price": "216 Kč"
+        },
         {
           "type": "dish",
-          "name": "Nový rok",
+          "name": "Vepřo Knedlo Zelo – vepřová pečeně, houskové knedlíky, dušené zelí",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "*1/4 Pečené kachny, bramborové a houskové knedlíky, červené zelí",
+          "price": "249 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Jelení kýta s liškovou omáčkou, houskové knedlíky nebo dušená rýže",
+          "price": "212 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Zbojnická hovězí pečeně, dušená rýže nebo houskové knedlíky",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Vepřové výpečky, bramborové knedlíky, dušené zelí",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Smažený květák, vařené brambory, tatarská omáčka",
+          "price": "209 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Penne s kuřecím masem, smetanou a cuketou, sypané sýrem Grana Padano",
+          "price": "209 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Pstruh po mlynářsku, vařené brambory",
+          "price": "215 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Kuřecí steak s brusinkovým přelivem, bramborové krokety",
+          "price": "209 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Grilovaná vepřová krkovice s chilli sweet omáčkou, bramborové hranolky",
+          "price": "209 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "zobrazit více jídel",
           "price": ""
         }
       ],
-      "items_count": 1
+      "items_count": 18
     },
     {
       "name": "Ztracený ráj",
@@ -2605,8 +1758,8 @@
       "menu": [
         {
           "type": "dish",
-          "name": "Frankfurtská s párkem",
-          "price": "39 Kč"
+          "name": "Dršťková z hlívy ústřičné",
+          "price": "35 Kč"
         },
         {
           "type": "dish",
@@ -2625,22 +1778,306 @@
         },
         {
           "type": "dish",
-          "name": "Plněné knedlíky s uzeným masem, zelím a restovanou cibulkou",
+          "name": "Pečený vepřový bok na pivě a barevným pepři se šťouchaným bramborem",
           "price": "189 Kč"
         },
         {
           "type": "dish",
-          "name": "Pečený vepřový bok na pivě a barevným pepři se šťouchaným bramborem",
+          "name": "Hovězí kýta v křenové omáčce s houskovým knedlíkem",
           "price": "189 Kč"
         }
       ],
       "items_count": 6
     },
     {
+      "name": "Restaurace V Háji",
+      "district": "praha-7",
+      "image": "https://www.menicka.cz/foto/thumb2/6937-1-v-haji-fotojpg",
+      "menu": [
+        {
+          "type": "dish",
+          "name": "Polévky",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "0, 3l Hovězí vývar s masem a nudlemi",
+          "price": "45 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "0, 3l Bramboračka",
+          "price": "45 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Doporučujeme",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "gr Pečené vepřové koleno s nakládanou zeleninou a rozpečeným chlebem",
+          "price": "209 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Vepřový steak s anglickou slaninou, hranolky",
+          "price": "178 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Smažená treska, hranolky, citrón, tatarská omáčka",
+          "price": "174 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Denní nabídka",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "gr Hovězí guláš s cibulkou, houskový knedlík",
+          "price": "175 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Svíčková na smetaně s brusinkovým terčem, houskový knedlík",
+          "price": "175 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Pečený vepřový bůček se zelím, bramborový knedlík",
+          "price": "170 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Smetanové penne s kuřecím masem a listovým špenátem",
+          "price": "175 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Plněné bramborové knedlíky s uzeným masem, zelí, cibulka",
+          "price": "170 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Smažený mix řízečků s vařeným bramborem, okurka, citrón",
+          "price": "170 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Vepřové maso",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "zobrazit více jídel",
+          "price": ""
+        }
+      ],
+      "items_count": 16
+    },
+    {
+      "name": "Restaurace U sv. Antoníčka",
+      "district": "praha-7",
+      "image": "https://www.menicka.cz/foto/thumb2/4806-1-logo.jpg",
+      "menu": [
+        {
+          "type": "dish",
+          "name": "Polévka",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Hovězí vývar s masem a nudlemi",
+          "price": "52 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Česnečka se sýrem a krutony",
+          "price": "52 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Denní nabídka",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "gr Vepřová žebra BBQ s nakládanou zeleninou a rozpečeným chlebem",
+          "price": "239 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "1 ks Čočka na kyselo s opečenou klobásou, sázeným vejcem a okurkou",
+          "price": "186 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Čočka na kyselo se sázeným vejcem a kyselá okurka",
+          "price": "178 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Ovarové koleno s hořčicí a křenem, chleba",
+          "price": "172 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Zapečené těstoviny s uzeným masem a okurka",
+          "price": "174 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Sýrový špíz (uzený, gouda, hermelín), vařený brambor a tatarka",
+          "price": "182 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Drůbeží rizoto sypané sýrem, okurka",
+          "price": "169 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Uzený jazyk s křenovou omáčkou a houskovým knedlíkem",
+          "price": "179 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Moravský vrabec s houskovým knedlíkem a zeli",
+          "price": "183 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Kuřecí roláda sše šťouchaným bramborem a okurkou",
+          "price": "184 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "gr Kuřecí steak s hermelínem a brusinkami, hranolky",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "zobrazit více jídel",
+          "price": ""
+        }
+      ],
+      "items_count": 16
+    },
+    {
+      "name": "Stereo",
+      "district": "praha-7",
+      "image": "https://www.menicka.cz/foto/thumb2/6481-1-10.jpg",
+      "menu": [
+        {
+          "type": "special_or_info",
+          "name": "grepová limonáda",
+          "price": "19 Kč"
+        },
+        {
+          "type": "special_or_info",
+          "name": "grepová limonáda",
+          "price": "19 Kč"
+        },
+        {
+          "type": "special_or_info",
+          "name": "citronová bábovka",
+          "price": "19 Kč"
+        },
+        {
+          "type": "special_or_info",
+          "name": "citronová bábovka",
+          "price": "19 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "hráškový krém se smaženým hráškem",
+          "price": "34 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "hráškový krém se smaženým hráškem",
+          "price": "34 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "hovězí na víně/ hovězí špalík s bramborovou kaší, silná tmavá šťáva, fazolky na slanině",
+          "price": "165 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "hovězí na víně/ hovězí špalík s bramborovou kaší, silná tmavá šťáva, fazolky na slanině",
+          "price": "165 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "penne bolognese/ ragů z mletého hovězího a vepřového masa, penne, sýr, rukola",
+          "price": "165 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "penne bolognese/ ragů z mletého hovězího a vepřového masa, penne, sýr, rukola",
+          "price": "165 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "kuřecí řízek s okurkovým salátem/ obalovaný plátek z kuřecích prsou, bramborové hranolky, míchaný salátek",
+          "price": "165 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "kuřecí řízek s okurkovým salátem/ obalovaný plátek z kuřecích prsou, bramborové hranolky, míchaný salátek",
+          "price": "165 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "steak s česnekovým dipem/ grilovaná krkovice, americké brambory, salátek, tatarka",
+          "price": "165 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "steak s česnekovým dipem/ grilovaná krkovice, americké brambory, salátek, tatarka",
+          "price": "165 Kč"
+        }
+      ],
+      "items_count": 14
+    },
+    {
       "name": "Holešovická Sedma",
       "district": "praha-7",
       "image": "https://www.menicka.cz/foto/thumb2/5118-1-1.jpg",
       "menu": [
+        {
+          "type": "dish",
+          "name": "Čočková s pikantní klobásou, kysaným zelím a smetanou … 1, 7 Lentil soup with spicy sausage, sauerkraut and cream",
+          "price": "57 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Hovězí vývar s masem, zeleninou a těstovinovou rýží ... 1, 3, 7, 9 Beef broth with meat, vegetables and pasta rice",
+          "price": "57 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Grilovaný losos, pečená zelenina, bramborová kaše ... 1, 4, 7 Grilled salmon, roasted vegetables, mashed potatoes",
+          "price": "247 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Hovězí zadní s koprovou omáčkou, vařené vejce s koprem, naše houskové knedlíky … 1, 3, 7 Beef rump with dill sauce, boiled egg with dill, our bread dumplings",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Krůtí řízky smažená v Panko strouhance, bramborová kaše, okurkový salátek ... 1, 3, 7 Panko-breaded turkey schnitzels, mashed potatoes, cucumber salad",
+          "price": "179 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Hermelín smažený v trojobalu, vařené brambory s pažitkovým máslem a kmínem, naše tatarská omáčka … 1, 3, 7, 10 Deep-fried Hermelín cheese in breadcrumbs, boiled potatoes with chive butter and caraway seeds, our tartar sauce",
+          "price": "159 Kč"
+        },
         {
           "type": "dish",
           "name": "FISH & CHIPS – treska tmavá smažená v pivním těstíčku, hranolky Julienne, mačkaný hrášek, naše tatarka, citrón … 1, 3, 7, 10 FISH & CHIPS – Cod fish fried in beer batter, Julienne fries, crushed peas, our tartar sauce, lemon",
@@ -2667,179 +2104,113 @@
           "price": "237 Kč"
         }
       ],
-      "items_count": 5
+      "items_count": 11
     },
     {
-      "name": "Stereo",
+      "name": "Domažlická Jizba",
       "district": "praha-7",
-      "image": "https://www.menicka.cz/foto/thumb2/6481-1-10.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/6513-1-80.jpg",
       "menu": [
         {
-          "type": "special_or_info",
-          "name": "plzeňský vyprošťovák 0, 3l",
-          "price": "37 Kč"
-        },
-        {
-          "type": "special_or_info",
-          "name": "vanilkový muffin s jahodami",
-          "price": "19 Kč"
+          "type": "dish",
+          "name": "0,3l Hovězí vývar se zeleninou a nudlemi",
+          "price": "55 Kč"
         },
         {
           "type": "dish",
-          "name": "česnečka s chlebovými krutony a slaninou",
-          "price": "34 Kč"
+          "name": "0,3L Česneková polévka se sýrem",
+          "price": "57 Kč"
         },
         {
           "type": "dish",
-          "name": "koprovka/ plátky hovězí kýty přelité sladkokyselou smetanovou omáčkou se sekanými snítkami kopru, s vařeným vejcem a houskovými knedlíky",
-          "price": "165 Kč"
+          "name": "150g Čočka na kyselo s restovanou cibulkou, šunka od kosti, volské oko, nakládaná okurka",
+          "price": "199 Kč"
         },
         {
           "type": "dish",
-          "name": "novoroční čočka s uzeným masem a volským okem/ plátek uzené vepřové pečeně, čočka připravená nakyselo, sázené vejce, smažená cibulka, nakládaná okurka",
-          "price": "165 Kč"
+          "name": "150g Ragú z telecí kýty na smetaně a paprice, houskový knedlík",
+          "price": "209 Kč"
         },
         {
           "type": "dish",
-          "name": "vepřový řízek/ smažená vepřová kotleta bez kosti, bramborová kaše, sladkokyselý okurkový salát",
-          "price": "165 Kč"
+          "name": "150g Smažený holandský řízek, bramborová kaše, nakládaná okurka",
+          "price": "185 Kč"
         },
         {
           "type": "dish",
-          "name": "houbové risotto/ grilovaný plátek kuřecích prsou, rýže arborio, bylinky, lesní houby, sypané granou a rukolou",
-          "price": "165 Kč"
+          "name": "150g Selská vepřová plec, bramborový knedlík, špenát",
+          "price": "179 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Grilovaná kuřecí prsa se sušenými rajčátky, parmazánem a balsamikovou redukcí, bramborákové krokety, tatarská omáčka",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Hovězí svíčková na smetaně, houskový knedlík, brusinkový terč, citron",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Hovězí guláš na černém pivu Master, houskový knedlík, cibulka",
+          "price": "185 Kč"
         }
       ],
-      "items_count": 7
+      "items_count": 9
     },
     {
-      "name": "U Holiše",
+      "name": "U Houbaře",
       "district": "praha-7",
-      "image": "https://www.menicka.cz/foto/thumb2/6470-1-5.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/6512-1-50.jpg",
       "menu": [
         {
           "type": "dish",
-          "name": "Do 3. 1. 2027 budeme mít zavřeno.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Fraktál",
-      "district": "praha-7",
-      "image": "https://www.menicka.cz/foto/thumb2/2358-1-5.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "24. 12. 2026 - 1. 1. 2027 MÁME ZAVŘENO.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Klub AVU",
-      "district": "praha-7",
-      "image": "https://www.menicka.cz/foto/thumb2/4250-1-menicka.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "20. 12. - 3. 1- ZAVŘENO",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Vegtral restaurace bar",
-      "district": "praha-7",
-      "image": "https://www.menicka.cz/foto/thumb2/2408-1-ve1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "24. 12. 2026 - 1. 1. 2027 → ZAVŘENO",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Bar Cobra",
-      "district": "praha-7",
-      "image": "https://www.menicka.cz/foto/thumb2/6861-1-cobra1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Dnes je první den nového roku a my máme zavřeno.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "U Malého Berlína",
-      "district": "praha-7",
-      "image": "https://www.menicka.cz/foto/thumb2/2380-1-u-maleho-berlina-logojpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Novoroční česnečka",
-          "price": "49 Kč"
+          "name": "0,3l Frankfurtská polévka",
+          "price": "52 Kč"
         },
         {
           "type": "dish",
-          "name": "150g Smažený vepřový řízek, šťouchaný brambor, kyselá okurka a citron",
+          "name": "0,3L Česneková polévka se sýrem",
+          "price": "55 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Čočka na kyselo s restovanou cibulkou, šunka od kosti, volské oko, nakládaná okurka",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Čevabčiči, vařené brambory s petrželkou, hořčice, cibulka, ajvar",
+          "price": "175 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Smažený květák, vařené brambory s petrželkou, tatarská omáčka",
+          "price": "175 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Pečená domácí vepřová roláda, šťouchané brambory s petrželkou, nakládaná okurka",
           "price": "189 Kč"
         },
         {
           "type": "dish",
-          "name": "150g Čočka na kyselo s uzenou krkovicí, kyselou okurkou a vídeňskou cibulkou",
-          "price": "179 Kč"
+          "name": "150g Hovězí pečeně v koprové omáčce, vařené vejce, houskový knedlík",
+          "price": "185 Kč"
         },
         {
           "type": "dish",
-          "name": "250g Čočka na kyselo se sázeným vejcem, kyselou okurkou a vídeňskou cibulkou",
-          "price": "159 Kč"
+          "name": "150g Hovězí guláš na černém pivu, cibulka, houskový knedlík",
+          "price": "182 Kč"
         },
         {
           "type": "dish",
-          "name": "350g Bryndzové halušky s opečeným špekem",
-          "price": "179 Kč"
+          "name": "150g Hovězí svíčková na smetaně, houskový knedlík, brusinkový terč, citron",
+          "price": "195 Kč"
         }
       ],
-      "items_count": 5
-    },
-    {
-      "name": "Restaurace Na Hlavní 23",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/7146-1-0cef53cf-ae14-44bd-a5cb-31fbd6b70367.jpeg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Polední menu během vánočních svátků nepodáváme. Rádi Vás přivítáme s klasickou ala carte nebo speciální nabídkou. Polední menu budeme připravovat od 4. 1. 2027.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Pivovarský klub Benedict",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/7373-1-facebook_linkad_1200x630.jpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "Přijďte ochutnat moderní českou kuchyni!",
-          "price": ""
-        },
-        {
-          "type": "special_or_info",
-          "name": "V tento den podáváme pouze jídla z à la carte menu",
-          "price": ""
-        }
-      ],
-      "items_count": 2
+      "items_count": 9
     },
     {
       "name": "Restaurace U Zábranských",
@@ -2855,90 +2226,17 @@
       "items_count": 1
     },
     {
-      "name": "Curry House- Indian Nepali and Bangladeshi Restaurant",
+      "name": "Restaurace Na Hlavní 23",
       "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/10177-1-1-image-adeb9aa4.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/7146-1-0cef53cf-ae14-44bd-a5cb-31fbd6b70367.jpeg",
       "menu": [
         {
-          "type": "special_or_info",
-          "name": "Příloha v ceně menu - rýže, placka / Side dish included - rice, flatbread",
-          "price": ""
-        },
-        {
           "type": "dish",
-          "name": "Chicken mushroom soup / Kuřecí houbová polévka 1 3 7",
-          "price": "49 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Chicken garlic - Kuřecí maso v česnekové omáčce 7",
-          "price": "185 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Lamb vindaloo - Jehněčí maso v vindaloo omáčce 6 7",
-          "price": "200 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Soya madras - Soja v masala omáčce 6 7",
-          "price": "175 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Cauliflower masala - Květák v masala omáčce 5 7",
-          "price": "175 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Masový talíř (Meat Platter) - Menu MIX: 1+2",
-          "price": "190 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Zeleninový talíř (Veg Platter) - Menu MIX: 3+4",
-          "price": "180 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Tandoori chicken - Spicy grilled chicken - Kuřecí tandoori 1 3 5 6 7",
-          "price": "190 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Chicken korma - Kuřecí maso v korma omáčce 1 5 7 8",
-          "price": "185 Kč"
-        }
-      ],
-      "items_count": 10
-    },
-    {
-      "name": "Restaurace Karel",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/2503-1-karel.jpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "Výběrové menu",
-          "price": ""
-        },
-        {
-          "type": "special_or_info",
-          "name": "Polévka",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Krásné svátky., - Kč",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "opět se na Vás budeme těšit ve středu 6.1.2027., - Kč",
+          "name": "Polední menu během vánočních svátků nepodáváme. Rádi Vás přivítáme s klasickou ala carte nebo speciální nabídkou. Polední menu budeme připravovat od 4. 1. 2027.",
           "price": ""
         }
       ],
-      "items_count": 4
+      "items_count": 1
     },
     {
       "name": "Dvorek Karlín",
@@ -2948,19 +2246,6 @@
         {
           "type": "dish",
           "name": "Vánoční otevírací doba: 23. 12. - 3. 1. máme zavřeno. Budeme se na vás těšit zase v lednu!",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Bistro Genius",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/4343-1-20.jpeg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "21. 12. 2026 -03. 01. 2027 - ZAVŘENO",
           "price": ""
         }
       ],
@@ -2980,79 +2265,13 @@
       "items_count": 1
     },
     {
-      "name": "Stará Pošta",
+      "name": "U Tunelu",
       "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/3566-1-5.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/4379-1-1.jpg",
       "menu": [
         {
           "type": "dish",
-          "name": "Poctivá novoroční česnečka s uzeným masem, sýrem a chlebovými krutony — 1 3 7 9",
-          "price": "69 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pečená uzená XL krkovice na česneku, čočka na kyselo, sázené vejce, kyselá okurka, smažená cibulka — 1 3 9 10",
-          "price": "219 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Smažený vepřový královský řízek (plněný šunkou a hermelínem), bramborová kaše, kyselá okurka — 1 3 7",
-          "price": "219 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Španělský ptáček z hovězího masa, jasmínová rýže — 1 3 7 9 10",
-          "price": "229 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Kuřecí špíz se slaninou a paprikou, přírodní žampionová omáčka, pečené brambory — 1 9",
-          "price": "225 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Hovězí líčka na víně a kořenové zelenině, bramborová kaše, parmazán — 1 7 9 12",
-          "price": "265 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pečené vepřové koleno marinované s konfitovaným česnekem, zelný salát, chléb — 1 10",
-          "price": "259 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Double Smash Burger \"Cheddar Popper\" – rozpečená máslová brioška, dvojité vyzrálé hovězí maso, rozteklý sýr Monterey Jack, křupavá anglická slanina, karamelizovaná cibulka, nakládaná okurka, Big Mac style omáčka, smažené čedarové 1 3 7 10 11",
-          "price": "259 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Teriyaki Chicken & Avocado Bowl – jasmínová rýže, grilovaná kuřecí prsa v teriyaki glazuře, čerstvé avokádo, edamame, nakládaná ředkev, okurka, sezamová semínka, koriandr, limetková majonéza — 1 3 6 11",
-          "price": "235 Kč"
-        }
-      ],
-      "items_count": 9
-    },
-    {
-      "name": "Jídelna Slovanka",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/6043-1-2.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Státní svátek - ZAVŘENO",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Grande Vita",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/7123-1-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "24. 12. 2026 - 3. 1. 2027 ZAVŘENO",
+          "name": "Vážení a milí hosté 23. 12. 2026 - 3. 1. 2027 máme zavřeno. Velmi Vám všem děkujeme za přízeň v tomto roce, přejeme Vám krásné vánoční svátky a těšíme se v roce novém 2027.",
           "price": ""
         }
       ],
@@ -3072,120 +2291,77 @@
       "items_count": 1
     },
     {
-      "name": "U Tunelu",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/4379-1-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Vážení a milí hosté 23. 12. 2026 - 3. 1. 2027 máme zavřeno. Velmi Vám všem děkujeme za přízeň v tomto roce, přejeme Vám krásné vánoční svátky a těšíme se v roce novém 2027.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Mlsná kantýna",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/10153-1-kantyna-350px-transparent-1-.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Nový rok, mlsná kantýna je uzavřena",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Kolkovna Dock",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/6801-1-dock1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Česnečka s uzeninou, sýrem a chlebovými krutóny |1,3,7,9|",
-          "price": "50 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Novoroční čočka s uzenou šunkou vejcem a kys. okurkou 180 g |1,3,12|",
-          "price": "199 Kč"
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "Gastro Karlín",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/4323-1-gastro-karlin.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Státní svátek",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Castle Residence",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/6130-1-terasa.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "stálé menu",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Pizzeria Mexicana Giovanni",
-      "district": "praha-8",
-      "image": "https://www.menicka.cz/foto/thumb2/2404-1-4i0a0018-1-scaled-e1663254218633jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Svátek – dnes polední menu nepodáváme. Těšit se můžete opět v nejbližší pracovní den.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Curry Garden",
+      "name": "U Herčíků",
       "district": "praha-9",
-      "image": "https://www.menicka.cz/foto/thumb2/10273-1-33.jpg",
+      "image": "https://www.menicka.cz/foto/thumb2/9836-1-89fc482164c00d9a67117ea1dc7821c5jpeg",
       "menu": [
         {
           "type": "dish",
-          "name": "M41. Kuře Dilruba Maldani + Rýže nebo Nán 7 12",
-          "price": "185 Kč"
+          "name": " Polévka",
+          "price": ""
         },
         {
           "type": "dish",
-          "name": "M42. Kuřecí Curry + Rýže nebo Nán 12",
-          "price": "185 Kč"
+          "name": "K celému hlavnímu jídlu polévka za",
+          "price": "45 Kč"
         },
         {
           "type": "dish",
-          "name": "M43. Krevetový Madras + Rýže nebo Nán 7 12",
-          "price": "185 Kč"
+          "name": "330 ml Hovězí vývar",
+          "price": "55 Kč"
         },
         {
           "type": "dish",
-          "name": "M45. Paneer Korai + Rýže nebo Nán 7 12",
-          "price": "185 Kč"
+          "name": "330 ml Bramboračka",
+          "price": "55 Kč"
         },
         {
           "type": "dish",
-          "name": "M46. Hovězí Chana + Rýže nebo Nán 7",
-          "price": "185 Kč"
+          "name": " Hlavní jídla",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "1 ks Pizza- \"Hawai\" 34cm",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "tomat, eidam, šunka, ananas",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "1/4 ks Pečená kachna, červené a bílé zelí, HK+BK",
+          "price": "289 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Svíčková hovězí pečeně, brusinkový terč, HK",
+          "price": "229 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "200g Vepřový steak s pepřovou omáčkou, hranolky",
+          "price": "229 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "200g Pečené králičí stehno, špenát, BK",
+          "price": "229 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "200g Smažené kuřecí stripsy, bramborová kaše, coleslaw",
+          "price": "209 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "3 ks Borůvkové knedlíky se zakysanou smetanou, cukrem a šlehačkou",
+          "price": "175 Kč"
         }
       ],
-      "items_count": 5
+      "items_count": 13
     },
     {
       "name": "Bistro Daneva",
@@ -3226,133 +2402,246 @@
       "items_count": 6
     },
     {
-      "name": "Pivnice Chelsea",
-      "district": "praha-9",
-      "image": "https://www.menicka.cz/foto/thumb2/10290-1-interier1.jpg",
+      "name": "Malešický mikropivovar",
+      "district": "praha-10",
+      "image": "https://www.menicka.cz/foto/thumb2/4751-1-rsumpw.jpeg",
       "menu": [
         {
           "type": "dish",
-          "name": "STÁTNÍ SVÁTEK - NOVÝ ROK, Celý den zavřeno. Děkujeme za pochopení. Za celý tým pivnice Chelsea vám chceme poděkovat za rok 2026. Přejeme pohodový vstup do nového roku a hlavně pevné zdravím. Těšíme se na Vás.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Maximum Cantina",
-      "district": "praha-9",
-      "image": "https://www.menicka.cz/foto/thumb2/10268-1-restaurant-logo.jpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "23.12.2026 – 3.1.2027 ZAVŘENO",
-          "price": ""
+          "name": "Minestrone V 1 3 7 9",
+          "price": "49 Kč"
         },
         {
-          "type": "special_or_info",
-          "name": "Přejeme vám klidné vánoční svátky a hodně zdraví v novém roce 2027",
-          "price": ""
+          "type": "dish",
+          "name": "Pikantní hovězí nudličky po asijsku, rýže GF 3 7 10",
+          "price": "189 Kč"
         },
         {
-          "type": "special_or_info",
-          "name": "23.12.2026 – 3.1.2027 ZAVŘENO",
-          "price": ""
+          "type": "dish",
+          "name": "Domácí sekaná s bramborovou kaší, sterilovaná okurka 1 3 7 9 10",
+          "price": "189 Kč"
         },
         {
-          "type": "special_or_info",
-          "name": "Přejeme vám klidné vánoční svátky a hodně zdraví v novém roce 2027",
-          "price": ""
+          "type": "dish",
+          "name": "Kynuté lívance s tvarohem a ovocným rozvarem V 1 3 7",
+          "price": "89 Kč"
         }
       ],
       "items_count": 4
     },
     {
-      "name": "Restaurace Klid po práci Praha Vysočany",
-      "district": "praha-9",
-      "image": "https://www.menicka.cz/foto/thumb2/4297-1-20240516-203408.jpg",
+      "name": "Restaurace Solidarita",
+      "district": "praha-10",
+      "image": "https://www.menicka.cz/foto/thumb2/6882-1-sol1.jpg",
       "menu": [
         {
           "type": "special_or_info",
-          "name": "Od 11:00 do 14:00 k polévce a jídlu z menu limonáda zdarma.",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Honest food",
-      "district": "praha-9",
-      "image": "https://www.menicka.cz/foto/thumb2/4422-1-7.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Svátek",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Restaurace Vagón",
-      "district": "praha-9",
-      "image": "https://www.menicka.cz/foto/thumb2/5393-1-1.jpg",
-      "menu": [
-        {
-          "type": "special_or_info",
-          "name": "Vánoční svátky, znovu otevřeme v pondělí 4. 1. 2027",
-          "price": ""
+          "name": "150g Grilované kuřecí prso, opečené brambory, salát Coleslaw (1,7)",
+          "price": "205 Kč"
         },
         {
           "type": "special_or_info",
-          "name": "Přejeme pohodové vánoční svátky a šťastný nový rok!",
-          "price": ""
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "Jídelna U Červenků",
-      "district": "praha-9",
-      "image": "https://www.menicka.cz/foto/thumb2/4554-1-4.jpg",
-      "menu": [
+          "name": "350g Míchaný zeleninový salát s kuřecími stripsy a pikantním dipem (1,3,7,10)",
+          "price": "195 Kč"
+        },
         {
-          "type": "dish",
-          "name": "DOVOLENÁ OD 23. 12 DO 1. 1. 2027",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Restaurace Hokejka",
-      "district": "praha-9",
-      "image": "https://www.menicka.cz/foto/thumb2/2580-1-h1.jpg",
-      "menu": [
+          "type": "special_or_info",
+          "name": "350g Zeleninový salát se smetanovým česnekovým dresinkem a grilovaným hermelínem (7)",
+          "price": "195 Kč"
+        },
         {
-          "type": "dish",
-          "name": "Svátek",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Svatojánský dvůr",
-      "district": "praha-9",
-      "image": "https://www.menicka.cz/foto/thumb2/4744-1-1.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "NOVOROČNÍ ČESNEČKA - silný domácí vývar z uzeného vepřového ramínka zjemněný česnekem, doplněný jemně nastrouhaným sýrem a dozlatova opečenými chlebovými krutony",
-          "price": "120 Kč"
+          "type": "special_or_info",
+          "name": "250g Okurkový salát",
+          "price": "65 Kč"
         },
         {
           "type": "dish",
-          "name": "TRADIČNÍ NOVOROČNÍ ČOČKA - Čočka na kyselo podle domácí receptury, s dozlatova smaženou cibulkou, doplněná vejcem připraveným na způsob volského oka",
-          "price": "240 Kč"
+          "name": "Zelná polévka s klobásou (1,7,9)",
+          "price": "55 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Česnečka, se sýrem, uzeným a krutony (1,7,9)",
+          "price": "55 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Rozlítaný španělský ptáček, houskové knedlíky (1,3,7)",
+          "price": "185 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "1/4 Pečená kachna, červené zelí, houskové a bramborové knedlíky (1,3,7)",
+          "price": "245 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Smažený hermelín, vařené brambory, tatarka (1,3,7,10)",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Smažené krůtí řízečky v sezamové strouhance, šťouchané brambory, okurka, citron",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Smažený kuřecí řízek, vařené brambory, okurka, citron (1,3,7)",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Smažený kuřecí řízek, hranolky, okurka, citron (1,3,7,10)",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Smažený vepřový řízek, vařené brambory, okurka, citron (1,3,7)",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Smažený vepřový řízek, hranolky, okurka, citron (1,3,7,10)",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "100g Smažený sýr gouda, vařené brambory, tatarka (1,3,7,10)",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "100g Smažený sýr gouda, hranolky, tatarka (1,3,7,10)",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "150g Krůtí steak zapečený s jalapenos a nivou, hranolky (1,7)",
+          "price": "215 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "zobrazit více jídel",
+          "price": ""
         }
       ],
-      "items_count": 2
+      "items_count": 18
+    },
+    {
+      "name": "U Klokoně",
+      "district": "praha-10",
+      "image": "https://www.menicka.cz/foto/thumb2/7886-1-chudej_n1.jpg",
+      "menu": [
+        {
+          "type": "special_or_info",
+          "name": "Horké jahody s vanilkovou zmrzlinou",
+          "price": "69 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Žampionová",
+          "price": "55 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "POLEDNÍ MENU - POLÉVKA V CENĚ: Vepřové výpečky z plecka s červeným zelím, houskovým a bramborovým knedlíkem",
+          "price": "199 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Špikované krůtí prsíčko pečené na bylinkách s máslovou bramborovou kaší",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Vykostěné kuřecí stehýnko pečené v podmáslí a tandori koření s máslovou bramborovou kaší",
+          "price": "189 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Smažený sýr gouda s vařeným bramborem a tatarskou omáčkou",
+          "price": "185 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Velký zeleninový salát s řeckým sýrem fetta, černými olivami a bazalkovým pestem",
+          "price": "189 Kč"
+        }
+      ],
+      "items_count": 7
+    },
+    {
+      "name": "Restaurace U Pepíčka",
+      "district": "praha-10",
+      "image": "https://www.menicka.cz/foto/thumb2/4307-1-198989_192029374165453_1191837_n.jpg",
+      "menu": [
+        {
+          "type": "dish",
+          "name": "Hovězí vývar s masem a nudlemi (1,3,6)",
+          "price": "45 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Hovězí í vývar s masem a nudlemi (1,3,6)",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Vršovická bašta (vepřové, uzené, klobása), zelí, variace knedlíků (1,3,6)",
+          "price": "195 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Hovězí vývar s masem a nudlemi (1,3,6)",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Vídeňský hovězí guláš, houskové knedlíky (1,3,6)",
+          "price": "190 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Svíčková na smetaně, houskové knedlíky, brusinkový terč (1,3,6,7,9,10)",
+          "price": "185 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Přírodní vepřové medailonky z panenky, hranolky (1,7,6)",
+          "price": "185 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Smažený hermelín se šunkou , vařené brambory ,tatarka (1,3,6,7)",
+          "price": "175 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Kuřecí steak s broskví, šunkou a sýrem, hranolky (1,3,6,7)",
+          "price": "185 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Vídeňský hovězí guláš, houskové knedlíky (1,3,6)",
+          "price": "175 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Vršovická bašta (vepřové, uzené, klobása), zelí, variace knedlíků (1,3,6)",
+          "price": "180 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "Smažený vepřový řízek, vařené brambory, okurka (1,3,7)",
+          "price": "170 Kč"
+        },
+        {
+          "type": "dish",
+          "name": "zobrazit více jídel",
+          "price": ""
+        }
+      ],
+      "items_count": 13
     },
     {
       "name": "Hospůdka u Kašpárka",
@@ -3360,106 +2649,12 @@
       "image": "https://www.menicka.cz/foto/thumb2/6851-1-zahradka.jpg",
       "menu": [
         {
-          "type": "dish",
-          "name": "Česnečka s bramborem, sýrem a chlebovými krutonky",
-          "price": "50 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Pečená uzená krkovice, čočka nakyselo, sázené vejce, kyselá okurka",
-          "price": "209 Kč"
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "U Dvou pupků",
-      "district": "praha-10",
-      "image": "https://www.menicka.cz/foto/thumb2/10366-1-900561609-2039436867265918-1710222199450144179-n.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Máme zavřeno, těšit se na vás budeme opět 2. ledna 2027.",
+          "type": "special_or_info",
+          "name": "Dnes polední menu nevaříme",
           "price": ""
         }
       ],
       "items_count": 1
-    },
-    {
-      "name": "Stella Cafe Ristorante",
-      "district": "praha-10",
-      "image": "https://www.menicka.cz/foto/thumb2/4064-1-stella.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Novoroční čočková polévka s uzeným masem",
-          "price": "55 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150 g Pečené krůtí prsíčko na bylinkách, dijonská smetanová omáčka, bramborové noky",
-          "price": "199 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150 g Hovězí pečeně na slanině, dušená rýže nebo houskový knedlík",
-          "price": "199 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "200 g Pečená vepřová krkovice na kmíně, kysané zelí, houskový knedlík",
-          "price": "189 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150 g Telecí ragú se zeleninou a bramborovými noky",
-          "price": "229 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "150 g Kachní prsíčko sous-vide, brusinková omáčka, šťouchané brambory",
-          "price": "249 Kč"
-        }
-      ],
-      "items_count": 6
-    },
-    {
-      "name": "Hotel Baroko",
-      "district": "praha-10",
-      "image": "https://www.menicka.cz/foto/thumb2/4114-1-image0.jpeg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Česnečka s bramborem a chlebový krutón",
-          "price": "60 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Sekaná svíčková, doumácí houskový knedlík",
-          "price": "195 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Kuřecí kung - pao, basmati rýže",
-          "price": "189 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Sváteční sekaná pečeně, vařený brambor, salátek",
-          "price": "185 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Těstoviny s kousky vepřové panenky, slanina, cuketa, parmezán a smetanová omáčka",
-          "price": "189 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Kuřecí steak na rizotu z červené čočky",
-          "price": "199 Kč"
-        }
-      ],
-      "items_count": 6
     },
     {
       "name": "Sabroso Mexican",
@@ -3469,83 +2664,6 @@
         {
           "type": "dish",
           "name": "24. 12. 26 – 03. 01. 27 zavřeno",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Havana Restaurant",
-      "district": "praha-10",
-      "image": "https://www.menicka.cz/foto/thumb2/4455-1-cubito_2_th_018u_-_018_-__dsc5295.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Novoroční česnečka s uzeným masem, sýr, chlebové krutony a pošírované vejce 1,3,7",
-          "price": "45 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Čočka na sladkokyselo domácí uzené maso, sázené vejce, kyselá okurka, cibulka 1",
-          "price": "190 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Kuřecí kaldoun se zeleninou a širokými nudlemi 1,3,7,9",
-          "price": "45 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Smažený sýr s vařeným bramborem, tatarská omáčka 1,3,7,10",
-          "price": "185 Kč"
-        },
-        {
-          "type": "dish",
-          "name": "Kynutý knedlík plněný trhaným vepřovým masem, houbová omáčka, smažená cibulka 1,3,7",
-          "price": "190 Kč"
-        }
-      ],
-      "items_count": 5
-    },
-    {
-      "name": "Výčep",
-      "district": "praha-10",
-      "image": "https://www.menicka.cz/foto/thumb2/6787-1-vycep.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "polední menu pro vás budeme připravovat opět až od 11. 1. 2027",
-          "price": ""
-        }
-      ],
-      "items_count": 1
-    },
-    {
-      "name": "Kantýna Hostivař",
-      "district": "praha-10",
-      "image": "https://www.menicka.cz/foto/thumb2/4828-1-kh.logotype.central.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "Vážení zákazníci, během vánočních svátků a na začátku nového roku bude provoz našich kantýn upraven následujícím způsobem: Techo: od 21. 12. 2026 do 3. 1. 2027 – ZAVŘENO",
-          "price": ""
-        },
-        {
-          "type": "dish",
-          "name": "Ve zbývajících dnech platí běžná provozní doba. Děkujeme za pochopení a přejeme klidné svátky.",
-          "price": ""
-        }
-      ],
-      "items_count": 2
-    },
-    {
-      "name": "Restaurace Markéta",
-      "district": "praha-10",
-      "image": "https://www.menicka.cz/foto/thumb2/8657-1-ar.jpg",
-      "menu": [
-        {
-          "type": "dish",
-          "name": "14. 12. 2026 - 3. 1. 2027 je k dispozici pouze stálá nebo speciální nabídka",
           "price": ""
         }
       ],
@@ -3628,6 +2746,50 @@
         }
       ],
       "items_count": 14
+    },
+    {
+      "name": "Výčep",
+      "district": "praha-10",
+      "image": "https://www.menicka.cz/foto/thumb2/6787-1-vycep.jpg",
+      "menu": [
+        {
+          "type": "dish",
+          "name": "polední menu pro vás budeme připravovat opět až od 11. 1. 2027",
+          "price": ""
+        }
+      ],
+      "items_count": 1
+    },
+    {
+      "name": "Restaurace Markéta",
+      "district": "praha-10",
+      "image": "https://www.menicka.cz/foto/thumb2/8657-1-ar.jpg",
+      "menu": [
+        {
+          "type": "dish",
+          "name": "14. 12. 2026 - 3. 1. 2027 je k dispozici pouze stálá nebo speciální nabídka",
+          "price": ""
+        }
+      ],
+      "items_count": 1
+    },
+    {
+      "name": "Kantýna Hostivař",
+      "district": "praha-10",
+      "image": "https://www.menicka.cz/foto/thumb2/4828-1-kh.logotype.central.jpg",
+      "menu": [
+        {
+          "type": "dish",
+          "name": "Vážení zákazníci, během vánočních svátků a na začátku nového roku bude provoz našich kantýn upraven následujícím způsobem: Techo: od 21. 12. 2026 do 3. 1. 2027 – ZAVŘENO",
+          "price": ""
+        },
+        {
+          "type": "dish",
+          "name": "Ve zbývajících dnech platí běžná provozní doba. Děkujeme za pochopení a přejeme klidné svátky.",
+          "price": ""
+        }
+      ],
+      "items_count": 2
     }
   ]
 }
